@@ -1,1 +1,288 @@
 11-28 14:04:20 plan: looked at 0, would post 0, off the queue without a post 0, need a look 0; 0 still queued
+11-28 21:54:38 #27348: no report for head 3f2ad166c5 that tested (older head)
+11-28 21:54:38 #27343: no report for head 3d2342a6c6 that tested (older head)
+11-28 21:54:39 #27287: no report for head 35942e51e3 that tested (older head)
+11-28 21:54:40 #27277: no report for head edc35d68f5 that tested (older head)
+11-28 21:54:40 #27195: no report for head 66014eebaa that tested (older head)
+11-28 21:54:42 #27139: closed, nothing posted
+11-28 21:54:42 #27137: no report for head 58607a1574 that tested (older head)
+11-28 21:54:43 #27136: closed, nothing posted
+11-28 21:54:43 #27135: no report for head fbbac2c45f that tested (older head)
+11-28 21:54:44 #27134: no report for head 3c78fadd77 that tested (older head)
+11-28 21:54:45 #27119: closed, nothing posted
+11-28 21:54:45 #27118: closed, nothing posted
+11-28 21:54:46 #27106: closed, nothing posted
+11-28 21:54:47 #27105: closed, nothing posted
+11-28 21:54:47 #27104: closed, nothing posted
+11-28 21:54:48 #27103: closed, nothing posted
+11-28 21:54:48 #27102: closed, nothing posted
+11-28 21:54:49 #27101: closed, nothing posted
+11-28 21:54:49 #27100: closed, nothing posted
+11-28 21:54:50 #27099: closed, nothing posted
+11-28 21:54:52 #27014: posted https://github.com/boykopovar/AnyPS5/pull/27014#issuecomment-7246364268 (2 machine reports)
+11-28 21:55:17 #27013: no report for head 4206343d5d that tested (older head)
+11-28 21:55:18 #26990: closed, nothing posted
+11-28 21:55:19 #26989: closed, nothing posted
+11-28 21:55:19 #26988: closed, nothing posted
+11-28 21:55:20 #26987: closed, nothing posted
+11-28 21:55:20 #26986: closed, nothing posted
+11-28 21:55:21 #26936: closed, nothing posted
+11-28 21:55:21 #26924: closed, nothing posted
+11-28 21:55:22 #26913: no report for head 834b6a6987 that tested (older head)
+11-28 21:55:22 #26912: closed, nothing posted
+11-28 21:55:23 #26911: closed, nothing posted
+11-28 21:55:23 #26910: closed, nothing posted
+11-28 21:55:24 #26909: closed, nothing posted
+11-28 21:55:25 #26908: closed, nothing posted
+11-28 21:55:26 #26907: closed, nothing posted
+11-28 21:55:26 #26877: closed, nothing posted
+11-28 21:55:27 #26849: closed, nothing posted
+11-28 21:55:27 #26848: closed, nothing posted
+11-28 21:55:28 #26847: no report for head 11dc3705e7 that tested (stale)
+11-28 21:55:28 #26846: closed, nothing posted
+11-28 21:55:29 #26832: closed, nothing posted
+11-28 21:55:29 #26819: no report for head 5b5c7676c9 that tested (stale)
+11-28 21:55:30 #26800: closed, nothing posted
+11-28 21:55:30 #26782: closed, nothing posted
+11-28 21:55:31 #26780: closed, nothing posted
+11-28 21:55:31 #26778: closed, nothing posted
+11-28 21:55:32 #26756: no report for head e61e854e5a that tested (older head)
+11-28 21:55:32 #26741: closed, nothing posted
+11-28 21:55:33 #26738: closed, nothing posted
+11-28 21:55:33 #26731: closed, nothing posted
+11-28 21:55:33 #26721: closed, nothing posted
+11-28 21:55:34 #26720: no report for head 2bfd23ff3e that tested (older head)
+11-28 21:55:34 #26711: closed, nothing posted
+11-28 21:55:35 #26705: no report for head e127b2922e that tested (older head)
+11-28 21:55:36 #26674: no report for head 414a4ce15d that tested (older head)
+11-28 21:55:36 #26663: closed, nothing posted
+11-28 21:55:38 #26646: posted https://github.com/boykopovar/AnyPS5/pull/26646#issuecomment-7246373171 (2 machine reports)
+11-28 21:56:04 #26645: closed, nothing posted
+11-28 21:56:04 #26644: closed, nothing posted
+11-28 21:56:04 #26643: closed, nothing posted
+11-28 21:56:05 #26635: closed, nothing posted
+11-28 21:56:05 #26634: no report for head ca7cb612f3 that tested (stale)
+11-28 21:56:06 #26632: closed, nothing posted
+11-28 21:56:07 #26618: closed, nothing posted
+11-28 21:56:07 #26617: closed, nothing posted
+11-28 21:56:07 #26597: closed, nothing posted
+11-28 21:56:08 #26596: closed, nothing posted
+11-28 21:56:08 #26591: closed, nothing posted
+11-28 21:56:08 #26590: closed, nothing posted
+11-28 21:56:09 #26585: closed, nothing posted
+11-28 21:56:09 #26576: closed, nothing posted
+11-28 21:56:09 #26575: closed, nothing posted
+11-28 21:56:12 #26521: posted https://github.com/boykopovar/AnyPS5/pull/26521#issuecomment-7246379649 (4 machine reports)
+11-28 21:56:37 #26520: closed, nothing posted
+11-28 21:56:38 #26452: no report for head a05f8f9705 that tested (older head)
+11-28 21:56:38 #26450: closed, nothing posted
+11-28 21:56:39 #26446: closed, nothing posted
+11-28 21:56:39 #26445: closed, nothing posted
+11-28 21:56:40 #26441: no report for head 9b395837fb that tested (older head)
+11-28 21:56:40 #26440: no report for head 8f768ea6c5 that tested (older head)
+11-28 21:56:41 #26435: closed, nothing posted
+11-28 21:56:41 #26400: closed, nothing posted
+11-28 21:56:41 #26399: closed, nothing posted
+11-28 21:56:42 #26389: closed, nothing posted
+11-28 21:56:42 #26373: closed, nothing posted
+11-28 21:56:42 #26369: closed, nothing posted
+11-28 21:56:43 #26367: no report for head 03f60b929d that tested (older head)
+11-28 21:56:43 #26366: closed, nothing posted
+11-28 21:56:44 #26364: closed, nothing posted
+11-28 21:56:44 #26362: closed, nothing posted
+11-28 21:56:44 #26358: closed, nothing posted
+11-28 21:56:45 #26356: no report for head 2de4d0e0aa that tested (stale)
+11-28 21:56:45 #26354: closed, nothing posted
+11-28 21:56:46 #26351: closed, nothing posted
+11-28 21:56:46 #26350: closed, nothing posted
+11-28 21:56:46 #26347: closed, nothing posted
+11-28 21:56:47 #26340: no report for head 6f6b0ad167 that tested (conflict)
+11-28 21:56:47 #26336: closed, nothing posted
+11-28 21:56:48 #26335: no report for head d77f7996ef that tested (stale)
+11-28 21:56:48 #26333: closed, nothing posted
+11-28 21:56:48 #26331: closed, nothing posted
+11-28 21:56:49 #26315: closed, nothing posted
+11-28 21:56:49 #26311: closed, nothing posted
+11-28 21:56:49 #26305: closed, nothing posted
+11-28 21:56:50 #26300: no report for head 0766ab9ff8 that tested (older head)
+11-28 21:56:51 #26299: closed, nothing posted
+11-28 21:56:51 #26288: closed, nothing posted
+11-28 21:56:51 #26275: closed, nothing posted
+11-28 21:56:52 #26274: closed, nothing posted
+11-28 21:56:52 #26273: closed, nothing posted
+11-28 21:56:53 #26271: closed, nothing posted
+11-28 21:56:53 #26270: closed, nothing posted
+11-28 21:56:53 #26268: closed, nothing posted
+11-28 21:56:54 #26264: closed, nothing posted
+11-28 21:56:54 #26263: closed, nothing posted
+11-28 21:56:54 #26262: closed, nothing posted
+11-28 21:56:55 #26261: closed, nothing posted
+11-28 21:56:55 #26259: closed, nothing posted
+11-28 21:56:56 #26258: no report for head 66c7b33c89 that tested (stale)
+11-28 21:56:56 #26249: closed, nothing posted
+11-28 21:56:56 #26248: closed, nothing posted
+11-28 21:56:57 #26247: closed, nothing posted
+11-28 21:56:57 #26246: closed, nothing posted
+11-28 21:56:57 #26245: closed, nothing posted
+11-28 21:56:58 #26244: closed, nothing posted
+11-28 21:56:58 #26242: no report for head cda112c8af that tested (older head)
+11-28 21:56:59 #26239: closed, nothing posted
+11-28 21:56:59 #26238: closed, nothing posted
+11-28 21:57:00 #26235: closed, nothing posted
+11-28 21:57:00 #26228: closed, nothing posted
+11-28 21:57:01 #26221: no report for head 9a938510af that tested (older head)
+11-28 21:57:01 #26207: closed, nothing posted
+11-28 21:57:03 #26206: posted https://github.com/boykopovar/AnyPS5/pull/26206#issuecomment-7246389508 (2 machine reports)
+11-28 21:57:28 #26198: closed, nothing posted
+11-28 21:57:29 #26197: no report for head 2e4386b095 that tested (conflict)
+11-28 21:57:29 #26195: closed, nothing posted
+11-28 21:57:30 #26176: closed, nothing posted
+11-28 21:57:30 #26169: closed, nothing posted
+11-28 21:57:30 #26168: closed, nothing posted
+11-28 21:57:31 #26167: closed, nothing posted
+11-28 21:57:31 #26166: closed, nothing posted
+11-28 21:57:32 #26165: no report for head 91ab37929c that tested (stale)
+11-28 21:57:35 #26159: posted https://github.com/boykopovar/AnyPS5/pull/26159#issuecomment-7246395640 (2 machine reports)
+11-28 21:58:00 #26158: closed, nothing posted
+11-28 21:58:03 #26155: posted https://github.com/boykopovar/AnyPS5/pull/26155#issuecomment-7246401041 (2 machine reports)
+11-28 21:58:28 #26154: closed, nothing posted
+11-28 21:58:29 #26153: closed, nothing posted
+11-28 21:58:29 #26151: closed, nothing posted
+11-28 21:58:30 #26144: closed, nothing posted
+11-28 21:58:31 #26142: closed, nothing posted
+11-28 21:58:31 #26140: closed, nothing posted
+11-28 21:58:31 #26138: closed, nothing posted
+11-28 21:58:32 #26129: closed, nothing posted
+11-28 21:58:32 #26128: closed, nothing posted
+11-28 21:58:33 #26124: closed, nothing posted
+11-28 21:58:33 #26120: closed, nothing posted
+11-28 21:58:33 #26119: closed, nothing posted
+11-28 21:58:34 #26118: closed, nothing posted
+11-28 21:58:34 #26117: no report for head 3df006c7d6 that tested (stale)
+11-28 21:58:34 #26116: closed, nothing posted
+11-28 21:58:35 #26115: closed, nothing posted
+11-28 21:58:35 #26114: closed, nothing posted
+11-28 21:58:37 #26113: posted https://github.com/boykopovar/AnyPS5/pull/26113#issuecomment-7246407762 (2 machine reports)
+11-28 21:59:02 #26112: closed, nothing posted
+11-28 21:59:03 #26111: no report for head 890d2c4a55 that tested (older head)
+11-28 21:59:03 #26110: closed, nothing posted
+11-28 21:59:04 #26108: closed, nothing posted
+11-28 21:59:04 #26106: closed, nothing posted
+11-28 21:59:05 #26104: closed, nothing posted
+11-28 21:59:05 #26103: closed, nothing posted
+11-28 21:59:05 #26100: no report for head a00c6029c6 that tested (older head)
+11-28 21:59:06 #26099: no report for head 90bd2c066d that tested (older head)
+11-28 21:59:06 #26098: closed, nothing posted
+11-28 21:59:07 #26094: closed, nothing posted
+11-28 21:59:07 #26093: closed, nothing posted
+11-28 21:59:07 #26090: no report for head 797eb6d0be that tested (older head)
+11-28 21:59:08 #26085: closed, nothing posted
+11-28 21:59:08 #26083: closed, nothing posted
+11-28 21:59:09 #26082: closed, nothing posted
+11-28 21:59:09 #26079: closed, nothing posted
+11-28 21:59:10 #26075: closed, nothing posted
+11-28 21:59:10 #26066: no report for head 4a6853eec6 that tested (older head)
+11-28 21:59:10 #26063: closed, nothing posted
+11-28 21:59:11 #26041: no report for head dd7a53cc4f that tested (older head)
+11-28 21:59:12 #26034: closed, nothing posted
+11-28 21:59:12 #25999: no report for head 1fada1ac75 that tested (stale)
+11-28 21:59:13 #25986: closed, nothing posted
+11-28 21:59:13 #25964: no report for head 1528388764 that tested (older head)
+11-28 21:59:14 #25961: closed, nothing posted
+11-28 21:59:14 #25960: closed, nothing posted
+11-28 21:59:14 #25959: closed, nothing posted
+11-28 21:59:15 #25958: closed, nothing posted
+11-28 21:59:15 #25891: closed, nothing posted
+11-28 21:59:16 #25842: closed, nothing posted
+11-28 21:59:16 #25809: closed, nothing posted
+11-28 21:59:16 #25803: no report for head 48a2df9110 that tested (older head)
+11-28 21:59:17 #25794: closed, nothing posted
+11-28 21:59:17 #25791: closed, nothing posted
+11-28 21:59:17 #25785: no report for head 5ec74c45f5 that tested (older head)
+11-28 21:59:18 #25770: no report for head bd351ac360 that tested (older head)
+11-28 21:59:18 #25766: closed, nothing posted
+11-28 21:59:19 #25765: no report for head 1687dc5c1c that tested (older head)
+11-28 21:59:19 #25719: no report for head 5786eba0e2 that tested (older head)
+11-28 21:59:21 #25702: posted https://github.com/boykopovar/AnyPS5/pull/25702#issuecomment-7246416299 (2 machine reports)
+11-28 21:59:47 #25646: closed, nothing posted
+11-28 21:59:47 #25644: no report for head b4f5b2753c that tested (stale)
+11-28 21:59:48 #25583: no report for head e838a002c6 that tested (conflict)
+11-28 21:59:48 #25561: no report for head 69ac0aefa5 that tested (older head)
+11-28 21:59:49 #25549: no report for head 86e3462dd1 that tested (conflict)
+11-28 21:59:49 #25523: no report for head 1dac5d64c8 that tested (conflict)
+11-28 21:59:50 #25483: no report for head 35ea70df9f that tested (older head)
+11-28 21:59:50 #25482: closed, nothing posted
+11-28 21:59:51 #25480: closed, nothing posted
+11-28 21:59:51 #25442: closed, nothing posted
+11-28 21:59:52 #25437: closed, nothing posted
+11-28 21:59:52 #25365: closed, nothing posted
+11-28 21:59:52 #25346: closed, nothing posted
+11-28 21:59:53 #25296: closed, nothing posted
+11-28 21:59:53 #25204: no report for head 7a1c1f8d59 that tested (older head)
+11-28 21:59:55 #25100: posted https://github.com/boykopovar/AnyPS5/pull/25100#issuecomment-7246422889 (2 machine reports)
+11-28 22:00:23 #25091: posted https://github.com/boykopovar/AnyPS5/pull/25091#issuecomment-7246428340 (2 machine reports)
+11-28 22:00:48 #25036: closed, nothing posted
+11-28 22:00:48 #24949: closed, nothing posted
+11-28 22:00:49 #24937: no report for head 44017f1abf that tested (older head)
+11-28 22:00:50 #24932: no report for head e946ed6c13 that tested (older head)
+11-28 22:00:50 #24929: no report for head 28fed8d574 that tested (older head)
+11-28 22:00:51 #24925: closed, nothing posted
+11-28 22:00:52 #24922: closed, nothing posted
+11-28 22:00:52 #24873: closed, nothing posted
+11-28 22:00:53 #24869: no report for head f6f1333f23 that tested (older head)
+11-28 22:00:55 #24781: posted https://github.com/boykopovar/AnyPS5/pull/24781#issuecomment-7246434744 (2 machine reports)
+11-28 22:01:21 #24699: closed, nothing posted
+11-28 22:01:21 #24546: closed, nothing posted
+11-28 22:01:22 #24528: we already posted a test report on it
+11-28 22:01:22 #24516: closed, nothing posted
+11-28 22:01:23 #24480: closed, nothing posted
+11-28 22:01:25 #24471: posted https://github.com/boykopovar/AnyPS5/pull/24471#issuecomment-7246440700 (2 machine reports)
+11-28 22:01:50 #24466: closed, nothing posted
+11-28 22:01:51 #24439: no report for head 6cdac6aaf9 that tested (older head)
+11-28 22:01:53 #24438: posted https://github.com/boykopovar/AnyPS5/pull/24438#issuecomment-7246446455 (2 machine reports)
+11-28 22:02:20 #24425: no report for head 113893add0 that tested (stale)
+11-28 22:02:22 #24414: no report for head 8019035baa that tested (conflict)
+11-28 22:02:23 #24355: closed, nothing posted
+11-28 22:02:23 #24306: closed, nothing posted
+11-28 22:02:23 #24083: no report for head df5230ee4d that tested (older head)
+11-28 22:02:26 #24022: posted https://github.com/boykopovar/AnyPS5/pull/24022#issuecomment-7246453034 (2 machine reports)
+11-28 22:02:52 #24011: closed, nothing posted
+11-28 22:02:52 #23975: no report for head 4764619683 that tested (older head)
+11-28 22:02:53 #23919: no report for head 62715724d6 that tested (conflict)
+11-28 22:02:53 #23860: no report for head 1628394d62 that tested (conflict)
+11-28 22:02:54 #23852: closed, nothing posted
+11-28 22:02:54 #23753: closed, nothing posted
+11-28 22:02:54 #23571: closed, nothing posted
+11-28 22:02:56 #23553: posted https://github.com/boykopovar/AnyPS5/pull/23553#issuecomment-7246458781 (2 machine reports)
+11-28 22:03:22 #23549: closed, nothing posted
+11-28 22:03:23 #23545: no report for head 4f899f2d7c that tested (older head)
+11-28 22:03:24 #23528: closed, nothing posted
+11-28 22:03:24 #23519: closed, nothing posted
+11-28 22:03:24 #23503: closed, nothing posted
+11-28 22:03:25 #23498: closed, nothing posted
+11-28 22:03:25 #23490: closed, nothing posted
+11-28 22:03:25 #23486: closed, nothing posted
+11-28 22:03:26 #23484: closed, nothing posted
+11-28 22:03:27 #23479: closed, nothing posted
+11-28 22:03:29 #23478: posted https://github.com/boykopovar/AnyPS5/pull/23478#issuecomment-7246465633 (2 machine reports)
+11-28 22:03:55 #23477: closed, nothing posted
+11-28 22:03:55 #23350: closed, nothing posted
+11-28 22:03:55 #23244: no report for head 6efb17c27d that tested (older head)
+11-28 22:03:56 #23243: no report for head 2787553462 that tested (older head)
+11-28 22:03:56 #23242: no report for head 733a14068f that tested (older head)
+11-28 22:03:57 #23098: no report for head 7f5e56bc28 that tested (conflict)
+11-28 22:03:57 #23081: closed, nothing posted
+11-28 22:03:57 #23066: closed, nothing posted
+11-28 22:03:58 #22991: closed, nothing posted
+11-28 22:04:00 #22965: posted https://github.com/boykopovar/AnyPS5/pull/22965#issuecomment-7246471702 (2 machine reports)
+11-28 22:04:25 #22952: closed, nothing posted
+11-28 22:04:28 #22943: posted https://github.com/boykopovar/AnyPS5/pull/22943#issuecomment-7246476962 (2 machine reports)
+11-28 22:04:53 #22809: no report for head f1a9f45d0b that tested (conflict)
+11-28 22:04:54 #22628: no report for head 63edf19dd8 that tested (conflict)
+11-28 22:04:54 #22594: no report for head 70a652f101 that tested (conflict)
+11-28 22:04:54 #22550: no report for head 61ae32d9ec that tested (conflict)
+11-28 22:04:55 #22546: no report for head ee15f3ca0b that tested (conflict)
+11-28 22:04:57 #22477: posted https://github.com/boykopovar/AnyPS5/pull/22477#issuecomment-7246482635 (2 machine reports)
+11-28 22:05:23 #22472: no report for head 2b44929033 that tested (stale)
+11-28 22:05:26 #22464: posted https://github.com/boykopovar/AnyPS5/pull/22464#issuecomment-7246488255 (2 machine reports)
+11-28 22:05:51 post: looked at 295, posted 20, off the queue without a post 266, need a look 9; 119 still queued

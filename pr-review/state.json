@@ -1,0 +1,490 @@
+{
+ "pending": {
+  "10007": [
+   "gha-windows-2022-full",
+   "gha-windows-2025-full"
+  ],
+  "10113": [
+   "gha-windows-2025-full",
+   "gha-windows-2022-full"
+  ],
+  "10193": [
+   "gha-windows-2022-full",
+   "gha-linux-westmere",
+   "gha-linux-sandybridge",
+   "gha-windows-2025-full"
+  ],
+  "10226": [
+   "gha-windows-2022-full",
+   "gha-windows-2025-full"
+  ],
+  "10351": [
+   "gha-windows-2025-full",
+   "gha-windows-2022-full"
+  ],
+  "10359": [
+   "gha-windows-2025-full",
+   "gha-windows-2022-full"
+  ],
+  "10409": [
+   "gha-windows-2025-full",
+   "gha-windows-2022-full"
+  ],
+  "10442": [
+   "gha-windows-2025-full",
+   "gha-windows-2022-full"
+  ],
+  "10443": [
+   "gha-windows-2022-full",
+   "gha-windows-2025-full"
+  ],
+  "10645": [
+   "gha-windows-2025-full",
+   "gha-windows-2022-full"
+  ],
+  "11630": [
+   "gha-windows-2022-full",
+   "gha-windows-2025-full"
+  ],
+  "11831": [
+   "gha-windows-2022-full",
+   "gha-windows-2025-full"
+  ],
+  "13589": [
+   "gha-windows-2022-full",
+   "gha-linux-sandybridge",
+   "gha-windows-2025-full",
+   "gha-linux-westmere"
+  ],
+  "14871": [
+   "gha-windows-2025-full",
+   "gha-windows-2022-full"
+  ],
+  "14915": [
+   "gha-windows-2022-full",
+   "gha-windows-2025-full"
+  ],
+  "15314": [
+   "gha-windows-2025-full",
+   "gha-windows-2022-full"
+  ],
+  "16052": [
+   "gha-windows-2022-full",
+   "gha-windows-2025-full"
+  ],
+  "16538": [
+   "gha-windows-11-arm-relinker",
+   "gha-linux-sandybridge",
+   "gha-windows-2022-relinker",
+   "gha-linux-westmere"
+  ],
+  "16880": [
+   "gha-windows-2022-full",
+   "gha-windows-2025-full"
+  ],
+  "17144": [
+   "gha-windows-2025-full",
+   "gha-windows-2022-full"
+  ],
+  "17496": [
+   "gha-windows-2025-full",
+   "gha-windows-2022-full"
+  ],
+  "17611": [
+   "gha-windows-2025-full",
+   "gha-windows-2022-full"
+  ],
+  "18112": [
+   "gha-windows-2022-full",
+   "gha-windows-2025-full"
+  ],
+  "18241": [
+   "gha-windows-2025-full",
+   "gha-windows-2022-full"
+  ],
+  "18244": [
+   "gha-windows-2025-full",
+   "gha-windows-2022-full"
+  ],
+  "18245": [
+   "gha-windows-2025-full",
+   "gha-windows-2022-full"
+  ],
+  "18400": [
+   "gha-windows-2022-full",
+   "gha-windows-2025-full"
+  ],
+  "18405": [
+   "gha-windows-2025-full",
+   "gha-windows-2022-full"
+  ],
+  "19033": [
+   "gha-windows-2025-full",
+   "gha-windows-2022-full"
+  ],
+  "19044": [
+   "gha-windows-2022-full",
+   "gha-windows-2025-full"
+  ],
+  "19130": [
+   "gha-windows-2025-full",
+   "gha-windows-2022-full"
+  ],
+  "19486": [
+   "gha-windows-2022-full",
+   "gha-windows-2025-full",
+   "gha-linux-sandybridge",
+   "gha-linux-westmere"
+  ],
+  "19542": [
+   "gha-windows-2025-full",
+   "gha-windows-2022-full"
+  ],
+  "19579": [
+   "gha-windows-2022-full",
+   "gha-windows-2025-full"
+  ],
+  "19602": [
+   "gha-windows-2025-full",
+   "gha-windows-2022-full"
+  ],
+  "19608": [
+   "gha-windows-2022-full",
+   "gha-windows-2025-full"
+  ],
+  "19620": [
+   "gha-windows-2022-full",
+   "gha-windows-2025-full"
+  ],
+  "19678": [
+   "gha-windows-2025-full",
+   "gha-windows-2022-full"
+  ],
+  "19686": [
+   "gha-windows-2025-full",
+   "gha-windows-2022-full"
+  ],
+  "19693": [
+   "gha-windows-2025-full",
+   "gha-windows-2022-full"
+  ],
+  "19697": [
+   "gha-windows-2025-full",
+   "gha-windows-2022-full"
+  ],
+  "19710": [
+   "gha-windows-2022-full",
+   "gha-windows-2025-full"
+  ],
+  "19711": [
+   "gha-windows-2022-full",
+   "gha-windows-2025-full"
+  ],
+  "19773": [
+   "gha-windows-2022-full",
+   "gha-windows-2025-full"
+  ],
+  "19780": [
+   "gha-windows-2022-full",
+   "gha-windows-2025-full"
+  ],
+  "19804": [
+   "gha-windows-2022-relinker",
+   "gha-windows-11-arm-relinker"
+  ],
+  "19821": [
+   "gha-windows-2025-full",
+   "gha-windows-2022-full"
+  ],
+  "19823": [
+   "gha-windows-2022-full",
+   "gha-windows-2025-full"
+  ],
+  "19830": [
+   "gha-windows-2025-full",
+   "gha-windows-2022-full"
+  ],
+  "19839": [
+   "gha-windows-2022-full",
+   "gha-windows-2025-full"
+  ],
+  "19852": [
+   "gha-windows-2025-full",
+   "gha-windows-2022-full"
+  ],
+  "19904": [
+   "gha-windows-2025-full",
+   "gha-windows-2022-full"
+  ],
+  "19943": [
+   "gha-windows-2022-full",
+   "gha-windows-2025-full"
+  ],
+  "19951": [
+   "gha-windows-2022-full",
+   "gha-windows-2025-full"
+  ],
+  "19967": [
+   "gha-windows-2022-full",
+   "gha-windows-2025-full"
+  ],
+  "20010": [
+   "gha-windows-2022-full",
+   "gha-windows-2025-full"
+  ],
+  "20030": [
+   "gha-windows-2025-full",
+   "gha-windows-2022-full"
+  ],
+  "20041": [
+   "gha-windows-2022-full",
+   "gha-windows-2025-full"
+  ],
+  "20063": [
+   "gha-windows-2025-full",
+   "gha-windows-2022-full"
+  ],
+  "20070": [
+   "gha-windows-2022-full",
+   "gha-windows-2025-full"
+  ],
+  "20130": [
+   "gha-windows-2022-full",
+   "gha-windows-2025-full"
+  ],
+  "20132": [
+   "gha-windows-2025-full",
+   "gha-windows-2022-full"
+  ],
+  "20153": [
+   "gha-windows-2022-full",
+   "gha-windows-2025-full"
+  ],
+  "20161": [
+   "gha-windows-2025-full",
+   "gha-windows-2022-full"
+  ],
+  "20183": [
+   "gha-windows-2022-full",
+   "gha-windows-2025-full"
+  ],
+  "20186": [
+   "gha-windows-2022-full",
+   "gha-windows-2025-full"
+  ],
+  "20248": [
+   "gha-windows-2022-full",
+   "gha-windows-2025-full"
+  ],
+  "20291": [
+   "gha-windows-2022-full",
+   "gha-windows-2025-full"
+  ],
+  "20304": [
+   "gha-windows-2025-full",
+   "gha-windows-2022-full"
+  ],
+  "20314": [
+   "gha-windows-2022-full",
+   "gha-windows-2025-full"
+  ],
+  "20316": [
+   "gha-windows-2022-full",
+   "gha-windows-2025-full"
+  ],
+  "20317": [
+   "gha-windows-2022-full",
+   "gha-windows-2025-full"
+  ],
+  "20326": [
+   "gha-windows-2025-full",
+   "gha-windows-2022-full"
+  ],
+  "20344": [
+   "gha-windows-2025-full",
+   "gha-windows-2022-full"
+  ],
+  "20372": [
+   "gha-windows-2022-full",
+   "gha-windows-2025-full"
+  ],
+  "20389": [
+   "gha-linux-sandybridge",
+   "gha-linux-westmere",
+   "gha-windows-2025-full",
+   "gha-windows-2022-full"
+  ],
+  "20518": [
+   "gha-windows-2025-full",
+   "gha-windows-2022-full"
+  ],
+  "20519": [
+   "gha-windows-2025-full",
+   "gha-windows-2022-full"
+  ],
+  "20587": [
+   "gha-windows-2025-full",
+   "gha-windows-2022-full"
+  ],
+  "20678": [
+   "gha-windows-2022-full",
+   "gha-windows-2025-full"
+  ],
+  "20763": [
+   "gha-windows-2025-full",
+   "gha-windows-2022-full"
+  ],
+  "20855": [
+   "gha-windows-2022-full",
+   "gha-windows-2025-full"
+  ],
+  "20938": [
+   "gha-windows-2022-full",
+   "gha-windows-2025-full"
+  ],
+  "20989": [
+   "gha-windows-2022-full",
+   "gha-windows-2025-full"
+  ],
+  "21000": [
+   "gha-windows-2025-full",
+   "gha-windows-2022-full"
+  ],
+  "21045": [
+   "gha-windows-2022-full",
+   "gha-windows-2025-full"
+  ],
+  "21081": [
+   "gha-windows-2022-full",
+   "gha-windows-2025-full"
+  ],
+  "21115": [
+   "gha-windows-2025-full",
+   "gha-windows-2022-full"
+  ],
+  "21167": [
+   "gha-windows-2022-full",
+   "gha-windows-2025-full"
+  ],
+  "21238": [
+   "gha-windows-2025-full"
+  ],
+  "21247": [
+   "gha-windows-2025-full",
+   "gha-windows-2022-full"
+  ],
+  "21265": [
+   "gha-windows-2022-full",
+   "gha-windows-2025-full"
+  ],
+  "21485": [
+   "gha-windows-2022-full",
+   "gha-windows-2025-full"
+  ],
+  "21670": [
+   "gha-windows-2022-full",
+   "gha-windows-2025-full"
+  ],
+  "21684": [
+   "gha-windows-2022-full",
+   "gha-windows-2025-full"
+  ],
+  "21692": [
+   "gha-windows-2025-full",
+   "gha-windows-2022-full"
+  ],
+  "21702": [
+   "gha-windows-2025-full",
+   "gha-windows-2022-full"
+  ],
+  "21706": [
+   "gha-windows-2025-full",
+   "gha-windows-2022-full"
+  ],
+  "21763": [
+   "gha-windows-2022-full",
+   "gha-windows-2025-full"
+  ],
+  "21963": [
+   "gha-windows-2022-full",
+   "gha-windows-2025-full"
+  ],
+  "22048": [
+   "gha-windows-2025-full",
+   "gha-windows-2022-full"
+  ],
+  "22156": [
+   "gha-windows-2025-full",
+   "gha-windows-2022-full"
+  ],
+  "22160": [
+   "gha-windows-2022-full",
+   "gha-windows-2025-full"
+  ],
+  "22252": [
+   "gha-windows-2022-relinker",
+   "gha-windows-11-arm-relinker"
+  ],
+  "22461": [
+   "gha-windows-2025-full",
+   "gha-windows-2022-full"
+  ],
+  "22466": [
+   "gha-windows-11-arm-relinker",
+   "gha-windows-2022-relinker",
+   "gha-linux-sandybridge",
+   "gha-linux-westmere"
+  ],
+  "23482": [
+   "gha-windows-2022-full",
+   "gha-windows-2025-full"
+  ],
+  "23548": [
+   "gha-windows-2025-full",
+   "gha-windows-2022-full"
+  ],
+  "24415": [
+   "gha-windows-2022-full",
+   "gha-windows-2025-full"
+  ],
+  "24434": [
+   "gha-windows-2022-full",
+   "gha-windows-2025-full"
+  ],
+  "26040": [
+   "gha-windows-2025-full",
+   "gha-windows-2022-full"
+  ],
+  "26145": [
+   "gha-windows-2022-full",
+   "gha-windows-2025-full"
+  ],
+  "27194": [
+   "gha-windows-2025-full"
+  ],
+  "27356": [
+   "gha-windows-2025-full"
+  ],
+  "7689": [
+   "gha-windows-2025-full",
+   "gha-windows-2022-full"
+  ],
+  "8246": [
+   "gha-windows-2022-full",
+   "gha-windows-2025-full"
+  ],
+  "9749": [
+   "gha-windows-2025-full",
+   "gha-windows-2022-full"
+  ],
+  "9790": [
+   "gha-windows-2022-full",
+   "gha-windows-2025-full"
+  ],
+  "9969": [
+   "gha-windows-2025-full",
+   "gha-windows-2022-full"
+  ]
+ },
+ "seen": {}
+}
