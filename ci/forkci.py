@@ -1,7 +1,7 @@
 """Tests every open upstream PR on free GitHub-hosted runners in the public fork (11-09). Offline: gh + git, no Claude.
 
-The fork branch `prtest-runner` (checked out next to this script as forkci/) holds .github/workflows/fork-prtest.yml and queue.json.
-Each `tick` (.github/workflows/pr-testing.yml in ycbuzi/anyps5-tools, every 30 minutes):
+The fork branch `prtest-runner` (local clone C:/AnyPS5-work/forkci) holds .github/workflows/fork-prtest.yml and queue.json.
+Each `tick` (scheduled task "AnyPS5 fork CI", every 30 minutes):
   1. collect: downloads finished runs' artifacts, compares each PR's failures with main's from the same run and writes
      _reports/pr-review/<PR>/gha-<os>-<kind>.md, adding the PR to the review queue (prreports.py queue).
   2. plan: when no run is queued or running, picks up to BATCH untested PR heads (newest first), classifies them by
@@ -37,6 +37,10 @@ RELINKER = re.compile(r"^(core/relinker/|tools/|cmake/)|^CMakeLists\.txt$")
 DOCS = re.compile(r"^docs/|\.md$")
 CPU = re.compile(r"^(core/relinker/|cmake/)|^CMakeLists\.txt$")
 CPU_JOB = ("linux", "cpu")
+# Same pattern as prpost.GPU_PATHS: a PR that changes GPU code also gets the lavapipe job (fork-gpu.yml, gpu-queue.json).
+GPU = re.compile(r"libSceAgc|ShaderRecompiler|libSceVideoOut|libSceGnm|Vulkan|shader", re.I)
+GPU_JOB = "lavapipe/gpu"
+GPU_BATCH = 6
 JOBS = {"full": [("windows-2025", "full"), ("windows-2022", "full")],
         "relinker": [("windows-2022", "relinker"), ("windows-11-arm", "relinker")]}
 
@@ -61,9 +65,12 @@ def gh_json(args, seconds=300):
 
 def load():
     try:
-        return json.loads(STATE.read_text(encoding="utf-8"))
+        s = json.loads(STATE.read_text(encoding="utf-8"))
     except (OSError, ValueError):
-        return {"tested": {}, "collected": [], "kinds": {}}
+        s = {}
+    for key, empty in (("tested", {}), ("collected", []), ("kinds", {}), ("gpu_queued", {})):
+        s.setdefault(key, empty)
+    return s
 
 
 def save(s):
@@ -121,7 +128,11 @@ def collect(s):
                 if a.get("status", "").startswith("emulator-"):
                     log(f"run {rid}: #{pr} {a.get('os')}/{a.get('kind')} not counted: {a.get('status')}")
                     continue
-                write_report(a, mains.get((a.get("os"), a.get("kind"))))
+                if a.get("os") == "lavapipe":
+                    write_gpu_report(a)
+                    s["gpu_queued"].pop(pr, None)
+                else:
+                    write_report(a, mains.get((a.get("os"), a.get("kind"))))
                 s["tested"].setdefault(pr, {})[a.get("job") or f"{a.get('os')}/{a.get('kind')}"] = a.get("head", "")
                 mark_pending(pr, f"gha-{a.get('os')}-{a.get('kind')}")
                 n += 1
@@ -174,10 +185,34 @@ def write_report(a, main_fails):
     (dest / f"gha-{os_}-{kind}.md").write_text("\n".join(r) + "\n", encoding="utf-8")
 
 
+def write_gpu_report(a):
+    """gha-lavapipe-gpu.md, read by prpost.py: its "result:" line is clean, regression or not tested."""
+    pr, status, rc = a["pr"], a.get("status", ""), a.get("gate_rc", "")
+    r = [f"# #{pr} GPU tests on lavapipe (Mesa software Vulkan), GitHub-hosted runner in the fork", f"run: {a.get('url', '')}",
+         f"head {a.get('head', '')[:10]} merged into main {a.get('main', '')[:10]} as {a.get('merged', '')[:10]}; device {a.get('device', '')}; "
+         f"driver {a.get('driver', '')}; GCC {a.get('gcc', '')}; runner {a.get('runner', '')}",
+         f"vulkan_validation_gate.py exit {rc or '-'} in {a.get('gate_sec', '-')}s; {a.get('tests', '0')} tests ({a.get('areas', '')}), each run twice on both sides",
+         f"new validation messages: {a.get('new') if a.get('new') not in (None, '', '{}') else 'none'}",
+         f"problems: {a.get('problems') if a.get('problems') not in (None, '', '[]') else 'none'}"]
+    if status != "tested":
+        result = f"not tested: {status}"
+    else:
+        result = {"0": "clean", "1": "regression"}.get(rc, f"not tested: gate exit {rc}")
+    r.append(f"result: {result}")
+    d = a["_dir"]
+    for f in sorted(d.glob("*-errors.txt")):
+        r += ["", f"## {f.stem}", "```", f.read_text(encoding="utf-8", errors="replace")[:4000], "```"]
+    if (d / "gate.log").exists() and result != "clean":
+        r += ["", "## gate.log (end)", "```", "".join((d / "gate.log").read_text(encoding="utf-8", errors="replace").splitlines(True)[-60:]), "```"]
+    dest = OUT / pr
+    dest.mkdir(parents=True, exist_ok=True)
+    (dest / "gha-lavapipe-gpu.md").write_text("\n".join(r) + "\n", encoding="utf-8")
+
+
 def kind_of(s, pr, head):
     k = s["kinds"].get(pr)
-    if k and k[0] == head and len(k) > 2:
-        return k[1], k[2]
+    if k and k[0] == head and len(k) > 3:
+        return k[1], k[2], k[3]
     rc, out, err = run(["gh", "api", "--paginate", f"repos/{UP}/pulls/{pr}/files?per_page=100", "--jq", ".[].filename"], 120)
     if rc:
         raise RuntimeError(f"files of #{pr}: {err.strip()[:200]}")
@@ -189,8 +224,9 @@ def kind_of(s, pr, head):
     else:
         k = "full"
     cpu = k != "docs" and any(CPU.search(p) for p in paths)
-    s["kinds"][pr] = [head, k, cpu]
-    return k, cpu
+    gpu = k == "full" and any(GPU.search(p) for p in paths)
+    s["kinds"][pr] = [head, k, cpu, gpu]
+    return k, cpu, gpu
 
 
 def stuck(r, hours=12):
@@ -211,16 +247,20 @@ def plan(s):
         log(f"listing PRs failed: {err.strip()[:200]}")
         return
     main = gh_json(["api", f"repos/{UP}/commits/main", "--jq", "{sha: .sha}"])["sha"]
-    queue, used = [], set()
+    queue, used, gpu_queue = [], set(), []
+    # A lavapipe job that never reported (run failed before uploading) is queued again after 12 hours.
+    s["gpu_queued"] = {pr: v for pr, v in s["gpu_queued"].items() if time.time() - v[1] < 12 * 3600}
     for line in out.splitlines():
         if len(queue) >= BATCH * 2:
             break
         num, head, draft = line.split("\t")
         if draft == "true":
             continue
-        k, cpu = kind_of(s, num, head)
+        k, cpu, gpu = kind_of(s, num, head)
         if k == "docs":
             continue
+        if gpu and len(gpu_queue) < GPU_BATCH and s["tested"].get(num, {}).get(GPU_JOB) != head and s["gpu_queued"].get(num, [""])[0] != head:
+            gpu_queue.append({"pr": num, "head": head, "main": main})
         todo = [(o, kk) for o, kk in JOBS[k] + ([CPU_JOB] if cpu else []) if s["tested"].get(num, {}).get(f"{o}/{kk}") != head]
         if not todo:
             continue
@@ -229,19 +269,28 @@ def plan(s):
         for o, kk in todo:
             queue.append({"pr": num, "head": head, "main": main, "os": o, "kind": kk})
             used.add((o, kk))
-    if not queue:
+    if not queue and not gpu_queue:
         return
-    queue += [{"pr": "0", "head": main, "main": main, "os": o, "kind": kk} for o, kk in sorted(used)]
     stamp = time.strftime("%Y%m%d-%H%M%S")
-    for e in queue:
-        e["batch"] = stamp
-    (CLONE / "queue.json").write_text(json.dumps(queue, indent=1) + "\n", encoding="utf-8")
-    prs = sorted({e["pr"] for e in queue if e["pr"] != "0"}, key=int)
-    run(["git", "add", "queue.json"], cwd=CLONE)
+    files = []
+    if gpu_queue:
+        for e in gpu_queue:
+            e["batch"] = stamp
+            s["gpu_queued"][e["pr"]] = [e["head"], int(time.time())]
+        (CLONE / "gpu-queue.json").write_text(json.dumps(gpu_queue, indent=1) + "\n", encoding="utf-8")
+        files.append("gpu-queue.json")
+    if queue:
+        queue += [{"pr": "0", "head": main, "main": main, "os": o, "kind": kk} for o, kk in sorted(used)]
+        for e in queue:
+            e["batch"] = stamp
+        (CLONE / "queue.json").write_text(json.dumps(queue, indent=1) + "\n", encoding="utf-8")
+        files.append("queue.json")
+    prs = sorted({e["pr"] for e in queue + gpu_queue if e["pr"] != "0"}, key=int)
+    run(["git", "add"] + files, cwd=CLONE)
     rc, _, err = run(["git", "-c", "user.name=ycbuzi", "-c", "user.email=ycbuzi@users.noreply.github.com", "commit", "-q", "-m",
                       f"test: queue {' '.join('#' + p for p in prs)}"], cwd=CLONE)
     rc2, _, err2 = run(["git", "push", "-q", "origin", BRANCH], 300, cwd=CLONE)
-    log(f"queued {len(queue)} jobs for {' '.join(prs)} on main {main[:10]}" + (f"; push failed: {err2.strip()[:200]}" if rc2 else ""))
+    log(f"queued {len(queue)} jobs and {len(gpu_queue)} lavapipe GPU jobs for {' '.join(prs)} on main {main[:10]}" + (f"; push failed: {err2.strip()[:200]}" if rc2 else ""))
 
 
 def main():

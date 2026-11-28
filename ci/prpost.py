@@ -13,7 +13,7 @@ For every PR in the review queue (prreports.py) it reads _reports/pr-review/<PR>
 
     python prpost.py plan [--limit N]     show what would be posted, post nothing
     python prpost.py post [--limit N]     post up to N comments (default 20), 25 s apart
-.github/workflows/pr-testing.yml runs `post --limit 20` every 30 minutes, after forkci.py tick.
+Scheduled task "AnyPS5 PR posts" runs `post --limit 20` every 30 minutes.
 """
 import json
 import re
@@ -56,6 +56,18 @@ def field(text, pattern):
 def read_report(path):
     text = path.read_text(encoding="utf-8", errors="replace")
     r = {"file": path.name, "head": field(text, r"head ([0-9a-f]{7,40})"), "text": text}
+    if path.name == "gha-lavapipe-gpu.md":
+        result = field(text, r"^result: (.*)$")
+        r["state"] = {"clean": "clean", "regression": "attention"}.get(result, "untested")
+        r["why"] = result
+        r["new"] = field(text, r"^new validation messages: (.*)$")
+        r["build_ok"] = True
+        r["link"] = field(text, r"^run: (\S+)")
+        r["tests"] = field(text, r"; (\d+) tests \(")
+        r["areas"] = field(text, r"\d+ tests \(([^)]*)\)")
+        r["driver"] = field(text, r"; driver ([^;]*);")
+        r["main"] = field(text, r"merged into main ([0-9a-f]+)")
+        return r
     if text.lstrip("\ufeff").startswith("# #") and "\nnot tested:" in text:
         r["state"] = "untested"
         r["why"] = field(text, r"^not tested: (\w+)")
@@ -96,6 +108,27 @@ GPU_NOTE = ("**Not covered: GPU.** This pull request changes GPU code, and the G
             "changed GPU paths; they still need a run on a real GPU.")
 
 
+LAVAPIPE_HW_NOTE = ("**Not covered: GPU hardware.** lavapipe runs Vulkan on the CPU, so this says nothing about how real GPU "
+                    "drivers handle the changed paths.")
+FORKCI_STATE = Path(__file__).parent / "reports" / "forkci" / "state.json"
+
+
+def lavapipe_line(r):
+    link = f" [run]({r['link']})" if r["link"] else ""
+    return (f"**GPU (software Vulkan):** {r['tests']} GPU tests ({r['areas']}) passed twice on Mesa lavapipe ({r['driver']}) on a "
+            f"GitHub-hosted Ubuntu 24.04 runner, with the Khronos validation layer on and the shader cache off, alongside main "
+            f"`{r['main']}`: no Vulkan validation message appears that main does not also produce.{link}")
+
+
+def gpu_waiting(pr, head):
+    """forkci.py queued a lavapipe job for this head less than 12 hours ago and its report is not in yet."""
+    try:
+        q = json.loads(FORKCI_STATE.read_text(encoding="utf-8")).get("gpu_queued", {}).get(pr)
+    except (OSError, ValueError):
+        return False
+    return bool(q) and head.startswith(q[0][:10]) and time.time() - q[1] < 12 * 3600
+
+
 def touches_gpu(pr):
     files = gh(["api", "--paginate", f"repos/{REPO}/pulls/{pr}/files?per_page=100", "--jq", ".[].filename"])
     return any(GPU_PATHS.search(f) for f in files.splitlines())
@@ -106,7 +139,7 @@ def our_comments(pr):
     return out
 
 
-def compose(pr, head, reports, gpu=False):
+def compose(pr, head, reports, gpu=False, lavapipe=None):
     lines = [f"<!-- anyps5-test-report {head[:10]} -->",
              f"Tested `{head[:10]}` merged into main, with the whole ctest suite on each machine below. Nothing fails that does not also fail on main on the same machine.", ""]
     for r in reports:
@@ -114,7 +147,9 @@ def compose(pr, head, reports, gpu=False):
         extra = f" {len(names)} of the failing tests fail on main too." if names else ""
         link = f" [run]({r['link']})" if r["link"] else ""
         lines.append(f"- {r['where']}: {r['runs'] or 'tests ran'}.{extra}{link}")
-    if gpu and any(r["file"].startswith("gha-") for r in reports):
+    if gpu and lavapipe:
+        lines += ["", lavapipe_line(lavapipe), "", LAVAPIPE_HW_NOTE]
+    elif gpu and any(r["file"].startswith("gha-") for r in reports):
         lines += ["", GPU_NOTE]
     lines += ["", "AI-assisted: yes (Claude Code); the runs are automated, this summary was written from their reports."]
     return "\n".join(lines) + "\n"
@@ -144,7 +179,8 @@ def main():
             continue
         reports = [read_report(f) for f in files]
         current = [r for r in reports if r["head"] and head.startswith(r["head"])]
-        tested = [r for r in current if r["state"] != "untested"]
+        lava = next((r for r in current if r["file"] == "gha-lavapipe-gpu.md"), None)
+        tested = [r for r in current if r["state"] != "untested" and r is not lava]
         if not tested:
             s["pending"].pop(pr, None); dropped += 1
             log(f"#{pr}: no report for head {head[:10]} that tested ({', '.join(sorted({r.get('why', 'older head') for r in reports if r not in tested})) or 'none'})")
@@ -168,13 +204,15 @@ def main():
         except Exception as e:
             log(f"#{pr}: file list failed: {e}")
             continue
-        # Blu 11-11: "we don't have to post until all the test is completely green". A PR that changes GPU code waits
-        # for a clean GPU run on the PC (gpu-<os>.md from gpu_prtest.ps1, queued in gpu-queue.json) before anything is posted.
-        gpu_reports = [r for r in current if r["file"].startswith("gpu-")]
-        if gpu and any(r["state"] != "clean" for r in gpu_reports):
-            review.append((pr, head, [r for r in gpu_reports if r["state"] != "clean"]))
+        # Blu 11-11: "we don't have to post until all the test is completely green". A PR that changes GPU code waits for
+        # its lavapipe job (fork-gpu.yml, up to 12 hours); a regression there goes to needs-review.md, not to the PR.
+        if gpu and not lava and gpu_waiting(pr, head):
+            log(f"#{pr}: waiting for its lavapipe GPU report")
             continue
-        body = compose(pr, head, tested, gpu and not gpu_reports)
+        if gpu and lava and lava["state"] == "attention":
+            review.append((pr, head, [lava]))
+            continue
+        body = compose(pr, head, tested, gpu, lava if lava and lava["state"] == "clean" else None)
         if cmd == "post":
             tmp = OUT / f".post-{pr}.md"
             tmp.write_text(body, encoding="utf-8")
