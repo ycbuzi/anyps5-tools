@@ -1,0 +1,69 @@
+# Tests open boykopovar/AnyPS5 pull requests on GitHub-hosted runners and posts clean results. Runs only on GitHub.
+#   ci/forkci.py tick  -> collects finished runs of "Fork PR tests" in ycbuzi/AnyPS5 and queues the next batch
+#                         by pushing queue.json to its prtest-runner branch
+#   ci/prpost.py post  -> comments on PRs whose results are clean; the rest go to pr-review/needs-review.md
+# State (what was tested, what is queued, logs, reports) lives on this repo's ci-state branch.
+# Needs the secret ANYPS5_CI_TOKEN: a classic token of ycbuzi with the public_repo scope. Without it every run skips.
+name: PR testing
+on:
+  schedule:
+    - cron: "7,37 * * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: write
+concurrency:
+  group: pr-testing
+  cancel-in-progress: false
+jobs:
+  tick:
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    env:
+      GH_TOKEN: ${{ secrets.ANYPS5_CI_TOKEN }}
+    steps:
+      - name: Token check
+        if: env.GH_TOKEN == ''
+        run: echo "::warning::ANYPS5_CI_TOKEN is not set, nothing to do"
+      - uses: actions/checkout@v4
+        if: env.GH_TOKEN != ''
+        with:
+          path: tools
+      - uses: actions/checkout@v4
+        if: env.GH_TOKEN != ''
+        with:
+          ref: ci-state
+          path: work/reports
+      - uses: actions/checkout@v4
+        if: env.GH_TOKEN != ''
+        with:
+          repository: ycbuzi/AnyPS5
+          ref: prtest-runner
+          token: ${{ secrets.ANYPS5_CI_TOKEN }}
+          path: work/forkci
+      - name: Collect finished runs, queue the next batch
+        if: env.GH_TOKEN != ''
+        working-directory: work
+        run: |
+          cp ../tools/ci/*.py .
+          python3 -I forkci.py tick
+          python3 -I forkci.py status
+      - name: Post clean results
+        if: env.GH_TOKEN != ''
+        working-directory: work
+        run: python3 -I prpost.py post --limit 20
+      - name: Save state
+        if: always() && env.GH_TOKEN != ''
+        working-directory: work/reports
+        run: |
+          git config user.name ycbuzi
+          git config user.email ycbuzi@users.noreply.github.com
+          git add -A
+          git diff --cached --quiet || git commit -q -m "state $(date -u '+%F %H:%M')"
+          git push -q origin HEAD:ci-state
+      - name: Keep the schedule from going idle
+        if: always()
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X PUT "repos/${{ github.repository }}/actions/workflows/pr-testing.yml/enable"
