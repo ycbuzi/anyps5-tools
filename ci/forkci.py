@@ -107,6 +107,28 @@ def mark_pending(pr, tag):
 
 
 def collect(s):
+    learned = set()
+    try:
+        _collect(s, learned)
+    finally:
+        save_not_vulkan(learned)
+
+
+def save_not_vulkan(names):
+    """Adds tests a lavapipe run found to never open Vulkan to not_vulkan.txt on the runner branch (gpu_select.py skips them)."""
+    f = CLONE / "not_vulkan.txt"
+    old = set(f.read_text(encoding="utf-8").split()) if f.exists() else set()
+    if not names - old:
+        return
+    f.write_text("\n".join(sorted(old | names)) + "\n", encoding="utf-8", newline="\n")
+    run(["git", "add", "not_vulkan.txt"], cwd=CLONE)
+    run(["git", "-c", "user.name=ycbuzi", "-c", "user.email=ycbuzi@users.noreply.github.com", "commit", "-q", "-m",
+         f"gpu: {len(names - old)} more tests that never open Vulkan"], cwd=CLONE)
+    rc, _, err = run(["git", "push", "-q", "origin", BRANCH], 300, cwd=CLONE)
+    log(f"not_vulkan.txt: +{len(names - old)}" + (f"; push failed: {err.strip()[:200]}" if rc else ""))
+
+
+def _collect(s, learned):
     for r in runs():
         rid = str(r["databaseId"])
         if r["status"] != "completed" or rid in s["collected"]:
@@ -131,6 +153,7 @@ def collect(s):
                 if a.get("os") == "lavapipe":
                     write_gpu_report(a)
                     s["gpu_queued"].pop(pr, None)
+                    learned |= set(a.get("not_vulkan", "").split())
                 else:
                     write_report(a, mains.get((a.get("os"), a.get("kind"))))
                 s["tested"].setdefault(pr, {})[a.get("job") or f"{a.get('os')}/{a.get('kind')}"] = a.get("head", "")
@@ -194,6 +217,8 @@ def write_gpu_report(a):
          f"vulkan_validation_gate.py exit {rc or '-'} in {a.get('gate_sec', '-')}s; {a.get('tests', '0')} tests ({a.get('areas', '')}), each run twice on both sides",
          f"new validation messages: {a.get('new') if a.get('new') not in (None, '', '{}') else 'none'}",
          f"problems: {a.get('problems') if a.get('problems') not in (None, '', '[]') else 'none'}"]
+    if a.get("not_vulkan", "").strip():
+        r.append(f"left out (pass without opening Vulkan, so the gate cannot check them): {a['not_vulkan'].strip()}")
     if status != "tested":
         result = f"not tested: {status}"
     else:
