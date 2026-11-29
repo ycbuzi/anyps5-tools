@@ -420,3 +420,10 @@
 11-29 07:54:35 #9749: no report for head df176da31d that tested (older head)
 11-29 07:54:37 #8246: posted https://github.com/boykopovar/AnyPS5/pull/8246#issuecomment-7252766039 (2 machine reports)
 11-29 07:55:03 post: looked at 45, posted 6, off the queue without a post 22, need a look 17; 17 still queued
+11-29 08:49:32 #28218: no report for head df657f4f26 that tested (regression)
+11-29 08:49:33 #28216: no report for head a104ba5cf1 that tested (clean)
+11-29 08:49:34 #28214: no report for head 8a15fcd595 that tested (clean)
+11-29 08:49:36 #28093: no report for head 9391748b23 that tested (clean)
+11-29 08:49:40 #26012: no report for head 59ed84ad16 that tested (clean)
+11-29 08:49:44 #22692: no report for head 6ef5f0500a that tested (regression)
+11-29 08:49:48 post: looked at 23, posted 0, off the queue without a post 6, need a look 17; 17 still queued
