@@ -1,4 +1,4 @@
 # #20519 on windows-2022 (full build), GitHub-hosted runner in the fork
-run: https://github.com/ycbuzi/AnyPS5/actions/runs/45388337887
-head 2d7f1418e4 merged into main 1da991f9bb as ; runner win22 20261116.370.1; WinLibs GCC 14.2.0
+run: https://github.com/ycbuzi/AnyPS5/actions/runs/46261322215
+head 503eef76a7 merged into main afc754e4c2 as ; runner win22 20261123.376.1; WinLibs GCC 14.2.0
 not tested: conflict (stale = PR has newer commits; conflict = does not merge into main; configure-failed = see run; emulator-not-trapping / emulator-not-applied = the QEMU lane could not prove the CPU model)

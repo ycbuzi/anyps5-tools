@@ -501,3 +501,22 @@
 11-29 15:28:04 #27688: no report for head 3068420b2a that tested (clean, older head)
 11-29 15:28:15 #22029: no report for head 4398f790da that tested (not tested: gate exit 2)
 11-29 15:28:21 post: looked at 35, posted 0, off the queue without a post 3, need a look 30; 32 still queued
+11-29 16:25:23 #28249: no report for head 50c46b0bcc that tested (stale)
+11-29 16:25:25 #28248: posted https://github.com/boykopovar/AnyPS5/pull/28248#issuecomment-7258891259 (2 machine reports)
+11-29 16:25:52 #28246: posted https://github.com/boykopovar/AnyPS5/pull/28246#issuecomment-7258897064 (2 machine reports)
+11-29 16:26:18 #28245: closed, nothing posted
+11-29 16:26:18 #28244: closed, nothing posted
+11-29 16:26:20 #28242: posted https://github.com/boykopovar/AnyPS5/pull/28242#issuecomment-7258903148 (2 machine reports)
+11-29 16:26:48 #28240: posted https://github.com/boykopovar/AnyPS5/pull/28240#issuecomment-7258909112 (2 machine reports)
+11-29 16:27:15 #28237: posted https://github.com/boykopovar/AnyPS5/pull/28237#issuecomment-7258915143 (2 machine reports)
+11-29 16:27:45 #28197: waiting for its lavapipe GPU report
+11-29 16:27:50 #28088: waiting for its lavapipe GPU report
+11-29 16:27:52 #27886: no report for head 3609cd6deb that tested (older head)
+11-29 16:27:52 #27782: we already posted a test report on it
+11-29 16:27:53 #27670: no report for head 3c57860ec8 that tested (stale)
+11-29 16:27:59 #26672: posted https://github.com/boykopovar/AnyPS5/pull/26672#issuecomment-7258924802 (2 machine reports)
+11-29 16:28:33 #22546: no report for head ee15f3ca0b that tested (conflict)
+11-29 16:28:36 #21691: we already posted a test report on it
+11-29 16:28:39 #20519: no report for head 503eef76a7 that tested (conflict)
+11-29 16:28:41 #18300: posted https://github.com/boykopovar/AnyPS5/pull/18300#issuecomment-7258934005 (2 machine reports)
+11-29 16:29:09 post: looked at 48, posted 7, off the queue without a post 9, need a look 30; 32 still queued
