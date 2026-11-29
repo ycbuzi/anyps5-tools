@@ -527,3 +527,7 @@
 11-29 17:13:16 #28088: waiting for its lavapipe GPU report
 11-29 17:13:29 #21464: no report for head d735065643 that tested (older head)
 11-29 17:13:33 post: looked at 32, posted 0, off the queue without a post 1, need a look 29; 31 still queued
+11-29 17:36:32 #28197: waiting for its lavapipe GPU report
+11-29 17:36:35 #28118: no report for head 957cdbd0f7 that tested (clean, older head)
+11-29 17:36:37 #28088: waiting for its lavapipe GPU report
+11-29 17:36:55 post: looked at 32, posted 0, off the queue without a post 1, need a look 29; 31 still queued
