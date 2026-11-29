@@ -429,3 +429,9 @@
 11-29 08:49:48 post: looked at 23, posted 0, off the queue without a post 6, need a look 17; 17 still queued
 11-29 08:57:42 post: looked at 17, posted 0, off the queue without a post 0, need a look 17; 17 still queued
 11-29 09:26:58 post: looked at 17, posted 0, off the queue without a post 0, need a look 17; 17 still queued
+11-29 09:56:54 #28002: we already posted a test report on it
+11-29 09:56:55 #27937: no report for head b4461c9dfc that tested (clean)
+11-29 09:57:02 #23244: no report for head cbfb79f339 that tested (clean, older head)
+11-29 09:57:03 #21960: no report for head 2c13fdb310 that tested (regression)
+11-29 09:57:05 #16880: no report for head 0252a0c16c that tested (clean, older head)
+11-29 09:57:07 post: looked at 22, posted 0, off the queue without a post 5, need a look 17; 17 still queued

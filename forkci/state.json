@@ -35,29 +35,10 @@
   "46189530382",
   "46216579618",
   "46216579603",
-  "46239924048"
+  "46239924048",
+  "46244425169"
  ],
  "gpu_queued": {
-  "16880": [
-   "0252a0c16ce65793cade71c53c0f35a5d348f3a3",
-   1795942170
-  ],
-  "21960": [
-   "2c13fdb3106753af6fc9a8dd5184c832a043efc6",
-   1795942170
-  ],
-  "23244": [
-   "cbfb79f3393db690defe9ae0c7763e0e1ff0a6d8",
-   1795942170
-  ],
-  "27937": [
-   "b4461c9dfc1acb20ce0ff4a634bbf88a62b55c59",
-   1795942170
-  ],
-  "28002": [
-   "c11d52b4739c582cd573db0cce6c2db2427f47a1",
-   1795942170
-  ],
   "28102": [
    "f362b0f0586ace5c2d3af709e58000b725a52c05",
    1795919777
@@ -479,6 +460,7 @@
    "windows-2022/relinker": "e83b778713e582f48b8eae4bb6603b7cb489ef68"
   },
   "16880": {
+   "lavapipe/gpu": "0252a0c16ce65793cade71c53c0f35a5d348f3a3",
    "windows-2022/full": "9b78127792477267a139210c1552727d971eed41",
    "windows-2025/full": "9b78127792477267a139210c1552727d971eed41"
   },
@@ -803,6 +785,9 @@
    "windows-2022/full": "7ca6f54ec969789c5ab35816bb40d4f3193970ea",
    "windows-2025/full": "7ca6f54ec969789c5ab35816bb40d4f3193970ea"
   },
+  "21960": {
+   "lavapipe/gpu": "2c13fdb3106753af6fc9a8dd5184c832a043efc6"
+  },
   "21963": {
    "windows-2022/full": "e60ea38da28dc171f7db6c192954238b8994a27e",
    "windows-2025/full": "e60ea38da28dc171f7db6c192954238b8994a27e"
@@ -905,6 +890,7 @@
    "windows-2025/full": "6c609c8254574b1c3cb0c5651ad7cb2db4586bfa"
   },
   "23244": {
+   "lavapipe/gpu": "cbfb79f3393db690defe9ae0c7763e0e1ff0a6d8",
    "windows-2022/full": "470c03180bcebc928454f3ad07fd17c43d4c4053",
    "windows-2025/full": "470c03180bcebc928454f3ad07fd17c43d4c4053"
   },
@@ -2040,7 +2026,11 @@
    "windows-2022/full": "394da33aabd505468574ecdc6787f3a221f6b11f",
    "windows-2025/full": "394da33aabd505468574ecdc6787f3a221f6b11f"
   },
+  "27937": {
+   "lavapipe/gpu": "b4461c9dfc1acb20ce0ff4a634bbf88a62b55c59"
+  },
   "28002": {
+   "lavapipe/gpu": "c11d52b4739c582cd573db0cce6c2db2427f47a1",
    "windows-2022/full": "c11d52b4739c582cd573db0cce6c2db2427f47a1",
    "windows-2025/full": "c11d52b4739c582cd573db0cce6c2db2427f47a1"
   },
