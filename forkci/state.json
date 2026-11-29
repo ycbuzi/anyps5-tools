@@ -37,21 +37,10 @@
   "46216579603",
   "46239924048",
   "46244425169",
-  "46239924030"
+  "46239924030",
+  "46254108779"
  ],
  "gpu_queued": {
-  "27688": [
-   "49d184610db8d25ede95183322a28d04b4228d00",
-   1795949302
-  ],
-  "27700": [
-   "a8ca842b59fdd76129a3ceedea664fb6774e4f75",
-   1795949302
-  ],
-  "27782": [
-   "b168da9be615e766c19486a2950c73f49ccf7c46",
-   1795949302
-  ],
   "28088": [
    "208f9c6fc651d38fc1c9d23cc3f9167f2b404f92",
    1795949302
@@ -63,14 +52,6 @@
   "28197": [
    "cf8530434eaab290f2c1aab93ba640f2ed49f0c3",
    1795942170
-  ],
-  "28216": [
-   "dde70852462e8dd152a49db2036bf446d3095a28",
-   1795949302
-  ],
-  "28228": [
-   "fa639e0c9d73852d80205f7fc3c22c4d3030eca0",
-   1795949302
   ]
  },
  "kinds": {
@@ -2157,6 +2138,15 @@
    "windows-2022/full": "38f40d4f95e7d46cc6a136f288d5075d46431d05",
    "windows-2025/full": "38f40d4f95e7d46cc6a136f288d5075d46431d05"
   },
+  "27688": {
+   "lavapipe/gpu": "49d184610db8d25ede95183322a28d04b4228d00"
+  },
+  "27700": {
+   "lavapipe/gpu": "a8ca842b59fdd76129a3ceedea664fb6774e4f75"
+  },
+  "27782": {
+   "lavapipe/gpu": "b168da9be615e766c19486a2950c73f49ccf7c46"
+  },
   "27805": {
    "windows-11-arm/relinker": "c916d39fa7e9a7172901bade07bbda0e2491d298",
    "windows-2022/relinker": "c916d39fa7e9a7172901bade07bbda0e2491d298"
@@ -2267,7 +2257,7 @@
    "windows-2022/relinker": "6bcb80d4c0781435d7fd1cc7f631e4db071c6ff6"
   },
   "28216": {
-   "lavapipe/gpu": "a104ba5cf1cfb81bf986b97915703ed2f2b0ab06",
+   "lavapipe/gpu": "dde70852462e8dd152a49db2036bf446d3095a28",
    "windows-2022/full": "a104ba5cf1cfb81bf986b97915703ed2f2b0ab06",
    "windows-2025/full": "a104ba5cf1cfb81bf986b97915703ed2f2b0ab06"
   },
@@ -2279,6 +2269,9 @@
    "lavapipe/gpu": "df657f4f268f68dc4a09d52b8012f2d7a17a3da1",
    "windows-2022/full": "df657f4f268f68dc4a09d52b8012f2d7a17a3da1",
    "windows-2025/full": "df657f4f268f68dc4a09d52b8012f2d7a17a3da1"
+  },
+  "28228": {
+   "lavapipe/gpu": "fa639e0c9d73852d80205f7fc3c22c4d3030eca0"
   },
   "7689": {
    "windows-2022/full": "75e1ccb8be178dfbda739f64a2915f0f62c411b5",
