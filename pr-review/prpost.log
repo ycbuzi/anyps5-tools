@@ -492,3 +492,6 @@
 11-29 14:44:26 #28197: waiting for its lavapipe GPU report
 11-29 14:44:31 #28088: waiting for its lavapipe GPU report
 11-29 14:44:54 post: looked at 32, posted 0, off the queue without a post 0, need a look 30; 32 still queued
+11-29 14:57:56 #28197: waiting for its lavapipe GPU report
+11-29 14:58:01 #28088: waiting for its lavapipe GPU report
+11-29 14:58:21 post: looked at 32, posted 0, off the queue without a post 0, need a look 30; 32 still queued
