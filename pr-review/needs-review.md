@@ -1,6 +1,9 @@
 # PR reports that need a look before posting
 
+- #28187 head 3dc32421da: gha-windows-2022-full.md: new guest_cpu_time_clocks
+- #28182 head bd1ecf1c0d: gha-windows-2022-full.md: new guest_cpu_time_clocks
 - #27356 head 56110fb9d7: gha-windows-2025-full.md: new none
+- #27287 head f59d1946af: gha-windows-2022-full.md: new guest_cpu_time_clocks
 - #27194 head 556262aad4: gha-windows-2025-full.md: new none
 - #26145 head 5ab3b98025: gha-windows-2022-full.md: new guest_cpu_time_clocks
 - #26040 head 25063d71f6: gha-windows-2022-full.md: new guest_cpu_time_clocks
@@ -12,3 +15,5 @@
 - #21247 head 1d90f938e0: gha-windows-2022-full.md: new guest_cpu_time_clocks
 - #20855 head 10897cb59c: gha-windows-2025-full.md: new guest_icu_utf_conversions
 - #15314 head a06a91ae53: gha-windows-2022-full.md: new guest_cpu_time_clocks
+- #10409 head 28df803867: gha-windows-2022-full.md: new guest_cpu_time_clocks
+- #7689 head 75e1ccb8be: gha-windows-2022-full.md: new guest_cpu_time_clocks

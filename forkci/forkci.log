@@ -33,3 +33,7 @@
 11-29 02:35:38 run 46193110628 (success): 1 PR reports, mains []
 11-29 02:35:50 run 46189530382 (failure): 32 PR reports, mains ['windows-11-arm/relinker', 'windows-2022/full', 'windows-2022/relinker', 'windows-2025/full']
 11-29 02:36:18 queued 37 jobs and 6 lavapipe GPU jobs for 23445 25495 27287 27931 28102 28118 28125 28175 28176 28180 28182 28185 28186 28187 28188 on main d71093d47d
+11-29 07:51:08 run 46216579618 (failure): 5 PR reports, mains []
+11-29 07:51:21 run 46216579603 (failure): 34 PR reports, mains ['linux/sandybridge', 'linux/westmere', 'windows-11-arm/relinker', 'windows-2022/full', 'windows-2022/relinker', 'windows-2025/full']
+11-29 07:51:22 not_vulkan.txt: +13
+11-29 07:51:51 queued 37 jobs and 6 lavapipe GPU jobs for 21464 22586 22690 22692 22703 26012 27512 28093 28141 28164 28214 28215 28216 28217 28218 on main 1f56d72520
