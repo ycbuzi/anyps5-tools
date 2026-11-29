@@ -1,5 +1,7 @@
 # PR reports that need a look before posting
 
+- #28256 head 801b1e6a4d: gha-windows-2022-full.md: new guest_cpu_time_clocks
+- #28255 head e15a5cdfe0: gha-windows-2022-full.md: new guest_kernel_stack_protect guest_pthread_start, build failed; gha-windows-2025-full.md: new guest_kernel_stack_protect guest_pthread_start, build failed
 - #28233 head b26f305b9e: gha-windows-2022-full.md: new guest_cpu_time_clocks
 - #28228 head fa639e0c9d: gha-windows-2022-full.md: new guest_cpu_time_clocks
 - #28225 head 23aef14aaa: gha-windows-2022-full.md: new guest_app_archive_present; gha-windows-2025-full.md: new guest_app_archive_present
@@ -10,9 +12,12 @@
 - #28093 head 9391748b23: gha-windows-2022-full.md: new guest_cpu_time_clocks
 - #27937 head b4461c9dfc: gha-windows-2022-full.md: new guest_memory ngs2_core_render; gha-windows-2025-full.md: new guest_memory ngs2_core_render
 - #27886 head 8f4ad97f11: gha-windows-2022-full.md: new guest_libressl_ssl_io_data; gha-windows-2025-full.md: new guest_libressl_ssl_io_data
+- #27816 head dc2d3bbfca: gha-windows-2022-full.md: new guest_cpu_time_clocks
+- #27815 head dacb625325: gha-windows-2022-full.md: new guest_cpu_time_clocks
 - #27561 head b872084673: gha-windows-2022-full.md: new guest_freetype_ot guest_freetype_ot_glyph_mutation_patched guest_freetype_ot_module_service_patched guest_freetype_ot_outline_patched guest_freetype_ot_patched guest_freetype_outline_border_Ot_inside_patched guest_freetype_outline_border_Ot_outside_patched guest_freetype_stream_patched patched_libraries; gha-windows-2025-full.md: new guest_freetype_ot guest_freetype_ot_glyph_mutation_patched guest_freetype_ot_module_service_patched guest_freetype_ot_outline_patched guest_freetype_ot_patched guest_freetype_outline_border_Ot_inside_patched guest_freetype_outline_border_Ot_outside_patched guest_freetype_stream_patched patched_libraries
 - #27356 head 56110fb9d7: gha-windows-2025-full.md: new none
 - #27287 head f59d1946af: gha-windows-2022-full.md: new guest_cpu_time_clocks
+- #27243 head 92319625b4: gha-windows-2022-full.md: new guest_cpu_time_clocks
 - #27194 head 556262aad4: gha-windows-2025-full.md: new none
 - #26145 head 5ab3b98025: gha-windows-2022-full.md: new guest_cpu_time_clocks
 - #26040 head 25063d71f6: gha-windows-2022-full.md: new guest_cpu_time_clocks
