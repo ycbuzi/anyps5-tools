@@ -20,6 +20,10 @@
    "gha-windows-2022-full",
    "gha-windows-2025-full"
   ],
+  "21960": [
+   "gha-windows-2025-full",
+   "gha-windows-2022-full"
+  ],
   "22466": [
    "gha-windows-11-arm-relinker",
    "gha-windows-2022-relinker",
@@ -72,6 +76,10 @@
   "27356": [
    "gha-windows-2025-full"
   ],
+  "27937": [
+   "gha-windows-2025-full",
+   "gha-windows-2022-full"
+  ],
   "28093": [
    "gha-windows-2025-full",
    "gha-windows-2022-full"
@@ -84,6 +92,10 @@
    "gha-lavapipe-gpu",
    "gha-windows-2022-full",
    "gha-windows-2025-full"
+  ],
+  "28197": [
+   "gha-windows-2025-full",
+   "gha-windows-2022-full"
   ],
   "28218": [
    "gha-windows-2022-full",

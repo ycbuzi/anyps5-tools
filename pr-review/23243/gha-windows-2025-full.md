@@ -1,6 +1,7 @@
 # #23243 on windows-2025 (full build), GitHub-hosted runner in the fork
-run: https://github.com/ycbuzi/AnyPS5/actions/runs/45567747918
-head 6c609c8254 merged into main bdd2c6fa94 as 9380dc245b; runner win25-vs2026 20261116.315.1; WinLibs GCC 15.2.0
-build rc 0 in 3160s, failed targets 0; run 1: 100% tests passed, 0 tests failed out of 6980; run 2: 100% tests passed, 0 tests failed out of 6980
+run: https://github.com/ycbuzi/AnyPS5/actions/runs/46244425156
+head 45b4aa6d9e merged into main 1a438c86b8 as ec1489b966; runner win25-vs2026 20261123.321.1; WinLibs GCC 15.2.0
+build rc 0 in 1664s, failed targets 0; run 1: 100% tests passed, 0 tests failed out of 7446; run 2: 99% tests passed, 1 tests failed out of 7446
 failing on main too: none
 new failures: none
+failed in one of the two runs only (not counted): agc_linked_code_dependencies_data-hit-verify-stale-code
