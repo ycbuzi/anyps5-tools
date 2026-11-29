@@ -579,3 +579,6 @@
 11-29 20:39:21 #9383: no report for head 70401ab80b that tested (conflict)
 11-29 20:39:21 #9371: no report for head 9ea4c6561b that tested (conflict)
 11-29 20:39:22 post: looked at 52, posted 4, off the queue without a post 12, need a look 34; 36 still queued
+11-29 20:48:09 #28197: waiting for its lavapipe GPU report
+11-29 20:48:14 #28088: waiting for its lavapipe GPU report
+11-29 20:48:34 post: looked at 36, posted 0, off the queue without a post 0, need a look 34; 36 still queued
