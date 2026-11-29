@@ -560,3 +560,22 @@
 11-29 19:38:33 #28197: waiting for its lavapipe GPU report
 11-29 19:38:37 #28088: waiting for its lavapipe GPU report
 11-29 19:38:55 post: looked at 36, posted 0, off the queue without a post 0, need a look 34; 36 still queued
+11-29 20:37:05 #28197: waiting for its lavapipe GPU report
+11-29 20:37:10 #28118: posted https://github.com/boykopovar/AnyPS5/pull/28118#issuecomment-7262224559 (2 machine reports)
+11-29 20:37:37 #28088: waiting for its lavapipe GPU report
+11-29 20:37:55 #19454: we already posted a test report on it
+11-29 20:37:57 #18400: posted https://github.com/boykopovar/AnyPS5/pull/18400#issuecomment-7262235186 (2 machine reports)
+11-29 20:38:24 #9749: no report for head df176da31d that tested (conflict)
+11-29 20:38:26 #9748: posted https://github.com/boykopovar/AnyPS5/pull/9748#issuecomment-7262241525 (2 machine reports)
+11-29 20:38:52 #9712: no report for head d2c6c50c18 that tested (conflict)
+11-29 20:38:52 #9633: no report for head 7268f639fe that tested (conflict)
+11-29 20:38:54 #9592: posted https://github.com/boykopovar/AnyPS5/pull/9592#issuecomment-7262247410 (2 machine reports)
+11-29 20:39:19 #9566: no report for head fd2ec30a36 that tested (conflict)
+11-29 20:39:19 #9557: no report for head f8698a0b66 that tested (conflict)
+11-29 20:39:20 #9508: no report for head 7d4214c1f1 that tested (conflict)
+11-29 20:39:20 #9457: no report for head a3617bb255 that tested (conflict)
+11-29 20:39:20 #9389: no report for head 3a75bf4610 that tested (conflict)
+11-29 20:39:21 #9387: no report for head 73641399d3 that tested (conflict)
+11-29 20:39:21 #9383: no report for head 70401ab80b that tested (conflict)
+11-29 20:39:21 #9371: no report for head 9ea4c6561b that tested (conflict)
+11-29 20:39:22 post: looked at 52, posted 4, off the queue without a post 12, need a look 34; 36 still queued
