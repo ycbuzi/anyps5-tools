@@ -67,3 +67,26 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: gh api -X PUT "repos/${{ github.repository }}/actions/workflows/pr-testing.yml/enable"
+  # GitHub often skips the cron on this repo, so each run also starts the next one about 30 minutes after it began.
+  # Only one run of this workflow is active at a time (concurrency group), and this job hands over only when no other
+  # run is waiting, so at most one chain exists; the cron stays as a backup that restarts the chain if it ever breaks.
+  next:
+    needs: tick
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - name: Wait, then start the next run
+        run: |
+          started=$(gh api "repos/${{ github.repository }}/actions/runs/${{ github.run_id }}" --jq .run_started_at)
+          wait=$(( 1800 - ($(date +%s) - $(date -d "$started" +%s)) ))
+          [ "$wait" -gt 0 ] && sleep "$wait"
+          others=$(gh run list -R "${{ github.repository }}" -w pr-testing.yml -L 20 --json databaseId,status \
+            --jq "[.[] | select(.status != \"completed\" and .databaseId != ${{ github.run_id }})] | length")
+          if [ "$others" = 0 ]; then
+            gh workflow run pr-testing.yml -R "${{ github.repository }}" --ref "${{ github.ref_name }}" && echo "next run started"
+          else
+            echo "another run is already waiting ($others), not starting one"
+          fi
