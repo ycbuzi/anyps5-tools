@@ -76,11 +76,23 @@
   "27356": [
    "gha-windows-2025-full"
   ],
+  "27886": [
+   "gha-windows-2022-full",
+   "gha-windows-2025-full"
+  ],
   "27937": [
    "gha-windows-2025-full",
    "gha-windows-2022-full"
   ],
+  "28088": [
+   "gha-windows-2022-full",
+   "gha-windows-2025-full"
+  ],
   "28093": [
+   "gha-windows-2025-full",
+   "gha-windows-2022-full"
+  ],
+  "28132": [
    "gha-windows-2025-full",
    "gha-windows-2022-full"
   ],
@@ -98,6 +110,18 @@
    "gha-windows-2022-full"
   ],
   "28218": [
+   "gha-windows-2022-full",
+   "gha-windows-2025-full"
+  ],
+  "28225": [
+   "gha-windows-2022-full",
+   "gha-windows-2025-full"
+  ],
+  "28228": [
+   "gha-windows-2025-full",
+   "gha-windows-2022-full"
+  ],
+  "28233": [
    "gha-windows-2022-full",
    "gha-windows-2025-full"
   ],

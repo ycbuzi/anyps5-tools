@@ -476,3 +476,16 @@
 11-29 13:27:55 #28237: no report for head 022bfe6023 that tested (clean)
 11-29 13:27:58 #28197: waiting for its lavapipe GPU report
 11-29 13:28:28 post: looked at 29, posted 0, off the queue without a post 3, need a look 25; 26 still queued
+11-29 14:11:40 #28232: posted https://github.com/boykopovar/AnyPS5/pull/28232#issuecomment-7257113422 (2 machine reports)
+11-29 14:12:09 #28216: no report for head dd1adf30ed that tested (clean, stale)
+11-29 14:12:10 #28197: waiting for its lavapipe GPU report
+11-29 14:12:13 #28137: no report for head f759081190 that tested (older head)
+11-29 14:12:16 #28088: waiting for its lavapipe GPU report
+11-29 14:12:19 #27815: no report for head dacb625325 that tested (older head)
+11-29 14:12:21 #27804: posted https://github.com/boykopovar/AnyPS5/pull/27804#issuecomment-7257122395 (2 machine reports)
+11-29 14:12:48 #27782: posted https://github.com/boykopovar/AnyPS5/pull/27782#issuecomment-7257128216 (2 machine reports)
+11-29 14:13:13 #27700: closed, nothing posted
+11-29 14:13:14 #27688: no report for head 3068420b2a that tested (clean, older head)
+11-29 14:13:15 #27567: no report for head 5b8d8f5820 that tested (older head)
+11-29 14:13:17 #27565: posted https://github.com/boykopovar/AnyPS5/pull/27565#issuecomment-7257134452 (2 machine reports)
+11-29 14:14:08 post: looked at 42, posted 4, off the queue without a post 6, need a look 30; 32 still queued

@@ -1,10 +1,15 @@
 # PR reports that need a look before posting
 
+- #28233 head b26f305b9e: gha-windows-2022-full.md: new guest_cpu_time_clocks
+- #28228 head fa639e0c9d: gha-windows-2022-full.md: new guest_cpu_time_clocks
+- #28225 head 23aef14aaa: gha-windows-2022-full.md: new guest_app_archive_present; gha-windows-2025-full.md: new guest_app_archive_present
 - #28218 head df657f4f26: gha-lavapipe-gpu.md: new none
 - #28187 head 3dc32421da: gha-windows-2022-full.md: new guest_cpu_time_clocks
 - #28182 head bd1ecf1c0d: gha-windows-2022-full.md: new guest_cpu_time_clocks
+- #28132 head ae5024fed9: gha-windows-2022-full.md: new guest_cpu_time_clocks
 - #28093 head 9391748b23: gha-windows-2022-full.md: new guest_cpu_time_clocks
 - #27937 head b4461c9dfc: gha-windows-2022-full.md: new guest_memory ngs2_core_render; gha-windows-2025-full.md: new guest_memory ngs2_core_render
+- #27886 head 8f4ad97f11: gha-windows-2022-full.md: new guest_libressl_ssl_io_data; gha-windows-2025-full.md: new guest_libressl_ssl_io_data
 - #27356 head 56110fb9d7: gha-windows-2025-full.md: new none
 - #27287 head f59d1946af: gha-windows-2022-full.md: new guest_cpu_time_clocks
 - #27194 head 556262aad4: gha-windows-2025-full.md: new none
