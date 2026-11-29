@@ -471,3 +471,8 @@
 11-29 12:28:47 post: looked at 26, posted 0, off the queue without a post 0, need a look 25; 26 still queued
 11-29 12:57:47 #28197: waiting for its lavapipe GPU report
 11-29 12:58:13 post: looked at 26, posted 0, off the queue without a post 0, need a look 25; 26 still queued
+11-29 13:27:53 #28242: no report for head 2a9077ef24 that tested (clean)
+11-29 13:27:54 #28240: no report for head 619d0f7b7c that tested (clean)
+11-29 13:27:55 #28237: no report for head 022bfe6023 that tested (clean)
+11-29 13:27:58 #28197: waiting for its lavapipe GPU report
+11-29 13:28:28 post: looked at 29, posted 0, off the queue without a post 3, need a look 25; 26 still queued
