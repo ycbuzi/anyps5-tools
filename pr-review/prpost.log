@@ -582,3 +582,12 @@
 11-29 20:48:09 #28197: waiting for its lavapipe GPU report
 11-29 20:48:14 #28088: waiting for its lavapipe GPU report
 11-29 20:48:34 post: looked at 36, posted 0, off the queue without a post 0, need a look 34; 36 still queued
+11-29 21:18:09 #28291: no report for head c8f856396b that tested (clean)
+11-29 21:18:10 #28290: no report for head ce879924c3 that tested (clean)
+11-29 21:18:10 #28289: no report for head 839462b560 that tested (clean)
+11-29 21:18:11 #28281: no report for head cbf00b0723 that tested (clean)
+11-29 21:18:12 #28280: no report for head 06df51cc07 that tested (clean)
+11-29 21:18:20 #28197: posted https://github.com/boykopovar/AnyPS5/pull/28197#issuecomment-7262769030 (2 machine reports)
+11-29 21:18:50 #28088: waiting for its lavapipe GPU report
+11-29 21:19:08 #22025: no report for head f9de7e2339 that tested (not tested: gate exit 2)
+11-29 21:19:14 post: looked at 42, posted 1, off the queue without a post 6, need a look 34; 35 still queued
