@@ -608,3 +608,5 @@
 11-29 22:25:28 #9592: we already posted a test report on it
 11-29 22:25:29 #9508: no report for head 7d4214c1f1 that tested (conflict)
 11-29 22:25:30 post: looked at 50, posted 8, off the queue without a post 7, need a look 34; 35 still queued
+11-29 22:32:14 #28088: waiting for its lavapipe GPU report
+11-29 22:32:32 post: looked at 35, posted 0, off the queue without a post 0, need a look 34; 35 still queued
