@@ -882,3 +882,9 @@
 11-30 20:32:41 post: looked at 54, posted 8, off the queue without a post 2, need a look 44; 44 still queued
 11-30 20:47:22 #26365: no report for head 8266a2e44f that tested (clean, older head)
 11-30 20:47:50 post: looked at 44, posted 0, off the queue without a post 1, need a look 43; 43 still queued
+11-30 21:17:11 #28462: no report for head 26af338c54 that tested (clean)
+11-30 21:17:12 #28460: no report for head 17a7d8ced4 that tested (clean)
+11-30 21:17:13 #28459: no report for head d060d6ff09 that tested (clean)
+11-30 21:17:13 #28458: no report for head b3fe6bba65 that tested (clean)
+11-30 21:17:20 #28249: no report for head 38fdaa33b8 that tested (clean, stale)
+11-30 21:17:58 post: looked at 48, posted 0, off the queue without a post 5, need a look 43; 43 still queued
