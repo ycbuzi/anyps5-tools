@@ -71,31 +71,12 @@
   "46441142750",
   "46420181153",
   "46461642428",
-  "46441142885"
+  "46441142885",
+  "46485389921"
  ],
  "gpu_queued": {
-  "19452": [
-   "9d3895831d95959b8fdbde0bdcd108ba17371b01",
-   1796063536
-  ],
-  "19462": [
-   "6d5083ae8506ef08ca560eb3287128c422f2a45d",
-   1796063536
-  ],
   "19505": [
    "c6cbac5424d1eccf9f64a455c464469113af2db5",
-   1796063536
-  ],
-  "19710": [
-   "643efc656d33e72846e70a8a9c2492be482b456b",
-   1796063536
-  ],
-  "19722": [
-   "9b86b17fc1afc3d75cc679f5337088f0f881552f",
-   1796063536
-  ],
-  "19821": [
-   "93533dd9082b280ccd34b89df60e7b9022e33bba",
    1796063536
   ],
   "28403": [
@@ -2386,9 +2367,15 @@
    "windows-11-arm/relinker": "d46ab37d57c33bbf4b3e44ce9416bda422055a7d",
    "windows-2022/relinker": "d46ab37d57c33bbf4b3e44ce9416bda422055a7d"
   },
+  "19452": {
+   "lavapipe/gpu": "9d3895831d95959b8fdbde0bdcd108ba17371b01"
+  },
   "19454": {
    "windows-2022/full": "525e6e7d373c1bd9bc051dad6a8567ede0ec2a37",
    "windows-2025/full": "525e6e7d373c1bd9bc051dad6a8567ede0ec2a37"
+  },
+  "19462": {
+   "lavapipe/gpu": "6d5083ae8506ef08ca560eb3287128c422f2a45d"
   },
   "19486": {
    "linux/cpu": "e466f1acf64550c0e9f73c17294603e49920ebeb",
@@ -2432,12 +2419,16 @@
    "windows-2025/full": "967a12dc6098912de6c62cfb0effe878a21a7d53"
   },
   "19710": {
+   "lavapipe/gpu": "643efc656d33e72846e70a8a9c2492be482b456b",
    "windows-2022/full": "f4604adaa41c1d522b88ed9471b549fe9132e0e6",
    "windows-2025/full": "f4604adaa41c1d522b88ed9471b549fe9132e0e6"
   },
   "19711": {
    "windows-2022/full": "5d7365c478e92b711b895f70e4ba619eb1b0c4e1",
    "windows-2025/full": "5d7365c478e92b711b895f70e4ba619eb1b0c4e1"
+  },
+  "19722": {
+   "lavapipe/gpu": "9b86b17fc1afc3d75cc679f5337088f0f881552f"
   },
   "19773": {
    "windows-2022/full": "53234c8e7ff7246b5d0253e6aee16aedb81a2386",
@@ -2452,6 +2443,7 @@
    "windows-2022/relinker": "415163708563270003693046e0c7791fc75dee2d"
   },
   "19821": {
+   "lavapipe/gpu": "93533dd9082b280ccd34b89df60e7b9022e33bba",
    "windows-2022/full": "6dc1eb823b7b38723923dc1b08dbfe288e26c8fd",
    "windows-2025/full": "6dc1eb823b7b38723923dc1b08dbfe288e26c8fd"
   },
