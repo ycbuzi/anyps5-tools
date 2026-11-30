@@ -12,6 +12,7 @@
 - #28218 head df657f4f26: gha-lavapipe-gpu.md: new none
 - #28187 head 3dc32421da: gha-windows-2022-full.md: new guest_cpu_time_clocks
 - #28182 head bd1ecf1c0d: gha-windows-2022-full.md: new guest_cpu_time_clocks
+- #28176 head 26c97050e8: gha-windows-2022-full.md: new agc_driver_key_miss; gha-windows-2025-full.md: new agc_driver_key_miss
 - #28132 head ae5024fed9: gha-windows-2022-full.md: new guest_cpu_time_clocks
 - #28093 head 9391748b23: gha-windows-2022-full.md: new guest_cpu_time_clocks
 - #27937 head b4461c9dfc: gha-windows-2022-full.md: new guest_memory ngs2_core_render; gha-windows-2025-full.md: new guest_memory ngs2_core_render
