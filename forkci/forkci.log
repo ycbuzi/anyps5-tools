@@ -101,3 +101,6 @@
 11-30 09:46:04 ignoring run 46372569336: still in_progress after 12 h (GitHub never started it)
 11-30 09:46:37 queued 38 jobs and 6 lavapipe GPU jobs for 7085 9318 9345 9356 9748 9852 9895 9897 9915 16371 25470 25477 25493 25500 28356 28358 28359 28361 28365 28366 28367 on main b3c7769bc5
 11-30 10:15:56 run 46393735699 (failure): 2 PR reports, mains []
+11-30 10:47:43 run 46372569336 (failure): 34 PR reports, mains ['linux/sandybridge', 'linux/westmere', 'windows-11-arm/relinker', 'windows-2022/full', 'windows-2022/relinker', 'windows-2025/full']
+11-30 10:47:44 ignoring run 46393735646: still queued after 12 h (GitHub never started it)
+11-30 10:48:19 queued 36 jobs and 6 lavapipe GPU jobs for 6808 7085 7256 7275 8592 9749 9969 26174 28358 28359 28365 28378 28379 28381 28384 28385 28386 28387 on main dd5412d54e
