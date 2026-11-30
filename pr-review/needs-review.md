@@ -19,8 +19,10 @@
 - #27287 head f59d1946af: gha-windows-2022-full.md: new guest_cpu_time_clocks
 - #27243 head 92319625b4: gha-windows-2022-full.md: new guest_cpu_time_clocks
 - #27194 head 556262aad4: gha-windows-2025-full.md: new none
+- #26405 head a9f87aed6b: gha-windows-2022-full.md: new guest_jxr_wmp; gha-windows-2025-full.md: new guest_jxr_wmp
 - #26145 head 5ab3b98025: gha-windows-2022-full.md: new guest_cpu_time_clocks
 - #26040 head 25063d71f6: gha-windows-2022-full.md: new guest_cpu_time_clocks
+- #25099 head 2ed1fbb49e: gha-windows-2022-full.md: new prx_thread_local_destructors; gha-windows-2025-full.md: new prx_thread_local_destructors
 - #24434 head b2be8e76ad: gha-windows-2022-full.md: new guest_cpu_time_clocks
 - #24415 head c55bfa776f: gha-windows-2022-full.md: new guest_cpu_time_clocks
 - #23548 head a3867ec143: gha-windows-2022-full.md: new guest_cpu_time_clocks
