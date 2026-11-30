@@ -880,3 +880,5 @@
 11-30 20:31:51 #25457: posted https://github.com/boykopovar/AnyPS5/pull/25457#issuecomment-7291071761 (4 machine reports)
 11-30 20:32:20 #24915: no report for head 4afb5db799 that tested (conflict)
 11-30 20:32:41 post: looked at 54, posted 8, off the queue without a post 2, need a look 44; 44 still queued
+11-30 20:47:22 #26365: no report for head 8266a2e44f that tested (clean, older head)
+11-30 20:47:50 post: looked at 44, posted 0, off the queue without a post 1, need a look 43; 43 still queued
