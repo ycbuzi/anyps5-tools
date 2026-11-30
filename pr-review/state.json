@@ -4,6 +4,10 @@
    "gha-windows-2025-full",
    "gha-windows-2022-full"
   ],
+  "12863": [
+   "gha-windows-2022-full",
+   "gha-windows-2025-full"
+  ],
   "15314": [
    "gha-windows-2025-full",
    "gha-windows-2022-full"

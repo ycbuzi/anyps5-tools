@@ -38,5 +38,6 @@
 - #21247 head 1d90f938e0: gha-windows-2022-full.md: new guest_cpu_time_clocks
 - #20855 head 10897cb59c: gha-windows-2025-full.md: new guest_icu_utf_conversions
 - #15314 head a06a91ae53: gha-windows-2022-full.md: new guest_cpu_time_clocks
+- #12863 head 29b9fbcd20: gha-lavapipe-gpu.md: new none
 - #10409 head 28df803867: gha-windows-2022-full.md: new guest_cpu_time_clocks
 - #7689 head 75e1ccb8be: gha-windows-2022-full.md: new guest_cpu_time_clocks
