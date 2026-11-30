@@ -111,3 +111,6 @@
 11-30 12:35:55 queued 34 jobs and 6 lavapipe GPU jobs for 11630 27867 27869 27874 27883 27889 27892 27897 27902 27905 28391 28392 28393 28395 28396 28397 on main 809a271099
 11-30 13:33:40 run 46420181166 (success): 6 PR reports, mains []
 11-30 13:33:41 not_vulkan.txt: +3
+11-30 14:37:29 run 46403408337 (failure): 32 PR reports, mains ['windows-11-arm/relinker', 'windows-2022/full', 'windows-2022/relinker', 'windows-2025/full']
+11-30 14:37:29 ignoring run 46420181153: still queued after 12 h (GitHub never started it)
+11-30 14:38:02 queued 37 jobs and 6 lavapipe GPU jobs for 7668 9289 9790 19336 23098 23234 23250 23294 23420 23429 23446 27816 28388 28399 28403 28410 on main cf369d05da
