@@ -686,3 +686,4 @@
 11-30 05:16:15 #12863: no report for head 29b9fbcd20 that tested (regression)
 11-30 05:16:16 #12568: no report for head bffde0b502 that tested (clean)
 11-30 05:16:18 post: looked at 38, posted 0, off the queue without a post 2, need a look 36; 36 still queued
+11-30 05:46:16 post: looked at 36, posted 0, off the queue without a post 0, need a look 36; 36 still queued
