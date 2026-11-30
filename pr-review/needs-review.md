@@ -36,6 +36,7 @@
 - #21960 head 2c13fdb310: gha-lavapipe-gpu.md: new none
 - #21464 head 4867ff7706: gha-windows-2022-full.md: new guest_sce_pthread_suspend
 - #21247 head 1d90f938e0: gha-windows-2022-full.md: new guest_cpu_time_clocks
+- #21238 head f554482d90: gha-lavapipe-gpu.md: new none
 - #20855 head 10897cb59c: gha-windows-2025-full.md: new guest_icu_utf_conversions
 - #15314 head a06a91ae53: gha-windows-2022-full.md: new guest_cpu_time_clocks
 - #12863 head 29b9fbcd20: gha-lavapipe-gpu.md: new none
