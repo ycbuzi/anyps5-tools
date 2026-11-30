@@ -769,3 +769,8 @@
 11-30 10:50:08 post: looked at 53, posted 2, off the queue without a post 14, need a look 37; 37 still queued
 11-30 11:11:59 post: looked at 37, posted 0, off the queue without a post 0, need a look 37; 37 still queued
 11-30 11:34:02 post: looked at 37, posted 0, off the queue without a post 0, need a look 37; 37 still queued
+11-30 12:03:33 #28387: no report for head ade69c3091 that tested (clean)
+11-30 12:03:33 #28385: no report for head f513a45dc0 that tested (regression)
+11-30 12:03:34 #28384: no report for head c04de1201d that tested (not tested: gate exit 2)
+11-30 12:03:35 #28381: no report for head 7ef31dc26f that tested (clean)
+11-30 12:04:10 post: looked at 41, posted 0, off the queue without a post 4, need a look 37; 37 still queued
