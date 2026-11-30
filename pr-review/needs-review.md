@@ -1,5 +1,7 @@
 # PR reports that need a look before posting
 
+- #28395 head de45850b69: gha-lavapipe-gpu.md: new none
+- #28391 head 7f123d7100: gha-lavapipe-gpu.md: new none
 - #28385 head f513a45dc0: gha-lavapipe-gpu.md: new none
 - #28361 head 307d9f3fe7: gha-windows-2022-full.md: new patched_libraries; gha-windows-2025-full.md: new patched_libraries
 - #28256 head 801b1e6a4d: gha-windows-2022-full.md: new guest_cpu_time_clocks
@@ -13,6 +15,7 @@
 - #28132 head ae5024fed9: gha-windows-2022-full.md: new guest_cpu_time_clocks
 - #28093 head 9391748b23: gha-windows-2022-full.md: new guest_cpu_time_clocks
 - #27937 head b4461c9dfc: gha-windows-2022-full.md: new guest_memory ngs2_core_render; gha-windows-2025-full.md: new guest_memory ngs2_core_render
+- #27892 head bfa6b8e82d: gha-windows-2022-full.md: new guest_cpu_time_clocks
 - #27886 head 8f4ad97f11: gha-windows-2022-full.md: new guest_libressl_ssl_io_data; gha-windows-2025-full.md: new guest_libressl_ssl_io_data
 - #27816 head dc2d3bbfca: gha-windows-2022-full.md: new guest_cpu_time_clocks
 - #27815 head dacb625325: gha-windows-2022-full.md: new guest_cpu_time_clocks
@@ -42,5 +45,6 @@
 - #20855 head 10897cb59c: gha-windows-2025-full.md: new guest_icu_utf_conversions
 - #15314 head a06a91ae53: gha-windows-2022-full.md: new guest_cpu_time_clocks
 - #12863 head 29b9fbcd20: gha-lavapipe-gpu.md: new none
+- #11630 head 301e49b659: gha-windows-2022-full.md: new guest_cpu_time_clocks
 - #10409 head 28df803867: gha-windows-2022-full.md: new guest_cpu_time_clocks
 - #7689 head 75e1ccb8be: gha-windows-2022-full.md: new guest_cpu_time_clocks

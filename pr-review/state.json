@@ -4,6 +4,10 @@
    "gha-windows-2025-full",
    "gha-windows-2022-full"
   ],
+  "11630": [
+   "gha-windows-2022-full",
+   "gha-windows-2025-full"
+  ],
   "12863": [
    "gha-windows-2022-full",
    "gha-windows-2025-full"
@@ -96,6 +100,10 @@
   "27356": [
    "gha-windows-2025-full"
   ],
+  "27892": [
+   "gha-windows-2025-full",
+   "gha-windows-2022-full"
+  ],
   "28093": [
    "gha-windows-2025-full",
    "gha-windows-2022-full"
@@ -144,6 +152,14 @@
   "28385": [
    "gha-windows-2025-full",
    "gha-windows-2022-full"
+  ],
+  "28391": [
+   "gha-windows-2022-full",
+   "gha-windows-2025-full"
+  ],
+  "28395": [
+   "gha-windows-2022-full",
+   "gha-windows-2025-full"
   ],
   "7689": [
    "gha-windows-2025-full",

@@ -1,0 +1,7 @@
+# #27869 on windows-2025 (full build), GitHub-hosted runner in the fork
+run: https://github.com/ycbuzi/AnyPS5/actions/runs/46420181153
+head 5018c21f70 merged into main 809a271099 as 41d14d6299; runner win25-vs2026 20261123.321.1; WinLibs GCC 15.2.0
+build rc 0 in 709s, failed targets 0; run 1: 100% tests passed, 0 tests failed out of 7488; run 2: 99% tests passed, 1 tests failed out of 7488
+failing on main too: none
+new failures: none
+failed in one of the two runs only (not counted): agc_pipeline_cache_mapped_stress
