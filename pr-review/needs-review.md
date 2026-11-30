@@ -1,5 +1,6 @@
 # PR reports that need a look before posting
 
+- #28361 head 307d9f3fe7: gha-windows-2022-full.md: new patched_libraries; gha-windows-2025-full.md: new patched_libraries
 - #28256 head 801b1e6a4d: gha-windows-2022-full.md: new guest_cpu_time_clocks
 - #28255 head e15a5cdfe0: gha-windows-2022-full.md: new guest_kernel_stack_protect guest_pthread_start, build failed; gha-windows-2025-full.md: new guest_kernel_stack_protect guest_pthread_start, build failed
 - #28233 head b26f305b9e: gha-windows-2022-full.md: new guest_cpu_time_clocks
