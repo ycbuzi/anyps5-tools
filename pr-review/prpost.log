@@ -683,3 +683,6 @@
 11-30 04:41:25 #9087: no report for head 16498b1a6a that tested (conflict)
 11-30 04:41:26 post: looked at 51, posted 8, off the queue without a post 7, need a look 36; 36 still queued
 11-30 04:46:34 post: looked at 36, posted 0, off the queue without a post 0, need a look 36; 36 still queued
+11-30 05:16:15 #12863: no report for head 29b9fbcd20 that tested (regression)
+11-30 05:16:16 #12568: no report for head bffde0b502 that tested (clean)
+11-30 05:16:18 post: looked at 38, posted 0, off the queue without a post 2, need a look 36; 36 still queued
