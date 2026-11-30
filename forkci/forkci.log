@@ -96,3 +96,4 @@
 11-30 07:16:44 not_vulkan.txt: +3
 11-30 07:16:45 ignoring run 46365145636: still queued after 12 h (GitHub never started it)
 11-30 07:17:19 queued 38 jobs and 6 lavapipe GPU jobs for 4563 5836 5925 6149 6936 7149 7684 8041 9156 9293 9297 9302 9356 9387 9508 20294 26847 28335 on main 611e7805f4
+11-30 08:15:49 run 46372569347 (failure): 1 PR reports, mains []
