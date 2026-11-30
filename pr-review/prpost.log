@@ -687,3 +687,19 @@
 11-30 05:16:16 #12568: no report for head bffde0b502 that tested (clean)
 11-30 05:16:18 post: looked at 38, posted 0, off the queue without a post 2, need a look 36; 36 still queued
 11-30 05:46:16 post: looked at 36, posted 0, off the queue without a post 0, need a look 36; 36 still queued
+11-30 06:16:27 #28169: posted https://github.com/boykopovar/AnyPS5/pull/28169#issuecomment-7270478804 (2 machine reports)
+11-30 06:16:55 #28124: posted https://github.com/boykopovar/AnyPS5/pull/28124#issuecomment-7270486825 (2 machine reports)
+11-30 06:17:22 #28115: posted https://github.com/boykopovar/AnyPS5/pull/28115#issuecomment-7270494578 (2 machine reports)
+11-30 06:17:50 #28086: posted https://github.com/boykopovar/AnyPS5/pull/28086#issuecomment-7270502527 (2 machine reports)
+11-30 06:18:18 #27859: posted https://github.com/boykopovar/AnyPS5/pull/27859#issuecomment-7270510520 (2 machine reports)
+11-30 06:18:45 #27777: closed, nothing posted
+11-30 06:18:52 #26691: posted https://github.com/boykopovar/AnyPS5/pull/26691#issuecomment-7270519878 (2 machine reports)
+11-30 06:19:18 #26630: posted https://github.com/boykopovar/AnyPS5/pull/26630#issuecomment-7270527453 (2 machine reports)
+11-30 06:19:47 #24924: closed, nothing posted
+11-30 06:19:50 #24034: no report for head ce069dae09 that tested (older head)
+11-30 06:19:50 #23931: closed, nothing posted
+11-30 06:19:55 #22546: no report for head 37c8c828c4 that tested (clean, stale)
+11-30 06:20:00 #17912: closed, nothing posted
+11-30 06:20:02 #16260: posted https://github.com/boykopovar/AnyPS5/pull/16260#issuecomment-7270539661 (2 machine reports)
+11-30 06:20:32 #9335: posted https://github.com/boykopovar/AnyPS5/pull/9335#issuecomment-7270548212 (2 machine reports)
+11-30 06:20:57 post: looked at 52, posted 9, off the queue without a post 6, need a look 37; 37 still queued

@@ -27,6 +27,7 @@
 - #24415 head c55bfa776f: gha-windows-2022-full.md: new guest_cpu_time_clocks
 - #23548 head a3867ec143: gha-windows-2022-full.md: new guest_cpu_time_clocks
 - #23482 head 6407a6eef1: gha-windows-2022-full.md: new guest_cpu_time_clocks
+- #22891 head 1b6e324ef3: gha-windows-2022-full.md: new nkwebkit_securityorigin; gha-windows-2025-full.md: new nkwebkit_securityorigin
 - #22703 head 6c1a013010: gha-windows-2022-full.md: new guest_cpu_time_clocks
 - #22692 head 6ef5f0500a: gha-lavapipe-gpu.md: new none
 - #22690 head 0aaaa698c4: gha-windows-2022-full.md: new windows_write_watch
