@@ -659,3 +659,10 @@
 11-30 02:36:55 post: looked at 50, posted 6, off the queue without a post 8, need a look 36; 36 still queued
 11-30 02:53:58 post: looked at 36, posted 0, off the queue without a post 0, need a look 36; 36 still queued
 11-30 03:14:00 post: looked at 36, posted 0, off the queue without a post 0, need a look 36; 36 still queued
+11-30 03:43:48 #27777: closed, nothing posted
+11-30 03:43:52 #26691: no report for head 3e349e28c8 that tested (not tested: gate exit 2)
+11-30 03:43:53 #26630: no report for head 322a81fd44 that tested (clean)
+11-30 03:44:02 #22546: no report for head 37c8c828c4 that tested (clean, conflict)
+11-30 03:44:06 #16260: no report for head fb7995b68d that tested (clean)
+11-30 03:44:09 #9335: no report for head 62f116beb2 that tested (not tested: gate exit 2)
+11-30 03:44:09 post: looked at 42, posted 0, off the queue without a post 6, need a look 36; 36 still queued
