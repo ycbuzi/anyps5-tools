@@ -817,3 +817,8 @@
 11-30 14:42:04 #6808: no report for head 734edb5c27 that tested (conflict)
 11-30 14:42:04 post: looked at 54, posted 7, off the queue without a post 10, need a look 37; 37 still queued
 11-30 14:49:32 post: looked at 37, posted 0, off the queue without a post 0, need a look 37; 37 still queued
+11-30 15:18:30 #28410: no report for head abc8c15dca that tested (clean)
+11-30 15:18:31 #28399: no report for head 8c10c979ee that tested (clean)
+11-30 15:18:31 #28388: no report for head b08a5d2605 that tested (clean)
+11-30 15:18:58 #23234: no report for head 738d7d22f9 that tested (clean)
+11-30 15:19:14 post: looked at 41, posted 0, off the queue without a post 4, need a look 37; 37 still queued
