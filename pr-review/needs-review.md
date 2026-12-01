@@ -1,5 +1,6 @@
 # PR reports that need a look before posting
 
+- #28532 head 6e98ef37a8: gha-windows-2022-full.md: new guest_libressl3_ecdsa_sig guest_libressl3_rsa_getters guest_libressl_bio_patched guest_libressl_cmac_patched guest_libressl_protocol_nid net_ipv6only_patched net_reuseport_patched patched_libraries; gha-windows-2025-full.md: new guest_libressl3_ecdsa_sig guest_libressl3_rsa_getters guest_libressl_bio_patched guest_libressl_cmac_patched guest_libressl_protocol_nid net_ipv6only_patched net_reuseport_patched patched_libraries
 - #28492 head 998853baec: gha-lavapipe-gpu.md: new none
 - #28480 head 94cbbfffdf: gha-windows-2022-full.md: new agc_shader_memory_coherent_atomic_loads; gha-windows-2025-full.md: new agc_shader_memory_coherent_atomic_loads
 - #28465 head 460292c8d1: gha-windows-2022-full.md: new guest_cpu_time_clocks
@@ -23,7 +24,7 @@
 - #28132 head ae5024fed9: gha-windows-2022-full.md: new guest_cpu_time_clocks
 - #28093 head 9391748b23: gha-windows-2022-full.md: new guest_cpu_time_clocks
 - #28090 head 8192068b40: gha-windows-2022-full.md: new agc_driver_graphics agc_graphics_profile_draw agc_shader_table_binding_growth; gha-windows-2025-full.md: new agc_driver_graphics agc_graphics_profile_draw agc_shader_table_binding_growth
-- #27937 head b4461c9dfc: gha-windows-2022-full.md: new guest_memory ngs2_core_render; gha-windows-2025-full.md: new guest_memory ngs2_core_render
+- #27937 head 341cf83594: gha-windows-2022-full.md: new guest_memory ngs2_core_render; gha-windows-2025-full.md: new guest_memory ngs2_core_render
 - #27892 head bfa6b8e82d: gha-windows-2022-full.md: new guest_cpu_time_clocks
 - #27886 head 8f4ad97f11: gha-windows-2022-full.md: new guest_libressl_ssl_io_data; gha-windows-2025-full.md: new guest_libressl_ssl_io_data
 - #27816 head dc2d3bbfca: gha-windows-2022-full.md: new guest_cpu_time_clocks
