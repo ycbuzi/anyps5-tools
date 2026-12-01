@@ -1174,3 +1174,17 @@
 12-01 20:02:37 #28458: no report for head effd3f085e that tested (clean, stale)
 12-01 20:03:17 #23811: no report for head 51f9082142 that tested (regression)
 12-01 20:03:49 post: looked at 65, posted 0, off the queue without a post 6, need a look 59; 59 still queued
+12-01 20:52:23 #17558: we already posted a test report on it
+12-01 20:52:24 #17557: we already posted a test report on it
+12-01 20:52:24 #16879: no report for head 5336b7786e that tested (conflict)
+12-01 20:52:25 #16372: no report for head 5b960b195b that tested (conflict)
+12-01 20:52:27 #15642: posted https://github.com/boykopovar/AnyPS5/pull/15642#issuecomment-7325402911 (4 machine reports)
+12-01 20:52:52 #15529: no report for head 2d7eb68286 that tested (conflict)
+12-01 20:52:52 #15456: no report for head b44e9825e1 that tested (conflict)
+12-01 20:52:54 #14944: no report for head 43fba79d9a that tested (conflict)
+12-01 20:52:54 #14473: no report for head 16744dcb17 that tested (conflict)
+12-01 20:52:55 #14463: we already posted a test report on it
+12-01 20:52:55 #13929: no report for head 313aa2c832 that tested (conflict)
+12-01 20:52:56 #13928: no report for head 201659f09c that tested (conflict)
+12-01 20:52:56 #13920: no report for head bf9702dc58 that tested (conflict)
+12-01 20:53:05 post: looked at 72, posted 1, off the queue without a post 12, need a look 59; 59 still queued
