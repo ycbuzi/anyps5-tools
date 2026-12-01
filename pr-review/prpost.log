@@ -1044,3 +1044,4 @@
 12-01 08:48:30 #28411: no report for head 6d5c171301 that tested (not tested: gate exit 2, older head)
 12-01 08:48:48 #28077: no report for head a065267929 that tested (clean)
 12-01 08:49:26 post: looked at 58, posted 1, off the queue without a post 5, need a look 52; 52 still queued
+12-01 09:19:23 post: looked at 52, posted 0, off the queue without a post 0, need a look 52; 52 still queued
