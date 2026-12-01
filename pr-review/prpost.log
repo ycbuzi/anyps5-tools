@@ -921,3 +921,9 @@
 11-30 23:55:51 #18112: we already posted a test report on it
 11-30 23:55:56 post: looked at 60, posted 8, off the queue without a post 6, need a look 46; 46 still queued
 12-01 00:10:03 post: looked at 46, posted 0, off the queue without a post 0, need a look 46; 46 still queued
+12-01 00:39:18 #28483: no report for head 478c70f7f8 that tested (clean)
+12-01 00:40:03 #16814: no report for head 2febe6158e that tested (clean)
+12-01 00:40:04 #16812: no report for head 8602f4bb50 that tested (clean)
+12-01 00:40:05 #16631: no report for head 40c3c50851 that tested (clean)
+12-01 00:40:05 #16472: no report for head 57527ab7f9 that tested (clean)
+12-01 00:40:12 post: looked at 51, posted 0, off the queue without a post 5, need a look 46; 46 still queued
