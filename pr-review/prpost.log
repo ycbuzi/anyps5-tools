@@ -1208,3 +1208,9 @@
 12-01 22:08:52 #5372: no report for head 795a53db6b that tested (conflict)
 12-01 22:08:52 post: looked at 74, posted 9, off the queue without a post 4, need a look 61; 61 still queued
 12-01 22:36:17 post: looked at 61, posted 0, off the queue without a post 0, need a look 61; 61 still queued
+12-01 23:05:25 #28564: no report for head 1eff33d9f9 that tested (clean, older head)
+12-01 23:05:26 #28559: no report for head 140a4be1e0 that tested (clean)
+12-01 23:05:29 #28520: no report for head 9ee9c2007d that tested (clean, stale)
+12-01 23:05:30 #28519: we already posted a test report on it
+12-01 23:05:34 #28487: no report for head 89e1cb2751 that tested (regression)
+12-01 23:07:03 post: looked at 66, posted 0, off the queue without a post 5, need a look 61; 61 still queued
