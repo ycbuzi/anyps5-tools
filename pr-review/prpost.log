@@ -1083,3 +1083,9 @@
 12-01 11:41:13 post: looked at 71, posted 14, off the queue without a post 2, need a look 55; 55 still queued
 12-01 12:12:50 #24869: no report for head 2c120da0b9 that tested (older head)
 12-01 12:13:20 post: looked at 55, posted 0, off the queue without a post 1, need a look 54; 54 still queued
+12-01 12:40:52 #28516: no report for head 0407a58cdd that tested (clean)
+12-01 12:40:53 #28511: no report for head a00387eb4a that tested (clean)
+12-01 12:41:28 #27330: no report for head 4b335e6746 that tested (clean)
+12-01 12:42:05 #20084: we already posted a test report on it
+12-01 12:42:09 #18082: no report for head 44b7839625 that tested (regression)
+12-01 12:42:21 post: looked at 59, posted 0, off the queue without a post 5, need a look 54; 54 still queued
