@@ -1,5 +1,6 @@
 # PR reports that need a look before posting
 
+- #28492 head 998853baec: gha-lavapipe-gpu.md: new none
 - #28480 head 94cbbfffdf: gha-windows-2022-full.md: new agc_shader_memory_coherent_atomic_loads; gha-windows-2025-full.md: new agc_shader_memory_coherent_atomic_loads
 - #28465 head 460292c8d1: gha-windows-2022-full.md: new guest_cpu_time_clocks
 - #28395 head de45850b69: gha-lavapipe-gpu.md: new none
