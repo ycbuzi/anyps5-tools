@@ -129,6 +129,10 @@
    "gha-windows-2025-full",
    "gha-windows-2022-full"
   ],
+  "28090": [
+   "gha-windows-2025-full",
+   "gha-windows-2022-full"
+  ],
   "28093": [
    "gha-windows-2025-full",
    "gha-windows-2022-full"
@@ -205,6 +209,16 @@
   "28492": [
    "gha-windows-2025-full",
    "gha-windows-2022-full"
+  ],
+  "7088": [
+   "gha-windows-2025-full",
+   "gha-windows-2022-full"
+  ],
+  "7173": [
+   "gha-linux-sandybridge",
+   "gha-linux-westmere",
+   "gha-windows-2022-full",
+   "gha-windows-2025-full"
   ],
   "7689": [
    "gha-windows-2025-full",
