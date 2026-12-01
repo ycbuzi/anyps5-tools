@@ -1189,3 +1189,7 @@
 12-01 20:52:56 #13920: no report for head bf9702dc58 that tested (conflict)
 12-01 20:53:05 post: looked at 72, posted 1, off the queue without a post 12, need a look 59; 59 still queued
 12-01 21:06:20 post: looked at 59, posted 0, off the queue without a post 0, need a look 59; 59 still queued
+12-01 21:32:34 #28566: no report for head c72da098f8 that tested (clean)
+12-01 21:32:47 #28270: no report for head 4f16777a03 that tested (clean)
+12-01 21:32:55 #28176: no report for head a11df681ca that tested (older head)
+12-01 21:33:38 post: looked at 61, posted 0, off the queue without a post 3, need a look 58; 58 still queued
