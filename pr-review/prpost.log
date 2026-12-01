@@ -1131,3 +1131,22 @@
 12-01 16:12:41 #16427: no report for head 2e478b0d3b that tested (clean)
 12-01 16:12:58 post: looked at 60, posted 0, off the queue without a post 2, need a look 58; 59 still queued
 12-01 16:24:19 post: looked at 59, posted 0, off the queue without a post 0, need a look 59; 59 still queued
+12-01 16:56:47 #28523: posted https://github.com/boykopovar/AnyPS5/pull/28523#issuecomment-7318498277 (2 machine reports)
+12-01 16:57:15 #28522: posted https://github.com/boykopovar/AnyPS5/pull/28522#issuecomment-7318510777 (2 machine reports)
+12-01 16:57:43 #28521: posted https://github.com/boykopovar/AnyPS5/pull/28521#issuecomment-7318523376 (2 machine reports)
+12-01 16:58:08 #28520: no report for head 9ee9c2007d that tested (stale)
+12-01 16:58:11 #28519: posted https://github.com/boykopovar/AnyPS5/pull/28519#issuecomment-7318535925 (2 machine reports)
+12-01 16:58:38 #28513: we already posted a test report on it
+12-01 16:58:39 #28511: we already posted a test report on it
+12-01 16:58:44 #28470: posted https://github.com/boykopovar/AnyPS5/pull/28470#issuecomment-7318550802 (2 machine reports)
+12-01 16:59:12 #28469: posted https://github.com/boykopovar/AnyPS5/pull/28469#issuecomment-7318563369 (2 machine reports)
+12-01 16:59:57 #28187: no report for head 7d549b55e1 that tested (clean, older head)
+12-01 17:00:03 #28133: posted https://github.com/boykopovar/AnyPS5/pull/28133#issuecomment-7318585846 (2 machine reports)
+12-01 17:00:31 #28090: no report for head c81d913f4f that tested (clean, older head)
+12-01 17:00:35 #27900: posted https://github.com/boykopovar/AnyPS5/pull/27900#issuecomment-7318600579 (2 machine reports)
+12-01 17:01:04 #27770: posted https://github.com/boykopovar/AnyPS5/pull/27770#issuecomment-7318614747 (2 machine reports)
+12-01 17:01:29 #27532: closed, nothing posted
+12-01 17:02:07 #19434: we already posted a test report on it
+12-01 17:02:11 #16935: no report for head 983790d509 that tested (stale)
+12-01 17:02:12 #16427: no report for head 2e478b0d3b that tested (clean, stale)
+12-01 17:02:24 post: looked at 75, posted 9, off the queue without a post 9, need a look 57; 57 still queued

@@ -133,10 +133,6 @@
    "gha-windows-2025-full",
    "gha-windows-2022-full"
   ],
-  "28090": [
-   "gha-windows-2025-full",
-   "gha-windows-2022-full"
-  ],
   "28093": [
    "gha-windows-2025-full",
    "gha-windows-2022-full"
@@ -146,11 +142,6 @@
    "gha-windows-2022-full"
   ],
   "28182": [
-   "gha-windows-2022-full",
-   "gha-windows-2025-full"
-  ],
-  "28187": [
-   "gha-lavapipe-gpu",
    "gha-windows-2022-full",
    "gha-windows-2025-full"
   ],
