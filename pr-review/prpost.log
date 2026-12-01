@@ -1033,3 +1033,5 @@
 12-01 07:44:45 #16953: no report for head bf12269bb8 that tested (conflict)
 12-01 07:44:53 #6481: no report for head 1be24da14e that tested (conflict)
 12-01 07:44:53 post: looked at 67, posted 3, off the queue without a post 11, need a look 52; 53 still queued
+12-01 07:58:38 #28490: waiting for its lavapipe GPU report
+12-01 07:59:46 post: looked at 53, posted 0, off the queue without a post 0, need a look 52; 53 still queued
