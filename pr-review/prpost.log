@@ -1125,3 +1125,4 @@
 12-01 15:36:47 #24967: no report for head a31b05d744 that tested (conflict)
 12-01 15:37:30 #7531: we already posted a test report on it
 12-01 15:37:32 post: looked at 69, posted 6, off the queue without a post 5, need a look 58; 59 still queued
+12-01 15:42:45 post: looked at 59, posted 0, off the queue without a post 0, need a look 59; 59 still queued
