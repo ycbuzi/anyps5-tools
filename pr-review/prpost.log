@@ -951,3 +951,18 @@
 12-01 02:10:13 #16472: no report for head e5d87326aa that tested (clean)
 12-01 02:10:19 #10867: no report for head 882f72bc73 that tested (clean)
 12-01 02:10:21 post: looked at 53, posted 0, off the queue without a post 6, need a look 47; 47 still queued
+12-01 02:51:39 #28483: posted https://github.com/boykopovar/AnyPS5/pull/28483#issuecomment-7299070058 (2 machine reports)
+12-01 02:52:05 #28482: no report for head a8b33b2f72 that tested (clean, older head)
+12-01 02:52:08 #28414: posted https://github.com/boykopovar/AnyPS5/pull/28414#issuecomment-7299078448 (2 machine reports)
+12-01 02:52:34 #28411: we already posted a test report on it
+12-01 02:52:36 #28410: posted https://github.com/boykopovar/AnyPS5/pull/28410#issuecomment-7299086500 (2 machine reports)
+12-01 02:53:49 #16814: posted https://github.com/boykopovar/AnyPS5/pull/16814#issuecomment-7299106975 (2 machine reports)
+12-01 02:54:16 #16812: posted https://github.com/boykopovar/AnyPS5/pull/16812#issuecomment-7299114899 (2 machine reports)
+12-01 02:54:42 #16631: no report for head 0a5699c99f that tested (clean, older head)
+12-01 02:54:43 #16472: no report for head e5d87326aa that tested (clean, older head)
+12-01 02:54:51 #6924: no report for head 77f6d9eb87 that tested (conflict)
+12-01 02:54:52 #6188: no report for head aa699de912 that tested (conflict)
+12-01 02:54:52 #6186: no report for head 9a00b0c816 that tested (conflict)
+12-01 02:54:53 #5609: no report for head 09238da820 that tested (conflict)
+12-01 02:54:53 #4472: no report for head c58f968028 that tested (conflict)
+12-01 02:54:53 post: looked at 63, posted 5, off the queue without a post 9, need a look 49; 49 still queued
