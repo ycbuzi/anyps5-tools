@@ -1,9 +1,12 @@
 # PR reports that need a look before posting
 
+- #28480 head 94cbbfffdf: gha-windows-2022-full.md: new agc_shader_memory_coherent_atomic_loads; gha-windows-2025-full.md: new agc_shader_memory_coherent_atomic_loads
 - #28465 head 460292c8d1: gha-windows-2022-full.md: new guest_cpu_time_clocks
 - #28395 head de45850b69: gha-lavapipe-gpu.md: new none
 - #28391 head 7f123d7100: gha-lavapipe-gpu.md: new none
 - #28385 head f513a45dc0: gha-lavapipe-gpu.md: new none
+- #28364 head 33625ee9f2: gha-windows-11-arm-relinker.md: new select_tests_FixtureBuildTests
+- #28363 head 9d9a305fec: gha-windows-11-arm-relinker.md: new call_zero_padding
 - #28361 head 307d9f3fe7: gha-windows-2022-full.md: new patched_libraries; gha-windows-2025-full.md: new patched_libraries
 - #28256 head 801b1e6a4d: gha-windows-2022-full.md: new guest_cpu_time_clocks
 - #28255 head e15a5cdfe0: gha-windows-2022-full.md: new guest_kernel_stack_protect guest_pthread_start, build failed; gha-windows-2025-full.md: new guest_kernel_stack_protect guest_pthread_start, build failed
