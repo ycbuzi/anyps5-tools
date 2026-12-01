@@ -988,3 +988,5 @@
 12-01 04:45:32 #10867: no report for head 882f72bc73 that tested (clean, stale)
 12-01 04:45:36 #6924: no report for head 77f6d9eb87 that tested (conflict)
 12-01 04:45:36 post: looked at 65, posted 5, off the queue without a post 8, need a look 52; 52 still queued
+12-01 05:11:30 #28480: no report for head a500aec83a that tested (clean, older head)
+12-01 05:12:19 post: looked at 52, posted 0, off the queue without a post 1, need a look 51; 51 still queued
