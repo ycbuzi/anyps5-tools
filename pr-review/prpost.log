@@ -1104,3 +1104,11 @@
 12-01 13:22:36 post: looked at 69, posted 9, off the queue without a post 3, need a look 57; 57 still queued
 12-01 13:52:00 post: looked at 57, posted 0, off the queue without a post 0, need a look 57; 57 still queued
 12-01 14:12:32 post: looked at 57, posted 0, off the queue without a post 0, need a look 57; 57 still queued
+12-01 14:41:01 #28523: no report for head d2d04ecece that tested (clean)
+12-01 14:41:02 #28522: no report for head 3d96df762f that tested (clean)
+12-01 14:41:04 #28521: no report for head c569189aa7 that tested (clean)
+12-01 14:41:19 #28385: lookup failed: unexpected end of JSON input
+12-01 14:41:24 #28363: lookup failed: unexpected end of JSON input
+12-01 14:41:33 #28255: lookup failed: unexpected end of JSON input
+12-01 14:42:40 #16427: no report for head 474fb2e75f that tested (not tested: gate exit 2)
+12-01 14:42:51 post: looked at 58, posted 0, off the queue without a post 4, need a look 54; 57 still queued
