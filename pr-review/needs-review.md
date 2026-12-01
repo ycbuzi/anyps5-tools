@@ -3,6 +3,7 @@
 - #28492 head 998853baec: gha-lavapipe-gpu.md: new none
 - #28480 head 94cbbfffdf: gha-windows-2022-full.md: new agc_shader_memory_coherent_atomic_loads; gha-windows-2025-full.md: new agc_shader_memory_coherent_atomic_loads
 - #28465 head 460292c8d1: gha-windows-2022-full.md: new guest_cpu_time_clocks
+- #28425 head 8b372a4e09: gha-windows-2022-full.md: new guest_cpu_time_clocks
 - #28395 head de45850b69: gha-lavapipe-gpu.md: new none
 - #28391 head 7f123d7100: gha-lavapipe-gpu.md: new none
 - #28385 head f513a45dc0: gha-lavapipe-gpu.md: new none
@@ -60,6 +61,7 @@
 - #20126 head 422efbbb6a: gha-windows-2022-full.md: new guest_cpu_time_clocks
 - #19710 head 643efc656d: gha-windows-2022-full.md: new guest_cpu_time_clocks
 - #18414 head e70e5a3f21: gha-windows-2022-full.md: new guest_cpu_time_clocks
+- #18082 head 44b7839625: gha-lavapipe-gpu.md: new none
 - #15314 head a06a91ae53: gha-windows-2022-full.md: new guest_cpu_time_clocks
 - #12863 head 29b9fbcd20: gha-lavapipe-gpu.md: new none
 - #11630 head 301e49b659: gha-windows-2022-full.md: new guest_cpu_time_clocks

@@ -1112,3 +1112,16 @@
 12-01 14:41:33 #28255: lookup failed: unexpected end of JSON input
 12-01 14:42:40 #16427: no report for head 474fb2e75f that tested (not tested: gate exit 2)
 12-01 14:42:51 post: looked at 58, posted 0, off the queue without a post 4, need a look 54; 57 still queued
+12-01 15:32:53 #28517: posted https://github.com/boykopovar/AnyPS5/pull/28517#issuecomment-7316098265 (4 machine reports)
+12-01 15:33:22 #28516: posted https://github.com/boykopovar/AnyPS5/pull/28516#issuecomment-7316111898 (2 machine reports)
+12-01 15:33:50 #28514: posted https://github.com/boykopovar/AnyPS5/pull/28514#issuecomment-7316125908 (2 machine reports)
+12-01 15:34:19 #28513: posted https://github.com/boykopovar/AnyPS5/pull/28513#issuecomment-7316139753 (2 machine reports)
+12-01 15:34:48 #28511: posted https://github.com/boykopovar/AnyPS5/pull/28511#issuecomment-7316153560 (2 machine reports)
+12-01 15:35:14 #28509: no report for head 7d377d9be2 that tested (older head)
+12-01 15:35:51 #28215: we already posted a test report on it
+12-01 15:35:58 #28093: lookup failed: unexpected end of JSON input
+12-01 15:36:03 #27532: closed, nothing posted
+12-01 15:36:08 #27330: posted https://github.com/boykopovar/AnyPS5/pull/27330#issuecomment-7316191534 (2 machine reports)
+12-01 15:36:47 #24967: no report for head a31b05d744 that tested (conflict)
+12-01 15:37:30 #7531: we already posted a test report on it
+12-01 15:37:32 post: looked at 69, posted 6, off the queue without a post 5, need a look 58; 59 still queued
