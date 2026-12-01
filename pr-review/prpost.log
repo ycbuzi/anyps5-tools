@@ -1081,3 +1081,5 @@
 12-01 11:40:38 #16971: posted https://github.com/boykopovar/AnyPS5/pull/16971#issuecomment-7309971112 (4 machine reports)
 12-01 11:41:10 #10113: we already posted a test report on it
 12-01 11:41:13 post: looked at 71, posted 14, off the queue without a post 2, need a look 55; 55 still queued
+12-01 12:12:50 #24869: no report for head 2c120da0b9 that tested (older head)
+12-01 12:13:20 post: looked at 55, posted 0, off the queue without a post 1, need a look 54; 54 still queued
