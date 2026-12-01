@@ -990,3 +990,22 @@
 12-01 04:45:36 post: looked at 65, posted 5, off the queue without a post 8, need a look 52; 52 still queued
 12-01 05:11:30 #28480: no report for head a500aec83a that tested (clean, older head)
 12-01 05:12:19 post: looked at 52, posted 0, off the queue without a post 1, need a look 51; 51 still queued
+12-01 05:59:15 #28492: no report for head 998853baec that tested (regression)
+12-01 05:59:15 #28490: no report for head 7cd997dade that tested (stale)
+12-01 05:59:18 #28489: posted https://github.com/boykopovar/AnyPS5/pull/28489#issuecomment-7302351843 (2 machine reports)
+12-01 05:59:45 #28468: posted https://github.com/boykopovar/AnyPS5/pull/28468#issuecomment-7302359781 (2 machine reports)
+12-01 06:00:18 #28384: posted https://github.com/boykopovar/AnyPS5/pull/28384#issuecomment-7302369522 (2 machine reports)
+12-01 06:00:48 #28343: posted https://github.com/boykopovar/AnyPS5/pull/28343#issuecomment-7302378727 (2 machine reports)
+12-01 06:01:13 #28293: no report for head e631df90f1 that tested (regression, stale)
+12-01 06:01:14 #28292: no report for head 1eeed2aaa6 that tested (regression, stale)
+12-01 06:01:15 #28291: no report for head 564b4ceb72 that tested (clean, stale)
+12-01 06:01:15 #28290: no report for head e7cab191b8 that tested (clean, stale)
+12-01 06:01:25 #28118: no report for head 949d50bd77 that tested (clean, older head)
+12-01 06:01:25 #28102: we already posted a test report on it
+12-01 06:01:41 #24060: no report for head 7e8ee5e130 that tested (clean, stale)
+12-01 06:01:43 #24034: posted https://github.com/boykopovar/AnyPS5/pull/24034#issuecomment-7302396116 (2 machine reports)
+12-01 06:02:14 #22546: no report for head 5739de94c9 that tested (clean, stale)
+12-01 06:02:17 #22030: posted https://github.com/boykopovar/AnyPS5/pull/22030#issuecomment-7302407197 (2 machine reports)
+12-01 06:02:44 #21669: we already posted a test report on it
+12-01 06:02:57 #6481: no report for head 1be24da14e that tested (conflict)
+12-01 06:02:57 post: looked at 69, posted 6, off the queue without a post 12, need a look 51; 51 still queued

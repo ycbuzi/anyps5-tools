@@ -149,3 +149,7 @@
 12-01 04:41:50 run 46553189375 (failure): 34 PR reports, mains ['linux/sandybridge', 'linux/westmere', 'windows-11-arm/relinker', 'windows-2022/full', 'windows-2022/relinker', 'windows-2025/full']
 12-01 04:41:50 ignoring run 46564239230: still in_progress after 12 h (GitHub never started it)
 12-01 04:42:22 queued 34 jobs and 6 lavapipe GPU jobs for 6481 16953 18185 22190 22531 22546 24060 28118 28290 28291 28292 28293 28489 28490 28491 28492 on main 75b480e9c7
+12-01 05:58:30 run 46577657412 (success): 6 PR reports, mains []
+12-01 05:58:43 run 46564239230 (failure): 32 PR reports, mains ['windows-11-arm/relinker', 'windows-2022/full', 'windows-2022/relinker', 'windows-2025/full']
+12-01 05:58:44 ignoring run 46577657173: still queued after 12 h (GitHub never started it)
+12-01 05:59:14 queued 34 jobs and 6 lavapipe GPU jobs for 7668 9592 20084 20126 22156 22697 22731 24060 24216 26069 26221 26819 27739 27984 28238 28293 28319 28350 28411 on main 75b480e9c7
