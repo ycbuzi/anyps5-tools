@@ -1,5 +1,7 @@
 # #28520 on Linux under qemu-x86_64 -cpu SandyBridge (relinker-only build), GitHub-hosted runner in the fork
-run: https://github.com/ycbuzi/AnyPS5/actions/runs/46654637435
-head 1e2ff27cda merged into main 184c5100c1 as ; runner ubuntu24 20261122.23.1; GCC 13.3.0; qemu-x86_64 version 8.2.2 (Debian 1:8.2.2+ds-0ubuntu1.18)
-of  tests under qemu-x86_64 -cpu SandyBridge; Python-driven tests and child processes run natively; instruction trap check: ok; tests took s
-not tested: stale (stale = PR has newer commits; conflict = does not merge into main; configure-failed = see run; emulator-not-trapping / emulator-not-applied = the QEMU lane could not prove the CPU model)
+run: https://github.com/ycbuzi/AnyPS5/actions/runs/46755630874
+head 9ee9c2007d merged into main 7d3d015fee as 9f6b252e09; runner ubuntu24 20261129.29.1; GCC 13.3.0; qemu-x86_64 version 8.2.2 (Debian 1:8.2.2+ds-0ubuntu1.18)
+70 of 1148 tests under qemu-x86_64 -cpu SandyBridge; Python-driven tests and child processes run natively; instruction trap check: ok; tests took 110s
+build rc 0 in 111s, failed targets 0; run 1: 99% tests passed, 2 tests failed out of 1148; run 2: rerun of run 1 failures: 0% tests passed, 2 tests failed out of 2
+failing on main too: amd64_only_converter red_zone_framer_execution
+new failures: none

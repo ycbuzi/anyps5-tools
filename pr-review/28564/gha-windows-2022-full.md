@@ -1,82 +1,83 @@
 # #28564 on windows-2022 (full build), GitHub-hosted runner in the fork
-run: https://github.com/ycbuzi/AnyPS5/actions/runs/46727663824
-head 5c574076cd merged into main 1891347284 as 97eed3f5f1; runner win22 20261129.381.1; WinLibs GCC 15.2.0
-build rc 0 in 713s, failed targets 0; run 1: 99% tests passed, 3 tests failed out of 7496; run 2: 99% tests passed, 3 tests failed out of 7496
-failing on main too: video_out_host_fullscreen_failed_create video_out_host_fullscreen_window
-new failures: guest_cpu_time_clocks
+run: https://github.com/ycbuzi/AnyPS5/actions/runs/46755630874
+head 1eff33d9f9 merged into main 7d3d015fee as a16f3933b3; runner win22 20261123.376.1; WinLibs GCC 15.2.0
+build rc 0 in 587s, failed targets 0; run 1: 99% tests passed, 42 tests failed out of 7498; run 2: 99% tests passed, 42 tests failed out of 7498
+failing on main too: guest_kernel_sys_ksem video_out_host_fullscreen_failed_create video_out_host_fullscreen_window
+new failures: file_streams guest_allocating_strings guest_append_writes guest_curl_transfers guest_file_vector guest_filesystem guest_fios2 guest_fios2_cache_bounds guest_fios2_directory_bounds guest_gvmp4_parser guest_hid_control guest_kernel_fcntl guest_kernel_fcntl_sync guest_kernel_fstat guest_kernel_ioctl_fionread guest_kernel_rename guest_kernel_sync guest_kernel_sys guest_kernel_sys_aio guest_kqueue guest_libc_filesystem guest_path_case guest_path_name_length guest_png_metadata_writer guest_poll guest_posix_mkdtemp guest_posix_spawn guest_rename_dot guest_select guest_socket_events guest_stream_close guest_terminal guest_truncate_extend guest_windows_permission_bits nkwebkit_wtf shader_cache_file_read windows_file_writer_binary windows_file_writer_failure_binary windows_file_writer_text
+failed in one of the two runs only (not counted): windows_file_writer_failure_text
 
 ## failure output
 ```
-6689/7496 Test #6710: guest_cpu_time_clocks .....................................................................................................Exit code 0xc0000409***Exception:   1.07 sec
+1525/7498 Test #1517: file_streams ..............................................................................................................Exit code 0xc0000409***Exception:   0.33 sec
 [time] scheduler tick raised to 0.5 ms (was 0.50 ms, now 0.50 ms, timed waits fine, timers fire 499 us late)
-[src/HostCpu.cpp:220 operator()] host CPU AMD EPYC 7763 64-Core Processor: has SSE, SSE2, SSE3, SSSE3, SSE4.1, SSE4.2, POPCNT, LZCNT, BMI1, BMI2, MOVBE, CMPXCHG16B, LAHF/SAHF, AVX, AVX2, FMA, F16C, AES, PCLMULQDQ, RDRAND, RDSEED, ADX, SHA, CLFLUSHOPT, CLWB, RDPID, XSAVEOPT, XSAVEC, SSE4A, PREFETCHW, CLZERO, OS AVX state (XCR0); lacks none
-[src/Thread.cpp:1024 RunThread] RunThread entry=0x7ff6b8f718e0 arg=0000000000000000 self=0000000200000020
-FATAL: abort() (SIGABRT) on thread 4800
-    #0 0x00007ffb4bfc1f18 libc.prx+0x41f18
+[src/HostCpu.cpp:220 operator()] host CPU AMD EPYC 9V45 96-Core Processor: has SSE, SSE2, SSE3, SSSE3, SSE4.1, SSE4.2, POPCNT, LZCNT, BMI1, BMI2, MOVBE, CMPXCHG16B, LAHF/SAHF, AVX, AVX2, FMA, F16C, AES, PCLMULQDQ, RDRAND, RDSEED, ADX, SHA, CLFLUSHOPT, CLWB, RDPID, XSAVEOPT, XSAVEC, SSE4A, PREFETCHW, CLZERO, OS AVX state (XCR0); lacks none
+stderr object works
+stdout object works
+[libc] unhandled exception 'St13runtime_error' thrown from 00007ff620056073
+terminate called after throwing an instance of 'std::runtime_error'
+  what():  File stream check failed
+FATAL: abort() (SIGABRT) on thread 3416
+    #0 0x00007fff9a7b1f18 libc.prx+0x41f18
   stack return address candidates:
-    [rsp+0x8] 0x00007ffb4bfc2125 libc.prx+0x42125
-    [rsp+0x28] 0x00007ffb6c26402b KERNELBASE.dll+0x5402b
-    [rsp+0x38] 0x00007ffb6c0fbb04 ucrtbase.dll+0x7bb04
-    [rsp+0xb8] 0x00007ffb6c0fcad1 ucrtbase.dll+0x7cad1
-    [rsp+0xe8] 0x00007ff6b8f738d9 guest_cpu_time_clocks_tests.exe+0x38d9
-    [rsp+0x108] 0x00007ffb6eb72550 ntdll.dll+0x52550
-    [rsp+0x288] 0x00007ff6b8f7176b guest_cpu_time_clocks_tests.exe+0x176b
-    [rsp+0x298] 0x00007ff6b8f71da8 guest_cpu_time_clocks_tests.exe+0x1da8
-    [rsp+0x2c8] 0x00007ff6b8f713ba guest_cpu_time_clocks_tests.exe+0x13ba
-    [rsp+0x368] 0x00007ff6b8f71080 guest_cpu_time_clocks_tests.exe+0x1080
-    [rsp+0x3a8] 0x00007ffb6e834f80 KERNEL32.DLL+0x14f80
-    [rsp+0x3d8] 0x00007ffb6eb9edcb ntdll.dll+0x7edcb
-  all threads:
-  thread 6396 '': rip 0x00007ffb6ebc3ec4 ntdll.dll+0xa3ec4 rsp 0x000000000114f978 rbp 0x0000000000000000
-    stack return address candidates:
-      0x00007ffb6eb2b77f ntdll.dll+0xb77f
-      0x00007ffb6e834f80 KERNEL32.DLL+0x14f80
-      0x00007ffb6eb9edcb ntdll.dll+0x7edcb
-  thread 2540 '': rip 0x00007ffb6ebc3ec4 ntdll.dll+0xa3ec4 rsp 0x000000000134f888 rbp 0x0000000000000000
+    [rsp+0x8] 0x00007fff9a7b2125 libc.prx+0x42125
+    [rsp+0x28] 0x00007fffbebd402b KERNELBASE.dll+0x5402b
+    [rsp+0x38] 0x00007fffbe8abb04 ucrtbase.dll+0x7bb04
+    [rsp+0x78] 0x00007fffc101a8c1 ntdll.dll+0x1a8c1
+    [rsp+0x98] 0x00007ff620056073 file_streams_tests.exe+0x26073
+    [rsp+0xb8] 0x00007fffbe8acad1 ucrtbase.dll+0x7cad1
+    [rsp+0xe0] 0x00007ff620056073 file_streams_tests.exe+0x26073
+    [rsp+0xe8] 0x00007fff9a8aa402 libc.prx+0x13a402
+    [rsp+0x138] 0x00007fff9a8aa3c0 libc.prx+0x13a3c0
+    [rsp+0x148] 0x00007fff9a8a41ac libc.prx+0x1341ac
+    [rsp+0x150] 0x00007ff620056073 file_streams_tests.exe+0x26073
+    [rsp+0x168] 0x00007ff620056073 file_streams_tests.exe+0x26073
+    [rsp+0x178] 0x00007fff9a8b54c3 libc.prx+0x1454c3
+    [rsp+0x190] 0x00007ff620056073 file_streams_tests.exe+0x26073
+    [rsp+0x278] 0x00007fff9a8b6a4e libc.prx+0x146a4e
 --
-   5/7496 Test #6710: guest_cpu_time_clocks .....................................................................................................Exit code 0xc0000409***Exception:   0.92 sec
-[time] scheduler tick raised to 0.5 ms (was 0.50 ms, now 0.50 ms, timed waits fine, timers fire 500 us late)
-[src/HostCpu.cpp:220 operator()] host CPU AMD EPYC 7763 64-Core Processor: has SSE, SSE2, SSE3, SSSE3, SSE4.1, SSE4.2, POPCNT, LZCNT, BMI1, BMI2, MOVBE, CMPXCHG16B, LAHF/SAHF, AVX, AVX2, FMA, F16C, AES, PCLMULQDQ, RDRAND, RDSEED, ADX, SHA, CLFLUSHOPT, CLWB, RDPID, XSAVEOPT, XSAVEC, SSE4A, PREFETCHW, CLZERO, OS AVX state (XCR0); lacks none
-[src/Thread.cpp:1024 RunThread] RunThread entry=0x7ff6b8f718e0 arg=0000000000000000 self=0000000200000020
-FATAL: abort() (SIGABRT) on thread 123764
-    #0 0x00007ffb4bfc1f18 libc.prx+0x41f18
+   7/7498 Test #1517: file_streams ..............................................................................................................Exit code 0xc0000409***Exception:   0.30 sec
+[time] scheduler tick raised to 0.5 ms (was 0.50 ms, now 0.50 ms, timed waits fine, timers fire 497 us late)
+[src/HostCpu.cpp:220 operator()] host CPU AMD EPYC 9V45 96-Core Processor: has SSE, SSE2, SSE3, SSSE3, SSE4.1, SSE4.2, POPCNT, LZCNT, BMI1, BMI2, MOVBE, CMPXCHG16B, LAHF/SAHF, AVX, AVX2, FMA, F16C, AES, PCLMULQDQ, RDRAND, RDSEED, ADX, SHA, CLFLUSHOPT, CLWB, RDPID, XSAVEOPT, XSAVEC, SSE4A, PREFETCHW, CLZERO, OS AVX state (XCR0); lacks none
+stderr object works
+stdout object works
+[libc] unhandled exception 'St13runtime_error' thrown from 00007ff620056073
+terminate called after throwing an instance of 'std::runtime_error'
+  what():  File stream check failed
+FATAL: abort() (SIGABRT) on thread 124260
+    #0 0x00007fff9aa01f18 libc.prx+0x41f18
   stack return address candidates:
-    [rsp+0x8] 0x00007ffb4bfc2125 libc.prx+0x42125
-    [rsp+0x28] 0x00007ffb6c26402b KERNELBASE.dll+0x5402b
-    [rsp+0x38] 0x00007ffb6c0fbb04 ucrtbase.dll+0x7bb04
-    [rsp+0xb8] 0x00007ffb6c0fcad1 ucrtbase.dll+0x7cad1
-    [rsp+0xe8] 0x00007ff6b8f738d9 guest_cpu_time_clocks_tests.exe+0x38d9
-    [rsp+0x108] 0x00007ffb6eb72550 ntdll.dll+0x52550
-6360/7496 Test #6378: video_out_host_fullscreen_failed_create ...................................................................................Exit code 0xc0000409***Exception:   0.14 sec
-[time] scheduler tick raised to 0.5 ms (was 0.50 ms, now 0.50 ms, timed waits fine, timers fire 498 us late)
-[src/HostCpu.cpp:220 operator()] host CPU AMD EPYC 7763 64-Core Processor: has SSE, SSE2, SSE3, SSSE3, SSE4.1, SSE4.2, POPCNT, LZCNT, BMI1, BMI2, MOVBE, CMPXCHG16B, LAHF/SAHF, AVX, AVX2, FMA, F16C, AES, PCLMULQDQ, RDRAND, RDSEED, ADX, SHA, CLFLUSHOPT, CLWB, RDPID, XSAVEOPT, XSAVEC, SSE4A, PREFETCHW, CLZERO, OS AVX state (XCR0); lacks none
-window creation failed: DisplayWindow: Failed loading vulkan-1.dll: The specified module could not be found.
-FATAL: abort() (SIGABRT) on thread 4832
-    #0 0x00007ffb4bfc1f18 libc.prx+0x41f18
-  stack return address candidates:
-    [rsp+0x8] 0x00007ffb4bfc2125 libc.prx+0x42125
-    [rsp+0x28] 0x00007ffb6c26402b KERNELBASE.dll+0x5402b
-    [rsp+0x38] 0x00007ffb6c0fbb04 ucrtbase.dll+0x7bb04
-    [rsp+0xb8] 0x00007ffb6c0fcad1 ucrtbase.dll+0x7cad1
-    [rsp+0xe8] 0x00007ff6952f182a video_out_host_fullscreen_tests.exe+0x182a
-    [rsp+0x118] 0x00007ff6952fde7a video_out_host_fullscreen_tests.exe+0xde7a
-    [rsp+0x238] 0x00007ffb6eb3bf5a ntdll.dll+0x1bf5a
-    [rsp+0x368] 0x00007ffb6eb72500 ntdll.dll+0x52500
-    [rsp+0x4e8] 0x00007ff6952f176b video_out_host_fullscreen_tests.exe+0x176b
-    [rsp+0x4f8] 0x00007ff6952f2258 video_out_host_fullscreen_tests.exe+0x2258
-    [rsp+0x528] 0x00007ff6952f13ba video_out_host_fullscreen_tests.exe+0x13ba
-    [rsp+0x5c8] 0x00007ff6952f1080 video_out_host_fullscreen_tests.exe+0x1080
-    [rsp+0x608] 0x00007ffb6e834f80 KERNEL32.DLL+0x14f80
-    [rsp+0x638] 0x00007ffb6eb9edcb ntdll.dll+0x7edcb
-  all threads:
-  thread 7004 '': rip 0x00007ffb6ebc3ec4 ntdll.dll+0xa3ec4 rsp 0x000000000106f538 rbp 0x0000000000000000
-    stack return address candidates:
-      0x00007ffb6eb2b77f ntdll.dll+0xb77f
-      0x00007ffb6e834f80 KERNEL32.DLL+0x14f80
---
-   3/7496 Test #6378: video_out_host_fullscreen_failed_create ...................................................................................Exit code 0xc0000409***Exception:   0.35 sec
+    [rsp+0x8] 0x00007fff9aa02125 libc.prx+0x42125
+    [rsp+0x28] 0x00007fffbebd402b KERNELBASE.dll+0x5402b
+1279/7498 Test #1279: guest_allocating_strings ..................................................................................................Exit code 0xc0000409***Exception:   0.17 sec
 [time] scheduler tick raised to 0.5 ms (was 0.50 ms, now 0.50 ms, timed waits fine, timers fire 499 us late)
-[src/HostCpu.cpp:220 operator()] host CPU AMD EPYC 7763 64-Core Processor: has SSE, SSE2, SSE3, SSSE3, SSE4.1, SSE4.2, POPCNT, LZCNT, BMI1, BMI2, MOVBE, CMPXCHG16B, LAHF/SAHF, AVX, AVX2, FMA, F16C, AES, PCLMULQDQ, RDRAND, RDSEED, ADX, SHA, CLFLUSHOPT, CLWB, RDPID, XSAVEOPT, XSAVEC, SSE4A, PREFETCHW, CLZERO, OS AVX state (XCR0); lacks none
-window creation failed: DisplayWindow: Failed loading vulkan-1.dll: The specified module could not be found.
-FATAL: abort() (SIGA
+[src/HostCpu.cpp:220 operator()] host CPU AMD EPYC 9V45 96-Core Processor: has SSE, SSE2, SSE3, SSSE3, SSE4.1, SSE4.2, POPCNT, LZCNT, BMI1, BMI2, MOVBE, CMPXCHG16B, LAHF/SAHF, AVX, AVX2, FMA, F16C, AES, PCLMULQDQ, RDRAND, RDSEED, ADX, SHA, CLFLUSHOPT, CLWB, RDPID, XSAVEOPT, XSAVEC, SSE4A, PREFETCHW, CLZERO, OS AVX state (XCR0); lacks none
+[src/Open.cpp:484 sceKernelOpen] path=guest_allocating_strings_guest.tmp flags=0x202 nativeFlags=0x8102 mode=0644
+[src/Open.cpp:502 sceKernelOpen] open failed path=guest_allocating_strings_guest.tmp resolvedPath=D:\a\AnyPS5\AnyPS5\build\core\libs\prx\libc\guest_allocating_strings_guest.tmp result=0x80020016
+FATAL: abort() (SIGABRT) on thread 7432
+    #0 0x00007fff9a7b1f18 libc.prx+0x41f18
+  stack return address candidates:
+    [rsp+0x8] 0x00007fff9a7b2125 libc.prx+0x42125
+    [rsp+0x28] 0x00007fffbebd402b KERNELBASE.dll+0x5402b
+    [rsp+0x38] 0x00007fffbe8abb04 ucrtbase.dll+0x7bb04
+    [rsp+0x48] 0x00007fffbe84208b ucrtbase.dll+0x1208b
+    [rsp+0x78] 0x00007fff9bba2525 libkernel.prx+0x52525
+    [rsp+0xb8] 0x00007fffbe8acad1 ucrtbase.dll+0x7cad1
+    [rsp+0xe8] 0x00007ff793669607 guest_allocating_strings_tests.exe+0x9607
+    [rsp+0x138] 0x00007fffc10349fe ntdll.dll+0x349fe
+    [rsp+0x178] 0x00007fffc101b57d ntdll.dll+0x1b57d
+    [rsp+0x368] 0x00007ff79366176b guest_allocating_strings_tests.exe+0x176b
+    [rsp+0x378] 0x00007ff793661d68 guest_allocating_strings_tests.exe+0x1d68
+    [rsp+0x3a8] 0x00007ff7936613ba guest_allocating_strings_tests.exe+0x13ba
+    [rsp+0x448] 0x00007ff793661080 guest_allocating_strings_tests.exe+0x1080
+    [rsp+0x488] 0x00007fffc0774f80 KERNEL32.DLL+0x14f80
+    [rsp+0x4b8] 0x00007fffc107edcb ntdll.dll+0x7edcb
+  all threads:
+  thread 7308 '': rip 0x00007fffc10a3ec4 ntdll.dll+0xa3ec4 rsp 0x0000000000e8f848 rbp 0x0000000000000000
+    stack return address candidates:
+--
+   4/7498 Test #1279: guest_allocating_strings ..................................................................................................Exit code 0xc0000409***Exception:   0.17 sec
+[time] scheduler tick raised to 0.5 ms (was 0.50 ms, now 0.50 ms, timed waits fine, timers fire 502 us late)
+[src/HostCpu.cpp:220 operator()] host CPU AMD EPYC 9V45 96-Core Processor: has SSE, SSE2, SSE3, SSSE3, SSE4.1, SSE4.2, POPCNT, LZCNT, BMI1, BMI2, MOVBE, CMPXCHG16B, LAHF/SAHF, AVX, AVX2, FMA, F16C, AES, PCLMULQDQ, RDRAND, RDSEED, ADX, SHA, CLFLUSHOPT, CLWB, RDPID, XSAVEOPT, XSAVEC, SSE4A, PREFETCHW, CLZERO, OS AVX state (XCR0); lacks none
+[src/Open.cpp:484 sceKernelOpen] path=guest_allocating_strings_guest.tmp flags=0x202 nativeFlags=0x8102 mode=0644
+[src/Open.cpp:502 sceKernelOpen] open failed path=guest_allocating_strings_guest.tmp resolvedPath=D:\a\AnyPS5\AnyPS5\build\core\libs\prx\libc\guest_allocating_stri
 ```
