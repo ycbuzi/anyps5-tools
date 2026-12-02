@@ -61,6 +61,7 @@
 - #27816 head dc2d3bbfca: gha-windows-2022-full.md: new guest_cpu_time_clocks
 - #27815 head dacb625325: gha-windows-2022-full.md: new guest_cpu_time_clocks
 - #27734 head f321697b7e: gha-lavapipe-gpu.md: new none
+- #27698 head 4b5ccab82d: gha-lavapipe-gpu.md: new none
 - #27670 head d8288a02e9: gha-windows-2022-full.md: new file_streams guest_allocating_strings guest_append_writes guest_curl_transfers guest_file_vector guest_filesystem guest_fios2 guest_fios2_cache_bounds guest_fios2_directory_bounds guest_gvmp4_parser guest_hid_control guest_kernel_fcntl guest_kernel_fcntl_sync guest_kernel_fstat guest_kernel_ioctl_fionread guest_kernel_rename guest_kernel_sync guest_kernel_sys guest_kernel_sys_aio guest_kqueue guest_libc_filesystem guest_path_case guest_path_name_length guest_png_metadata_writer guest_poll guest_posix_mkdtemp guest_posix_spawn guest_rename_dot guest_select guest_socket_events guest_stream_close guest_terminal guest_truncate_extend guest_windows_permission_bits nkwebkit_wtf shader_cache_file_read windows_file_writer_binary windows_file_writer_failure_binary windows_file_writer_text
 - #27561 head b872084673: gha-windows-2022-full.md: new guest_freetype_ot guest_freetype_ot_glyph_mutation_patched guest_freetype_ot_module_service_patched guest_freetype_ot_outline_patched guest_freetype_ot_patched guest_freetype_outline_border_Ot_inside_patched guest_freetype_outline_border_Ot_outside_patched guest_freetype_stream_patched patched_libraries; gha-windows-2025-full.md: new guest_freetype_ot guest_freetype_ot_glyph_mutation_patched guest_freetype_ot_module_service_patched guest_freetype_ot_outline_patched guest_freetype_ot_patched guest_freetype_outline_border_Ot_inside_patched guest_freetype_outline_border_Ot_outside_patched guest_freetype_stream_patched patched_libraries
 - #27402 head c220f53914: gha-windows-2022-full.md: new file_streams guest_allocating_strings guest_append_writes guest_curl_transfers guest_file_vector guest_filesystem guest_fios2 guest_fios2_cache_bounds guest_fios2_directory_bounds guest_gvmp4_parser guest_hid_control guest_kernel_fcntl guest_kernel_fcntl_sync guest_kernel_fstat guest_kernel_ioctl_fionread guest_kernel_rename guest_kernel_sync guest_kernel_sys guest_kernel_sys_aio guest_kqueue guest_libc_filesystem guest_path_case guest_path_name_length guest_png_metadata_writer guest_poll guest_posix_mkdtemp guest_posix_spawn guest_rename_dot guest_select guest_socket_events guest_stream_close guest_terminal guest_truncate_extend guest_windows_permission_bits nkwebkit_wtf shader_cache_file_read windows_file_writer_binary windows_file_writer_failure_binary windows_file_writer_text; gha-windows-2025-full.md: new nkwebkit_resourcerequest
@@ -75,15 +76,18 @@
 - #26145 head 5ab3b98025: gha-windows-2022-full.md: new guest_cpu_time_clocks
 - #26084 head 31e0c79cde: gha-windows-2022-full.md: new guest_cpu_time_clocks
 - #26040 head 25063d71f6: gha-windows-2022-full.md: new guest_cpu_time_clocks
+- #25949 head 3b05b3ebf2: gha-windows-2022-full.md: new guest_cpu_time_clocks
 - #25785 head ccf8bfc872: gha-windows-2022-full.md: new guest_cpu_time_clocks
 - #25703 head 1cc583a13b: gha-windows-2022-full.md: new prx_thread_local_destructors; gha-windows-2025-full.md: new prx_thread_local_destructors
 - #25099 head 2ed1fbb49e: gha-windows-2022-full.md: new prx_thread_local_destructors; gha-windows-2025-full.md: new prx_thread_local_destructors
 - #24936 head 1fd75ef4b1: gha-windows-2022-full.md: new guest_cpu_time_clocks prx_thread_local_destructors; gha-windows-2025-full.md: new prx_thread_local_destructors
 - #24869 head f6f1333f23: gha-windows-2022-full.md: new guest_cpu_time_clocks
+- #24572 head 72fa74750e: gha-windows-2022-full.md: new guest_cpu_time_clocks
 - #24434 head b2be8e76ad: gha-windows-2022-full.md: new guest_cpu_time_clocks
 - #24415 head c55bfa776f: gha-windows-2022-full.md: new guest_cpu_time_clocks
 - #24217 head 44f710109b: gha-windows-2022-full.md: new prx_thread_local_destructors; gha-windows-2025-full.md: new prx_thread_local_destructors
 - #24133 head 9b9568b915: gha-windows-2022-full.md: new guest_cpu_time_clocks
+- #23953 head dc9555bb4e: gha-windows-2022-full.md: new guest_kernel_sched_priority_affinity_bounds; gha-windows-2025-full.md: new guest_kernel_sched_priority_affinity_bounds
 - #23811 head 51f9082142: gha-lavapipe-gpu.md: new none
 - #23548 head a3867ec143: gha-windows-2022-full.md: new guest_cpu_time_clocks
 - #23482 head 6407a6eef1: gha-windows-2022-full.md: new guest_cpu_time_clocks
@@ -106,6 +110,7 @@
 - #19710 head 643efc656d: gha-windows-2022-full.md: new guest_cpu_time_clocks
 - #18414 head e70e5a3f21: gha-windows-2022-full.md: new guest_cpu_time_clocks
 - #18082 head 44b7839625: gha-lavapipe-gpu.md: new none
+- #17022 head 38140f23f6: gha-lavapipe-gpu.md: new none
 - #15314 head a06a91ae53: gha-windows-2022-full.md: new guest_cpu_time_clocks
 - #12863 head 29b9fbcd20: gha-lavapipe-gpu.md: new none
 - #11630 head 301e49b659: gha-windows-2022-full.md: new guest_cpu_time_clocks

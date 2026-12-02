@@ -240,3 +240,12 @@
 12-02 17:23:12 queued 34 jobs and 6 lavapipe GPU jobs for 9852 20519 22692 25978 26802 27171 28234 28291 28295 28570 28654 28658 28659 28660 28662 28665 28666 on main fc294cbbb5
 12-02 17:52:41 ignoring run 46901578171: still in_progress after 12 h (GitHub never started it)
 12-02 17:53:12 queued 34 jobs and 6 lavapipe GPU jobs for 9318 9508 9633 9712 9897 20519 22692 25978 26802 27171 28234 28291 28295 28570 28654 28658 28659 28660 28662 28665 28666 on main fc294cbbb5
+12-02 18:38:45 run 46934935057 (failure): 1 PR reports, mains []
+12-02 18:38:45 run 46933083132: download failed: no valid artifacts found to download
+12-02 18:38:48 run 46933083126 (failure): 5 PR reports, mains []
+12-02 18:38:48 run 46930210004: download failed: no valid artifacts found to download
+12-02 18:38:49 run 46928100595: download failed: no valid artifacts found to download
+12-02 18:38:51 run 46928100440 (success): 4 PR reports, mains []
+12-02 18:39:04 run 46901578171 (failure): 32 PR reports, mains ['windows-2022/full', 'windows-2025/full']
+12-02 18:39:05 ignoring run 46934935101: still queued after 12 h (GitHub never started it)
+12-02 18:39:44 queued 34 jobs and 6 lavapipe GPU jobs for 20317 20519 22535 26069 27164 28293 28295 28372 28384 28605 28620 28654 28659 28660 28665 28666 28667 28668 on main 5cf487d168
