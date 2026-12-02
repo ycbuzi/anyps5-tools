@@ -1231,3 +1231,9 @@
 12-01 23:43:06 post: looked at 77, posted 4, off the queue without a post 10, need a look 63; 63 still queued
 12-02 00:14:03 post: looked at 63, posted 0, off the queue without a post 0, need a look 63; 63 still queued
 12-02 00:36:50 post: looked at 63, posted 0, off the queue without a post 0, need a look 63; 63 still queued
+12-02 01:05:30 #28590: no report for head f1634cf852 that tested (regression)
+12-02 01:05:31 #28529: no report for head 22ecbeed26 that tested (clean)
+12-02 01:06:11 #22712: no report for head 9d023ce7ed that tested (regression)
+12-02 01:06:24 #16831: no report for head 46d93c71f2 that tested (clean)
+12-02 01:06:24 #15505: closed, nothing posted
+12-02 01:06:33 post: looked at 68, posted 0, off the queue without a post 5, need a look 63; 63 still queued
