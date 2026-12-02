@@ -1371,3 +1371,10 @@
 12-02 14:25:26 post: looked at 103, posted 4, off the queue without a post 5, need a look 94; 94 still queued
 12-02 15:05:05 post: looked at 94, posted 0, off the queue without a post 0, need a look 94; 94 still queued
 12-02 15:20:58 post: looked at 94, posted 0, off the queue without a post 0, need a look 94; 94 still queued
+12-02 15:49:24 #27698: no report for head 4b5ccab82d that tested (regression)
+12-02 15:49:42 #24735: no report for head bf3390787e that tested (clean)
+12-02 15:49:43 #24572: no report for head 72fa74750e that tested (clean)
+12-02 15:49:51 #23409: no report for head 0dca74e276 that tested (clean)
+12-02 15:50:16 #17022: no report for head 38140f23f6 that tested (older head, regression, stale)
+12-02 15:50:18 #14217: no report for head 98b083ca99 that tested (clean)
+12-02 15:50:27 post: looked at 100, posted 0, off the queue without a post 6, need a look 94; 94 still queued
