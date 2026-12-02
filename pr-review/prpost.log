@@ -1419,3 +1419,15 @@
 12-02 18:45:06 post: looked at 118, posted 6, off the queue without a post 13, need a look 99; 99 still queued
 12-02 19:01:10 post: looked at 99, posted 0, off the queue without a post 0, need a look 99; 99 still queued
 12-02 19:30:31 post: looked at 99, posted 0, off the queue without a post 0, need a look 99; 99 still queued
+12-02 19:57:17 #28668: no report for head 729c86a039 that tested (regression)
+12-02 19:57:21 #28637: closed, nothing posted
+12-02 19:57:26 #28620: we already posted a test report on it
+12-02 19:57:48 #28384: no report for head aa0089b6f1 that tested (clean, older head)
+12-02 19:57:49 #28372: no report for head 393744c619 that tested (clean, older head, stale)
+12-02 19:57:59 #28289: we already posted a test report on it
+12-02 19:58:07 #28193: no report for head cf8bc9496a that tested (clean)
+12-02 19:58:08 #28150: no report for head e622114106 that tested (clean)
+12-02 19:58:09 #28102: we already posted a test report on it
+12-02 19:58:11 #28059: no report for head 4e535fc3d3 that tested (clean)
+12-02 19:58:50 #22535: no report for head 299eb324ca that tested (regression)
+12-02 19:59:12 post: looked at 109, posted 0, off the queue without a post 11, need a look 98; 98 still queued
