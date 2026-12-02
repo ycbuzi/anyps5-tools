@@ -1451,3 +1451,11 @@
 12-02 21:23:43 #28465: closed, nothing posted
 12-02 21:26:13 post: looked at 98, posted 0, off the queue without a post 1, need a look 97; 97 still queued
 12-02 21:29:01 post: looked at 97, posted 0, off the queue without a post 0, need a look 97; 97 still queued
+12-02 21:57:43 #28411: no report for head 7d6d35bcb0 that tested (not tested: gate exit 2, older head)
+12-02 21:57:47 #28385: no report for head c92ebf31f3 that tested (older head, regression)
+12-02 21:58:12 #27451: no report for head 50c07b6794 that tested (clean)
+12-02 21:58:13 #27437: no report for head 47e8348508 that tested (clean)
+12-02 21:58:15 #27364: no report for head a1b0964167 that tested (clean)
+12-02 21:58:17 #27343: no report for head dee29983de that tested (clean, older head)
+12-02 21:58:17 #27312: no report for head d93cf5b776 that tested (clean)
+12-02 21:59:12 post: looked at 103, posted 0, off the queue without a post 7, need a look 96; 96 still queued
