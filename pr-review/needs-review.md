@@ -95,7 +95,7 @@
 - #22731 head 7265e470f6: gha-windows-2022-full.md: new guest_cpu_time_clocks
 - #22712 head 9d023ce7ed: gha-lavapipe-gpu.md: new none
 - #22703 head 6c1a013010: gha-windows-2022-full.md: new guest_cpu_time_clocks
-- #22692 head 6ef5f0500a: gha-lavapipe-gpu.md: new none
+- #22692 head ef97805368: gha-lavapipe-gpu.md: new none
 - #22690 head 0aaaa698c4: gha-windows-2022-full.md: new windows_write_watch
 - #22667 head 2a7600de0a: gha-windows-2022-full.md: new guest_cpu_time_clocks
 - #22574 head 4c1e9a3ec7: gha-windows-2022-full.md: new guest_cpu_time_clocks
