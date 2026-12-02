@@ -54,6 +54,14 @@
    "gha-linux-sandybridge",
    "gha-linux-westmere"
   ],
+  "22574": [
+   "gha-windows-2025-full",
+   "gha-windows-2022-full"
+  ],
+  "22667": [
+   "gha-windows-2022-full",
+   "gha-windows-2025-full"
+  ],
   "22690": [
    "gha-windows-2022-full",
    "gha-windows-2025-full"
@@ -63,6 +71,10 @@
    "gha-windows-2022-full"
   ],
   "22703": [
+   "gha-windows-2022-full",
+   "gha-windows-2025-full"
+  ],
+  "22712": [
    "gha-windows-2022-full",
    "gha-windows-2025-full"
   ],
