@@ -1328,3 +1328,6 @@
 12-02 09:21:22 #6340: no report for head 6ed02f9a8a that tested (conflict)
 12-02 09:21:22 post: looked at 94, posted 4, off the queue without a post 8, need a look 82; 82 still queued
 12-02 09:38:27 post: looked at 82, posted 0, off the queue without a post 0, need a look 82; 82 still queued
+12-02 10:07:05 #28637: no report for head c4c992b90d that tested (clean)
+12-02 10:07:12 #28566: no report for head 086b1c62db that tested (clean, older head)
+12-02 10:08:52 post: looked at 84, posted 0, off the queue without a post 2, need a look 82; 82 still queued
