@@ -1293,3 +1293,7 @@
 12-02 05:43:14 post: looked at 88, posted 9, off the queue without a post 4, need a look 75; 75 still queued
 12-02 05:55:02 post: looked at 75, posted 0, off the queue without a post 0, need a look 75; 75 still queued
 12-02 06:20:58 post: looked at 75, posted 0, off the queue without a post 0, need a look 75; 75 still queued
+12-02 06:49:15 #28622: no report for head 0f02ed6802 that tested (clean)
+12-02 06:49:57 #27670: no report for head d8288a02e9 that tested (clean, stale)
+12-02 06:50:15 #24327: no report for head a4be747dea that tested (regression)
+12-02 06:50:52 post: looked at 78, posted 0, off the queue without a post 3, need a look 75; 75 still queued
