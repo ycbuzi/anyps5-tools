@@ -1359,3 +1359,13 @@
 12-02 13:09:02 post: looked at 88, posted 0, off the queue without a post 0, need a look 88; 88 still queued
 12-02 13:39:32 post: looked at 88, posted 0, off the queue without a post 0, need a look 88; 88 still queued
 12-02 14:09:15 post: looked at 88, posted 0, off the queue without a post 0, need a look 88; 88 still queued
+12-02 14:21:22 #28622: posted https://github.com/boykopovar/AnyPS5/pull/28622#issuecomment-7348406251 (2 machine reports)
+12-02 14:21:52 #28593: no report for head 6d92bd4e19 that tested (stale)
+12-02 14:21:55 #28589: no report for head 027b8ecd99 that tested (stale)
+12-02 14:21:57 #28578: we already posted a test report on it
+12-02 14:22:01 #28577: posted https://github.com/boykopovar/AnyPS5/pull/28577#issuecomment-7348423795 (2 machine reports)
+12-02 14:23:17 #28057: posted https://github.com/boykopovar/AnyPS5/pull/28057#issuecomment-7348459005 (2 machine reports)
+12-02 14:24:10 #24967: posted https://github.com/boykopovar/AnyPS5/pull/24967#issuecomment-7348483641 (4 machine reports)
+12-02 14:25:12 #18347: we already posted a test report on it
+12-02 14:25:24 #7392: no report for head 045a4b38cb that tested (conflict)
+12-02 14:25:26 post: looked at 103, posted 4, off the queue without a post 5, need a look 94; 94 still queued
