@@ -1311,3 +1311,6 @@
 12-02 08:06:17 #17022: no report for head 38140f23f6 that tested (older head, regression, stale)
 12-02 08:06:26 post: looked at 91, posted 4, off the queue without a post 8, need a look 79; 79 still queued
 12-02 08:08:16 post: looked at 79, posted 0, off the queue without a post 0, need a look 79; 79 still queued
+12-02 08:36:58 #28631: no report for head 951538c11e that tested (clean)
+12-02 08:36:59 #28622: no report for head a3de987172 that tested (clean)
+12-02 08:38:52 post: looked at 81, posted 0, off the queue without a post 2, need a look 79; 79 still queued

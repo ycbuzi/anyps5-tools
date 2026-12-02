@@ -213,3 +213,5 @@
 12-02 08:02:28 run 46801769580 (failure): 32 PR reports, mains ['windows-11-arm/relinker', 'windows-2022/full', 'windows-2022/relinker', 'windows-2025/full']
 12-02 08:02:29 ignoring run 46818512317: still in_progress after 12 h (GitHub never started it)
 12-02 08:03:04 queued 38 jobs and 6 lavapipe GPU jobs for 7275 9289 9356 9387 18347 25010 26089 26613 27201 27402 27628 27994 28234 28568 28622 28623 28624 28628 28629 28631 on main fc294cbbb5
+12-02 08:36:53 run 46837789681 (failure): 2 PR reports, mains []
+12-02 08:36:55 not_vulkan.txt: +1
