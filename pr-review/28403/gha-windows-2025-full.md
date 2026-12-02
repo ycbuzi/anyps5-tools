@@ -1,7 +1,6 @@
 # #28403 on windows-2025 (full build), GitHub-hosted runner in the fork
-run: https://github.com/ycbuzi/AnyPS5/actions/runs/46600582060
-head 5df5f93b28 merged into main 483b81fb5a as 8c613911ae; runner win25-vs2026 20261123.321.1; WinLibs GCC 15.2.0
-build rc 0 in 1277s, failed targets 0; run 1: 100% tests passed, 0 tests failed out of 7496; run 2: 99% tests passed, 1 tests failed out of 7496
+run: https://github.com/ycbuzi/AnyPS5/actions/runs/46793207218
+head 3c97d6fba5 merged into main 68d65e6b14 as e0e89c2725; runner win25-vs2026 20261123.321.1; WinLibs GCC 15.2.0
+build rc 0 in 1173s, failed targets 0; run 1: 100% tests passed, 0 tests failed out of 7498; run 2: 100% tests passed, 0 tests failed out of 7498
 failing on main too: none
 new failures: none
-failed in one of the two runs only (not counted): agc_pipeline_cache_mapped_stress

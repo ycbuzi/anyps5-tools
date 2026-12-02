@@ -205,3 +205,6 @@
 12-02 03:19:20 ignoring run 46793207218: still queued after 12 h (GitHub never started it)
 12-02 03:19:55 queued 36 jobs and 6 lavapipe GPU jobs for 17022 21959 27734 28499 28503 28558 28566 28590 28597 28608 28609 28615 28616 28617 28618 28619 on main 68d65e6b14
 12-02 04:48:56 run 46801769614 (success): 6 PR reports, mains []
+12-02 05:37:17 run 46793207218 (failure): 34 PR reports, mains ['linux/sandybridge', 'linux/westmere', 'windows-2022/full', 'windows-2025/full']
+12-02 05:37:18 ignoring run 46801769580: still queued after 12 h (GitHub never started it)
+12-02 05:37:50 queued 34 jobs and 6 lavapipe GPU jobs for 6340 7085 9318 9712 9897 24327 27670 28296 28372 28384 28573 28578 28583 28584 28590 28608 28609 28620 28622 on main 68d65e6b14
