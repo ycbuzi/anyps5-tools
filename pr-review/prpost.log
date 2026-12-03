@@ -1610,3 +1610,5 @@
 12-03 13:17:00 #28667: no report for head 241a9ce8e1 that tested (clean)
 12-03 13:17:02 #28665: no report for head c50427d407 that tested (clean, older head)
 12-03 13:18:53 post: looked at 112, posted 0, off the queue without a post 6, need a look 106; 106 still queued
+12-03 13:48:05 #27402: no report for head 87bdc0c0a5 that tested (older head)
+12-03 13:48:50 post: looked at 106, posted 0, off the queue without a post 1, need a look 105; 105 still queued
