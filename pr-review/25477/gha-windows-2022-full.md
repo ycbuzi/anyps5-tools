@@ -1,77 +1,83 @@
 # #25477 on windows-2022 (full build), GitHub-hosted runner in the fork
-run: https://github.com/ycbuzi/AnyPS5/actions/runs/46393735646
-head 2b116f96be merged into main b3c7769bc5 as 4c969f4403; runner win22 20261123.376.1; WinLibs GCC 15.2.0
-build rc 0 in 1648s, failed targets 0; run 1: 99% tests passed, 3 tests failed out of 7488; run 2: 99% tests passed, 4 tests failed out of 7488
+run: https://github.com/ycbuzi/AnyPS5/actions/runs/47129453188
+head fbfc58ed82 merged into main c1593e4e1d as aa050294af; runner win22 20261129.381.1; WinLibs GCC 15.2.0
+build rc 0 in 3039s, failed targets 0; run 1: 99% tests passed, 3 tests failed out of 7534; run 2: 99% tests passed, 3 tests failed out of 7534
 failing on main too: video_out_host_fullscreen_failed_create video_out_host_fullscreen_window
-new failures: guest_np_manager
-failed in one of the two runs only (not counted): guest_avplayer
+new failures: guest_cpu_time_clocks
 
 ## failure output
 ```
-4329/7488 Test #4310: guest_avplayer ............................................................................................................   Passed   15.98 sec
-          Start 4348: guest_ces_wide_module
-4330/7488 Test #4343: guest_ces_unicode .........................................................................................................   Passed   40.06 sec
-          Start 4349: guest_ces_chinese
-4331/7488 Test #4344: guest_ces_unicode_module ..................................................................................................   Passed   40.70 sec
-          Start 4350: guest_ces_chinese_module
-4332/7488 Test #4349: guest_ces_chinese .........................................................................................................   Passed    1.35 sec
-          Start 4351: guest_ces_mbc
-4333/7488 Test #4350: guest_ces_chinese_module ..................................................................................................   Passed    1.36 sec
-          Start 4352: guest_ces_mbc_module
-4334/7488 Test #4351: guest_ces_mbc .............................................................................................................   Passed   10.42 sec
-          Start 4353: guest_ces_jis2004
-4335/7488 Test #4347: guest_ces_wide ............................................................................................................   Passed   48.26 sec
-          Start 4354: guest_ces_jis2004_module
-4336/7488 Test #4353: guest_ces_jis2004 .........................................................................................................   Passed    0.36 sec
-          Start 4355: guest_ces_iso646
-4337/7488 Test #4352: guest_ces_mbc_module ......................................................................................................   Passed   10.36 sec
-          Start 4356: guest_ces_iso646_module
-4338/7488 Test #4354: guest_ces_jis2004_module ..................................................................................................   Passed    0.37 sec
-          Start 4357: guest_ces_iso2022
-4339/7488 Test #4355: guest_ces_iso646 ..........................................................................................................   Passed    0.88 sec
-          Start 4358: guest_ces_iso2022_module
-4340/7488 Test #4357: guest_ces_iso2022 .........................................................................................................   Passed    0.53 sec
-          Start 4359: guest_ces_setters
-4341/7488 Test #4359: guest_ces_setters .........................................................................................................   Passed    0.10 sec
-          Start 4360: guest_ces_setters_module
---
-  21/7488 Test #4310: guest_avplayer ............................................................................................................***Failed   10.41 sec
-[time] scheduler tick raised to 0.5 ms (was 0.50 ms, now 0.50 ms, timed waits fine, timers fire 503 us late)
-[src/HostCpu.cpp:220 operator()] host CPU AMD EPYC 9V74 80-Core Processor: has SSE, SSE2, SSE3, SSSE3, SSE4.1, SSE4.2, POPCNT, LZCNT, BMI1, BMI2, MOVBE, CMPXCHG16B, LAHF/SAHF, AVX, AVX2, FMA, F16C, AES, PCLMULQDQ, RDRAND, RDSEED, ADX, SHA, CLFLUSHOPT, CLWB, RDPID, XSAVEOPT, XSAVEC, SSE4A, PREFETCHW, CLZERO, OS AVX state (XCR0); lacks none
-[src/Source.cpp:221 Open] Could not open /app0/missing.mp4: No such file or directory
-video fell 169 ms behind the audio
-
-          Start  367: pr_overlap_exports
-  22/7488 Test  #360: agc_test_split ............................................................................................................   Passed   15.73 sec
-          Start 1157: test_thread_local_destructors
-  23/7488 Test #6646: guest_sandbox_certificate_race ............................................................................................   Passed   13.07 sec
-          Start 6790: guest_raise_exception
-  24/7488 Test #1157: test_thread_local_destructors .............................................................................................   Passed   10.48 sec
-          Start  864: title_run
-5972/7488 Test #5989: guest_np_manager ..........................................................................................................Exit code 0xc0000409***Exception:   0.19 sec
+6726/7534 Test #6747: guest_cpu_time_clocks .....................................................................................................Exit code 0xc0000409***Exception:   1.56 sec
 [time] scheduler tick raised to 0.5 ms (was 0.50 ms, now 0.50 ms, timed waits fine, timers fire 499 us late)
-[src/HostCpu.cpp:220 operator()] host CPU AMD EPYC 9V74 80-Core Processor: has SSE, SSE2, SSE3, SSSE3, SSE4.1, SSE4.2, POPCNT, LZCNT, BMI1, BMI2, MOVBE, CMPXCHG16B, LAHF/SAHF, AVX, AVX2, FMA, F16C, AES, PCLMULQDQ, RDRAND, RDSEED, ADX, SHA, CLFLUSHOPT, CLWB, RDPID, XSAVEOPT, XSAVEC, SSE4A, PREFETCHW, CLZERO, OS AVX state (XCR0); lacks none
-NpManager: the value classes need an initialized user service
-FATAL: abort() (SIGABRT) on thread 5428
-    #0 0x00007ffaddce1f18 libc.prx+0x41f18
+[src/HostCpu.cpp:220 operator()] host CPU AMD EPYC 7763 64-Core Processor: has SSE, SSE2, SSE3, SSSE3, SSE4.1, SSE4.2, POPCNT, LZCNT, BMI1, BMI2, MOVBE, CMPXCHG16B, LAHF/SAHF, AVX, AVX2, FMA, F16C, AES, PCLMULQDQ, RDRAND, RDSEED, ADX, SHA, CLFLUSHOPT, CLWB, RDPID, XSAVEOPT, XSAVEC, SSE4A, PREFETCHW, CLZERO, OS AVX state (XCR0); lacks none
+[src/Thread.cpp:1024 RunThread] RunThread entry=0x7ff72bf818e0 arg=0000000000000000 self=0000000200000020
+FATAL: abort() (SIGABRT) on thread 5704
+    #0 0x00007ffd6a522398 libc.prx+0x42398
   stack return address candidates:
-    [rsp+0x8] 0x00007ffaddce2125 libc.prx+0x42125
-    [rsp+0x28] 0x00007ffb0402402b KERNELBASE.dll+0x5402b
-    [rsp+0x38] 0x00007ffb0455bb04 ucrtbase.dll+0x7bb04
-    [rsp+0xb8] 0x00007ffb0455cad1 ucrtbase.dll+0x7cad1
-    [rsp+0xe8] 0x00007ff784a21a9a guest_np_manager_tests.exe+0x1a9a
-    [rsp+0x118] 0x00007ff784a265b1 guest_np_manager_tests.exe+0x65b1
-    [rsp+0x688] 0x00007ffb06914fe5 ntdll.dll+0x14fe5
-    [rsp+0x6c8] 0x00007ffb06917a6a ntdll.dll+0x17a6a
-    [rsp+0x7b8] 0x00007ffb0691a8c1 ntdll.dll+0x1a8c1
-    [rsp+0x7e8] 0x00007ffb0691c94d ntdll.dll+0x1c94d
-    [rsp+0x7f8] 0x00007ffb044f208b ucrtbase.dll+0x1208b
-    [rsp+0x878] 0x00007ffb06914fe5 ntdll.dll+0x14fe5
-    [rsp+0x8b8] 0x00007ffb0691ea93 ntdll.dll+0x1ea93
-    [rsp+0x8d8] 0x00007ffb069209e4 ntdll.dll+0x209e4
-    [rsp+0x908] 0x00007ffb0691468a ntdll.dll+0x1468a
-    [rsp+0x958] 0x00007ffb0691c94d ntdll.dll+0x1c94d
-    [rsp+0x9c8] 0x00007ffb069209e4 ntdll.dll+0x209e4
-    [rsp+0x9f8] 0x00007ffb069616ea ntdll.dll+0x616ea
-    [rsp+0xa18] 0x00007ffb0691739a ntdll.dll+0x1
+    [rsp+0x8] 0x00007ffd6a5225a5 libc.prx+0x425a5
+    [rsp+0x28] 0x00007ffd8dcc402b KERNELBASE.dll+0x5402b
+    [rsp+0x38] 0x00007ffd8dbabb04 ucrtbase.dll+0x7bb04
+    [rsp+0xb8] 0x00007ffd8dbacad1 ucrtbase.dll+0x7cad1
+    [rsp+0xe8] 0x00007ff72bf838d9 guest_cpu_time_clocks_tests.exe+0x38d9
+    [rsp+0x108] 0x00007ffd90652550 ntdll.dll+0x52550
+    [rsp+0x288] 0x00007ff72bf8176b guest_cpu_time_clocks_tests.exe+0x176b
+    [rsp+0x298] 0x00007ff72bf81da8 guest_cpu_time_clocks_tests.exe+0x1da8
+    [rsp+0x2c8] 0x00007ff72bf813ba guest_cpu_time_clocks_tests.exe+0x13ba
+    [rsp+0x368] 0x00007ff72bf81080 guest_cpu_time_clocks_tests.exe+0x1080
+    [rsp+0x3a8] 0x00007ffd8e804f80 KERNEL32.DLL+0x14f80
+    [rsp+0x3d8] 0x00007ffd9067edcb ntdll.dll+0x7edcb
+  all threads:
+  thread 5568 '': rip 0x00007ffd906a3ec4 ntdll.dll+0xa3ec4 rsp 0x0000000000e5f758 rbp 0x0000000000000000
+    stack return address candidates:
+      0x00007ffd9060b77f ntdll.dll+0xb77f
+      0x00007ffd8e804f80 KERNEL32.DLL+0x14f80
+      0x00007ffd9067edcb ntdll.dll+0x7edcb
+      0x00007ffd9069ffb0 ntdll.dll+0x9ffb0
+--
+   5/7534 Test #6747: guest_cpu_time_clocks .....................................................................................................Exit code 0xc0000409***Exception:   0.91 sec
+[time] scheduler tick raised to 0.5 ms (was 0.50 ms, now 0.50 ms, timed waits fine, timers fire 494 us late)
+[src/HostCpu.cpp:220 operator()] host CPU AMD EPYC 7763 64-Core Processor: has SSE, SSE2, SSE3, SSSE3, SSE4.1, SSE4.2, POPCNT, LZCNT, BMI1, BMI2, MOVBE, CMPXCHG16B, LAHF/SAHF, AVX, AVX2, FMA, F16C, AES, PCLMULQDQ, RDRAND, RDSEED, ADX, SHA, CLFLUSHOPT, CLWB, RDPID, XSAVEOPT, XSAVEC, SSE4A, PREFETCHW, CLZERO, OS AVX state (XCR0); lacks none
+[src/Thread.cpp:1024 RunThread] RunThread entry=0x7ff72bf818e0 arg=0000000000000000 self=0000000200000020
+FATAL: abort() (SIGABRT) on thread 122668
+    #0 0x00007ffd6be52398 libc.prx+0x42398
+  stack return address candidates:
+    [rsp+0x8] 0x00007ffd6be525a5 libc.prx+0x425a5
+    [rsp+0x28] 0x00007ffd8dcc402b KERNELBASE.dll+0x5402b
+    [rsp+0x38] 0x00007ffd8dbabb04 ucrtbase.dll+0x7bb04
+    [rsp+0xb8] 0x00007ffd8dbacad1 ucrtbase.dll+0x7cad1
+    [rsp+0xe8] 0x00007ff72bf838d9 guest_cpu_time_clocks_tests.exe+0x38d9
+    [rsp+0x108] 0x00007ffd90652550 ntdll.dll+0x52550
+6396/7534 Test #6414: video_out_host_fullscreen_failed_create ...................................................................................Exit code 0xc0000409***Exception:   0.15 sec
+[time] scheduler tick raised to 0.5 ms (was 0.50 ms, now 0.50 ms, timed waits fine, timers fire 499 us late)
+[src/HostCpu.cpp:220 operator()] host CPU AMD EPYC 7763 64-Core Processor: has SSE, SSE2, SSE3, SSSE3, SSE4.1, SSE4.2, POPCNT, LZCNT, BMI1, BMI2, MOVBE, CMPXCHG16B, LAHF/SAHF, AVX, AVX2, FMA, F16C, AES, PCLMULQDQ, RDRAND, RDSEED, ADX, SHA, CLFLUSHOPT, CLWB, RDPID, XSAVEOPT, XSAVEC, SSE4A, PREFETCHW, CLZERO, OS AVX state (XCR0); lacks none
+window creation failed: DisplayWindow: Failed loading vulkan-1.dll: The specified module could not be found.
+FATAL: abort() (SIGABRT) on thread 5476
+    #0 0x00007ffd6a522398 libc.prx+0x42398
+  stack return address candidates:
+    [rsp+0x8] 0x00007ffd6a5225a5 libc.prx+0x425a5
+    [rsp+0x28] 0x00007ffd8dcc402b KERNELBASE.dll+0x5402b
+    [rsp+0x38] 0x00007ffd8dbabb04 ucrtbase.dll+0x7bb04
+    [rsp+0xb8] 0x00007ffd8dbacad1 ucrtbase.dll+0x7cad1
+    [rsp+0xe8] 0x00007ff7fbbd182a video_out_host_fullscreen_tests.exe+0x182a
+    [rsp+0x118] 0x00007ff7fbbdde7a video_out_host_fullscreen_tests.exe+0xde7a
+    [rsp+0x238] 0x00007ffd9061bf5a ntdll.dll+0x1bf5a
+    [rsp+0x368] 0x00007ffd90652500 ntdll.dll+0x52500
+    [rsp+0x4e8] 0x00007ff7fbbd176b video_out_host_fullscreen_tests.exe+0x176b
+    [rsp+0x4f8] 0x00007ff7fbbd2258 video_out_host_fullscreen_tests.exe+0x2258
+    [rsp+0x528] 0x00007ff7fbbd13ba video_out_host_fullscreen_tests.exe+0x13ba
+    [rsp+0x5c8] 0x00007ff7fbbd1080 video_out_host_fullscreen_tests.exe+0x1080
+    [rsp+0x608] 0x00007ffd8e804f80 KERNEL32.DLL+0x14f80
+    [rsp+0x638] 0x00007ffd9067edcb ntdll.dll+0x7edcb
+  all threads:
+  thread 772 '': rip 0x00007ffd906a3ec4 ntdll.dll+0xa3ec4 rsp 0x00000000014cf4a8 rbp 0x0000000000000000
+    stack return address candidates:
+      0x00007ffd9060b77f ntdll.dll+0xb77f
+      0x00007ffd8e804f80 KERNEL32.DLL+0x14f80
+--
+   3/7534 Test #6414: video_out_host_fullscreen_failed_create ...................................................................................Exit code 0xc0000409***Exception:   0.30 sec
+[time] scheduler tick raised to 0.5 ms (was 0.50 ms, now 0.50 ms, timed waits fine, timers fire 495 us late)
+[src/HostCpu.cpp:220 operator()] host CPU AMD EPYC 7763 64-Core Processor: has SSE, SSE2, SSE3, SSSE3, SSE4.1, SSE4.2, POPCNT, LZCNT, BMI1, BMI2, MOVBE, CMPXCHG16B, LAHF/SAHF, AVX, AVX2, FMA, F16C, AES, PCLMULQDQ, RDRAND, RDSEED, ADX, SHA, CLFLUSHOPT, CLWB, RDPID, XSAVEOPT, XSAVEC, SSE4A, PREFETCHW, CLZERO, OS AVX state (XCR0); lacks none
+window creation failed: DisplayWindow: Failed loading vulkan-1.dll: The specified module could not be found.
+FATAL: abort() (SIGABRT) on thread 123152
+    #0 0x00007ffd6be52398 libc.prx+0x4239
 ```
