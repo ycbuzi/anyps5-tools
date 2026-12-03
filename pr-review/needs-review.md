@@ -1,8 +1,10 @@
 # PR reports that need a look before posting
 
 - #28748 head fb9e1f8567: gha-windows-2022-full.md: new guest_icu_right_to_left_data, build failed; gha-windows-2025-full.md: new guest_icu_right_to_left_data, build failed
+- #28702 head 54da838f90: gha-lavapipe-gpu.md: new none
 - #28697 head 987b341998: gha-windows-2025-full.md: new guest_icu_comparisons
 - #28671 head b3d640e127: gha-linux-sandybridge.md: new xsave_lowering
+- #28668 head 729c86a039: gha-lavapipe-gpu.md: new none
 - #28666 head 9b34e78701: gha-windows-2022-full.md: new guest_cpu_time_clocks
 - #28640 head 6a523e1eeb: gha-windows-11-arm-relinker.md: new select_tests_FixtureBuildTests
 - #28639 head 8c35bb9d4b: gha-windows-11-arm-relinker.md: new select_tests_FixtureBuildTests
