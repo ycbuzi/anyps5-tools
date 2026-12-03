@@ -1602,3 +1602,4 @@
 12-03 12:40:26 #25785: closed, nothing posted
 12-03 12:40:44 #23545: no report for head 3fbf6bd80b that tested (clean, stale)
 12-03 12:41:18 post: looked at 120, posted 11, off the queue without a post 3, need a look 106; 106 still queued
+12-03 12:52:14 post: looked at 106, posted 0, off the queue without a post 0, need a look 106; 106 still queued
