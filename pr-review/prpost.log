@@ -1656,3 +1656,6 @@
 12-03 18:51:10 #10442: no report for head b53ff1ad0b that tested (clean, older head)
 12-03 18:51:14 post: looked at 112, posted 0, off the queue without a post 3, need a look 109; 109 still queued
 12-03 19:21:19 post: looked at 109, posted 0, off the queue without a post 0, need a look 109; 109 still queued
+12-03 19:49:48 #28256: closed, nothing posted
+12-03 19:50:51 #21960: closed, nothing posted
+12-03 19:51:07 post: looked at 109, posted 0, off the queue without a post 2, need a look 107; 107 still queued
