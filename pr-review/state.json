@@ -108,10 +108,6 @@
    "gha-windows-2025-full",
    "gha-windows-2022-full"
   ],
-  "25785": [
-   "gha-windows-2022-full",
-   "gha-windows-2025-full"
-  ],
   "25949": [
    "gha-windows-2025-full",
    "gha-windows-2022-full"
@@ -141,6 +137,12 @@
    "gha-windows-11-arm-relinker",
    "gha-windows-2022-relinker"
   ],
+  "27013": [
+   "gha-linux-westmere",
+   "gha-linux-sandybridge",
+   "gha-windows-11-arm-relinker",
+   "gha-windows-2022-relinker"
+  ],
   "27183": [
    "gha-windows-2025-full",
    "gha-linux-westmere",
@@ -162,6 +164,10 @@
    "gha-windows-2022-full",
    "gha-windows-2025-full"
   ],
+  "27328": [
+   "gha-windows-11-arm-relinker",
+   "gha-windows-2022-relinker"
+  ],
   "27356": [
    "gha-windows-2025-full"
   ],
@@ -176,6 +182,10 @@
   "27451": [
    "gha-windows-2025-full",
    "gha-windows-2022-full"
+  ],
+  "27609": [
+   "gha-windows-2022-relinker",
+   "gha-windows-11-arm-relinker"
   ],
   "27670": [
    "gha-windows-2022-full",

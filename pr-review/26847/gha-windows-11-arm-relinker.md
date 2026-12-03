@@ -1,4 +1,7 @@
 # #26847 on windows-11-arm (relinker build), GitHub-hosted runner in the fork
-run: https://github.com/ycbuzi/AnyPS5/actions/runs/46372569336
-head 0bf61e1e82 merged into main 611e7805f4 as ; runner win11-vs2026-arm64 20261123.225.2; WinLibs GCC 14.2.0
-not tested: stale (stale = PR has newer commits; conflict = does not merge into main; configure-failed = see run; emulator-not-trapping / emulator-not-applied = the QEMU lane could not prove the CPU model)
+run: https://github.com/ycbuzi/AnyPS5/actions/runs/47059253974
+head bec0f12a47 merged into main 96401c8077 as 352f924bd5; runner win11-vs2026-arm64 20261123.225.2; WinLibs GCC 15.2.0
+build rc 0 in 43s, failed targets 0; run 1: 98% tests passed, 19 tests failed out of 1172; run 2: 100% tests passed, 0 tests failed out of 2
+failing on main too: build_changed_guest_tests empty_tls guest_gnu_hash_import_only guest_module_dir guest_tls performance_bisect select_tests_SelectBuildTests weak_imports windows_bss windows_diagnostic_fixture_isolation windows_executable_exports windows_import_modules windows_kernel_variant_sys windows_kernel_variant_web windows_lazy_imports windows_sparse_load windows_tls_thread_pointer windows_tls_zero_fill windows_working_directory
+new failures: none
+failed in one of the two runs only (not counted): call_zero_padding
