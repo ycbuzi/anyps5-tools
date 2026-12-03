@@ -1525,3 +1525,12 @@
 12-03 04:37:34 #28470: no report for head 748bda38a4 that tested (older head, regression)
 12-03 04:38:12 #26613: no report for head 541ea752f0 that tested (clean, conflict)
 12-03 04:38:56 post: looked at 104, posted 0, off the queue without a post 3, need a look 101; 101 still queued
+12-03 05:39:46 #28692: no report for head 7e282ddce8 that tested (clean, older head)
+12-03 05:39:47 #28691: we already posted a test report on it
+12-03 05:39:50 #28684: posted https://github.com/boykopovar/AnyPS5/pull/28684#issuecomment-7368979309 (2 machine reports)
+12-03 05:40:16 #28676: no report for head d8d0552d42 that tested (clean, older head)
+12-03 05:40:22 #28657: posted https://github.com/boykopovar/AnyPS5/pull/28657#issuecomment-7368988548 (2 machine reports)
+12-03 05:41:11 #28559: no report for head 4f609e5b05 that tested (clean, older head)
+12-03 05:42:01 #28012: no report for head f6a9e7f6b2 that tested (stale)
+12-03 05:43:32 #13189: no report for head 69fe810b11 that tested (conflict)
+12-03 05:43:46 post: looked at 116, posted 2, off the queue without a post 6, need a look 108; 108 still queued

@@ -78,6 +78,10 @@
    "gha-windows-2022-full",
    "gha-windows-2025-full"
   ],
+  "22692": [
+   "gha-windows-2025-full",
+   "gha-windows-2022-full"
+  ],
   "22703": [
    "gha-windows-2022-full",
    "gha-windows-2025-full"
@@ -93,6 +97,10 @@
   "23548": [
    "gha-windows-2025-full",
    "gha-windows-2022-full"
+  ],
+  "23811": [
+   "gha-windows-2022-full",
+   "gha-windows-2025-full"
   ],
   "23953": [
    "gha-windows-2025-full",
@@ -154,6 +162,14 @@
   "26405": [
    "gha-windows-2025-full",
    "gha-windows-2022-full"
+  ],
+  "26627": [
+   "gha-windows-11-arm-relinker",
+   "gha-windows-2022-relinker"
+  ],
+  "26733": [
+   "gha-windows-11-arm-relinker",
+   "gha-windows-2022-relinker"
   ],
   "27183": [
    "gha-windows-2025-full",
@@ -226,6 +242,10 @@
   "28043": [
    "gha-windows-2022-full",
    "gha-windows-2025-full"
+  ],
+  "28098": [
+   "gha-windows-11-arm-relinker",
+   "gha-windows-2022-relinker"
   ],
   "28182": [
    "gha-windows-2022-full",
@@ -327,9 +347,9 @@
    "gha-windows-2025-full",
    "gha-windows-2022-full"
   ],
-  "28559": [
-   "gha-windows-2025-full",
-   "gha-windows-2022-full"
+  "28501": [
+   "gha-windows-11-arm-relinker",
+   "gha-windows-2022-relinker"
   ],
   "28564": [
    "gha-windows-2022-full",
@@ -365,7 +385,8 @@
    "gha-lavapipe-gpu"
   ],
   "28628": [
-   "gha-windows-11-arm-relinker"
+   "gha-windows-11-arm-relinker",
+   "gha-windows-2022-relinker"
   ],
   "28633": [
    "gha-windows-2025-full",
@@ -386,6 +407,14 @@
   "28640": [
    "gha-windows-2022-relinker",
    "gha-windows-11-arm-relinker"
+  ],
+  "28666": [
+   "gha-windows-2025-full",
+   "gha-windows-2022-full"
+  ],
+  "28697": [
+   "gha-windows-2022-full",
+   "gha-windows-2025-full"
   ],
   "7088": [
    "gha-windows-2025-full",

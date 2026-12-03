@@ -1,7 +1,6 @@
 # #22692 on windows-2022 (full build), GitHub-hosted runner in the fork
-run: https://github.com/ycbuzi/AnyPS5/actions/runs/46934935101
-head ef97805368 merged into main fc294cbbb5 as b9108ae8c0; runner win22 20261123.376.1; WinLibs GCC 15.2.0
-build rc 0 in 1303s, failed targets 0; run 1: 99% tests passed, 3 tests failed out of 7498; run 2: 99% tests passed, 2 tests failed out of 7498
+run: https://github.com/ycbuzi/AnyPS5/actions/runs/47009050241
+head c19f4dfe67 merged into main ac7ee4bb72 as afcc1d5b04; runner win22 20261129.381.1; WinLibs GCC 15.2.0
+build rc 0 in 1121s, failed targets 0; run 1: 99% tests passed, 2 tests failed out of 7499; run 2: 99% tests passed, 2 tests failed out of 7499
 failing on main too: video_out_host_fullscreen_failed_create video_out_host_fullscreen_window
 new failures: none
-failed in one of the two runs only (not counted): guest_kernel_sys_ksem
