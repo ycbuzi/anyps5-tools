@@ -1536,3 +1536,11 @@
 12-03 05:43:46 post: looked at 116, posted 2, off the queue without a post 6, need a look 108; 108 still queued
 12-03 05:57:21 post: looked at 108, posted 0, off the queue without a post 0, need a look 108; 108 still queued
 12-03 06:27:19 post: looked at 108, posted 0, off the queue without a post 0, need a look 108; 108 still queued
+12-03 06:55:08 #28702: no report for head 83f3b73b01 that tested (regression)
+12-03 06:55:47 #28233: no report for head 8620d67bd6 that tested (older head)
+12-03 06:55:53 #28095: no report for head ead7325b26 that tested (clean)
+12-03 06:56:25 #24445: no report for head e9e2649b20 that tested (clean)
+12-03 06:56:31 #23774: no report for head 85bad3a7eb that tested (clean)
+12-03 06:56:48 #19710: no report for head 06fc4d95fa that tested (clean, older head)
+12-03 06:56:54 #16321: no report for head 8f4a080d4f that tested (not tested: gate exit 2)
+12-03 06:57:04 post: looked at 113, posted 0, off the queue without a post 7, need a look 106; 106 still queued
