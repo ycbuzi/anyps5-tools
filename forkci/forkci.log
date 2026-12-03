@@ -281,3 +281,6 @@
 12-03 07:35:18 ignoring run 47044198129: still queued after 12 h (GitHub never started it)
 12-03 07:36:00 queued 38 jobs and 1 lavapipe GPU jobs for 23545 26224 26847 27013 27124 27328 27515 27572 27593 27594 27609 27617 27625 28723 28724 28725 on main 96401c8077
 12-03 07:55:35 run 47059253943 (success): 1 PR reports, mains []
+12-03 10:07:30 run 47044198129 (success): 32 PR reports, mains ['windows-11-arm/relinker', 'windows-2022/full', 'windows-2022/relinker', 'windows-2025/full']
+12-03 10:07:31 ignoring run 47059253974: still queued after 12 h (GitHub never started it)
+12-03 10:08:11 queued 33 jobs and 1 lavapipe GPU jobs for 27356 27359 27382 27383 27384 27410 27430 27502 27504 27517 27518 27521 27706 28608 28746 28748 on main 6bca7f558a

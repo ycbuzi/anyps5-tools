@@ -32,6 +32,7 @@
 - #28480 head 94cbbfffdf: gha-windows-2022-full.md: new agc_shader_memory_coherent_atomic_loads; gha-windows-2025-full.md: new agc_shader_memory_coherent_atomic_loads
 - #28465 head 460292c8d1: gha-windows-2022-full.md: new guest_cpu_time_clocks
 - #28458 head effd3f085e: gha-windows-2022-full.md: new guest_cpu_time_clocks
+- #28429 head 9f327d4217: gha-windows-2022-full.md: new guest_cpu_time_clocks
 - #28425 head 8b372a4e09: gha-windows-2022-full.md: new guest_cpu_time_clocks
 - #28395 head de45850b69: gha-lavapipe-gpu.md: new none
 - #28394 head ca3126b0ef: gha-windows-2022-full.md: new file_streams guest_allocating_strings guest_append_writes guest_curl_transfers guest_file_vector guest_filesystem guest_fios2 guest_fios2_cache_bounds guest_fios2_directory_bounds guest_gvmp4_parser guest_hid_control guest_kernel_fcntl guest_kernel_fcntl_sync guest_kernel_fstat guest_kernel_ioctl_fionread guest_kernel_rename guest_kernel_sync guest_kernel_sys guest_kernel_sys_aio guest_kqueue guest_libc_filesystem guest_path_case guest_path_name_length guest_png_metadata_writer guest_poll guest_posix_mkdtemp guest_posix_spawn guest_rename_dot guest_select guest_socket_events guest_stream_close guest_terminal guest_truncate_extend guest_windows_permission_bits nkwebkit_wtf shader_cache_file_read windows_file_writer_binary windows_file_writer_failure_binary windows_file_writer_text
@@ -41,6 +42,10 @@
 - #28364 head 33625ee9f2: gha-windows-11-arm-relinker.md: new select_tests_FixtureBuildTests
 - #28363 head 9d9a305fec: gha-windows-11-arm-relinker.md: new call_zero_padding
 - #28361 head 307d9f3fe7: gha-windows-2022-full.md: new patched_libraries; gha-windows-2025-full.md: new patched_libraries
+- #28354 head ba464a3e35: gha-windows-11-arm-relinker.md: new build_changed_guest_tests
+- #28353 head f45396afa6: gha-windows-11-arm-relinker.md: new build_changed_guest_tests windows_bss
+- #28352 head dda108ddba: gha-windows-11-arm-relinker.md: new build_changed_guest_tests windows_bss
+- #28351 head f1fcf34a64: gha-windows-11-arm-relinker.md: new build_changed_guest_tests
 - #28350 head 2d889dbc20: gha-windows-2022-full.md: new guest_cpu_time_clocks
 - #28325 head a6c2c1ed38: gha-windows-2022-full.md: new file_streams guest_allocating_strings guest_append_writes guest_curl_transfers guest_file_vector guest_filesystem guest_fios2 guest_fios2_cache_bounds guest_fios2_directory_bounds guest_gvmp4_parser guest_hid_control guest_kernel_fcntl guest_kernel_fcntl_sync guest_kernel_fstat guest_kernel_ioctl_fionread guest_kernel_rename guest_kernel_sync guest_kernel_sys guest_kernel_sys_aio guest_kqueue guest_libc_filesystem guest_path_case guest_path_name_length guest_png_metadata_writer guest_poll guest_posix_mkdtemp guest_posix_spawn guest_rename_dot guest_select guest_socket_events guest_stream_close guest_terminal guest_truncate_extend guest_windows_permission_bits nkwebkit_wtf shader_cache_file_read windows_file_writer_binary windows_file_writer_failure_binary windows_file_writer_text
 - #28324 head 53c5f9cdd1: gha-windows-2022-full.md: new file_streams guest_allocating_strings guest_append_writes guest_curl_transfers guest_file_vector guest_filesystem guest_fios2 guest_fios2_cache_bounds guest_fios2_directory_bounds guest_gvmp4_parser guest_hid_control guest_kernel_fcntl guest_kernel_fcntl_sync guest_kernel_fstat guest_kernel_ioctl_fionread guest_kernel_rename guest_kernel_sync guest_kernel_sys guest_kernel_sys_aio guest_kqueue guest_libc_filesystem guest_path_case guest_path_name_length guest_png_metadata_writer guest_poll guest_posix_mkdtemp guest_posix_spawn guest_rename_dot guest_select guest_socket_events guest_stream_close guest_terminal guest_truncate_extend guest_windows_permission_bits nkwebkit_wtf shader_cache_file_read windows_file_writer_binary windows_file_writer_failure_binary windows_file_writer_text
@@ -107,6 +112,7 @@
 - #24133 head 9b9568b915: gha-windows-2022-full.md: new guest_cpu_time_clocks
 - #23953 head dc9555bb4e: gha-windows-2022-full.md: new guest_kernel_sched_priority_affinity_bounds; gha-windows-2025-full.md: new guest_kernel_sched_priority_affinity_bounds
 - #23811 head c876381b1d: gha-lavapipe-gpu.md: new none
+- #23774 head 85bad3a7eb: gha-windows-2022-full.md: new guest_cpu_time_clocks
 - #23548 head a3867ec143: gha-windows-2022-full.md: new guest_cpu_time_clocks
 - #23482 head 6407a6eef1: gha-windows-2022-full.md: new guest_cpu_time_clocks
 - #22891 head 1b6e324ef3: gha-windows-2022-full.md: new nkwebkit_securityorigin; gha-windows-2025-full.md: new nkwebkit_securityorigin
