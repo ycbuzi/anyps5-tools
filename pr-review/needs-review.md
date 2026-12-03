@@ -1,6 +1,7 @@
 # PR reports that need a look before posting
 
 - #28697 head 987b341998: gha-windows-2025-full.md: new guest_icu_comparisons
+- #28671 head b3d640e127: gha-linux-sandybridge.md: new xsave_lowering
 - #28666 head 9b34e78701: gha-windows-2022-full.md: new guest_cpu_time_clocks
 - #28640 head 6a523e1eeb: gha-windows-11-arm-relinker.md: new select_tests_FixtureBuildTests
 - #28639 head 8c35bb9d4b: gha-windows-11-arm-relinker.md: new select_tests_FixtureBuildTests
@@ -26,7 +27,7 @@
 - #28501 head e8b97577b2: gha-windows-11-arm-relinker.md: new select_tests_SelectBuildTests
 - #28499 head 3d8d8e90fe: gha-windows-2022-full.md: new file_streams guest_allocating_strings guest_append_writes guest_curl_transfers guest_file_vector guest_filesystem guest_fios2 guest_fios2_cache_bounds guest_fios2_directory_bounds guest_gvmp4_parser guest_hid_control guest_kernel_fcntl guest_kernel_fcntl_sync guest_kernel_fstat guest_kernel_ioctl_fionread guest_kernel_rename guest_kernel_sync guest_kernel_sys guest_kernel_sys_aio guest_kqueue guest_libc_filesystem guest_path_case guest_path_name_length guest_png_metadata_writer guest_poll guest_posix_mkdtemp guest_posix_spawn guest_rename_dot guest_select guest_socket_events guest_stream_close guest_terminal guest_truncate_extend guest_windows_permission_bits nkwebkit_wtf shader_cache_file_read windows_file_writer_binary windows_file_writer_failure_binary windows_file_writer_text
 - #28492 head 998853baec: gha-lavapipe-gpu.md: new none
-- #28487 head 89e1cb2751: gha-windows-2022-full.md: new file_streams guest_allocating_strings guest_append_writes guest_curl_transfers guest_file_vector guest_filesystem guest_fios2 guest_fios2_cache_bounds guest_fios2_directory_bounds guest_gvmp4_parser guest_hid_control guest_kernel_fcntl guest_kernel_fcntl_sync guest_kernel_fstat guest_kernel_ioctl_fionread guest_kernel_rename guest_kernel_sync guest_kernel_sys guest_kernel_sys_aio guest_kqueue guest_libc_filesystem guest_path_case guest_path_name_length guest_png_metadata_writer guest_poll guest_posix_mkdtemp guest_posix_spawn guest_rename_dot guest_select guest_socket_events guest_stream_close guest_terminal guest_truncate_extend guest_windows_permission_bits nkwebkit_wtf shader_cache_file_read windows_file_writer_binary windows_file_writer_failure_binary windows_file_writer_text
+- #28487 head 2565a71a98: gha-lavapipe-gpu.md: new none
 - #28486 head 4b3ae22843: gha-windows-2025-full.md: new guest_file_vector
 - #28480 head 94cbbfffdf: gha-windows-2022-full.md: new agc_shader_memory_coherent_atomic_loads; gha-windows-2025-full.md: new agc_shader_memory_coherent_atomic_loads
 - #28465 head 460292c8d1: gha-windows-2022-full.md: new guest_cpu_time_clocks

@@ -1,8 +1,8 @@
 # #26521 on Linux under qemu-x86_64 -cpu Westmere (relinker-only build), GitHub-hosted runner in the fork
-run: https://github.com/ycbuzi/AnyPS5/actions/runs/45322608188
-head 7dd10f3032 merged into main f318c6c71f as c59424b2b4; runner ubuntu24 20261116.133.1; GCC 13.3.0; qemu-x86_64 version 8.2.2 (Debian 1:8.2.2+ds-0ubuntu1.18)
-68 of 1095 tests under qemu-x86_64 -cpu Westmere; Python-driven tests and child processes run natively; instruction trap check: ok; tests took 87s
+run: https://github.com/ycbuzi/AnyPS5/actions/runs/47026366280
+head b3f0fe1a51 merged into main 6a7918a6bc as de4d6d3885; runner ubuntu24 20261129.29.1; GCC 13.3.0; qemu-x86_64 version 8.2.2 (Debian 1:8.2.2+ds-0ubuntu1.18)
+70 of 1148 tests under qemu-x86_64 -cpu Westmere; Python-driven tests and child processes run natively; instruction trap check: ok; tests took 97s
 Westmere has no AVX: a test that executes --to-avx output fails here by design (main: avx2_twin, lane_split, permute, widen_broadcast lowering), so a new AVX lowering's test is expected in the new list
-build rc 0 in 12s, failed targets 0; run 1: 99% tests passed, 6 tests failed out of 1095; run 2: rerun of run 1 failures: 0% tests passed, 6 tests failed out of 6
+build rc 0 in 108s, failed targets 0; run 1: 99% tests passed, 6 tests failed out of 1148; run 2: rerun of run 1 failures: 0% tests passed, 6 tests failed out of 6
 failing on main too: amd64_only_converter avx2_twin_lowering lane_split_lowering permute_lowering red_zone_framer_execution widen_broadcast_lowering
 new failures: none
