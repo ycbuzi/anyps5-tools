@@ -1496,3 +1496,9 @@
 12-03 01:44:07 post: looked at 104, posted 0, off the queue without a post 1, need a look 103; 103 still queued
 12-03 02:07:58 #27288: no report for head aac7a48569 that tested (older head)
 12-03 02:08:45 post: looked at 103, posted 0, off the queue without a post 1, need a look 102; 102 still queued
+12-03 02:37:08 #28692: no report for head d2962fdbe1 that tested (clean)
+12-03 02:37:09 #28676: no report for head ce7733fcf0 that tested (clean)
+12-03 02:38:07 #28093: closed, nothing posted
+12-03 02:38:52 #23811: no report for head c876381b1d that tested (older head, regression)
+12-03 02:39:00 #22692: no report for head c19f4dfe67 that tested (older head, regression)
+12-03 02:39:32 post: looked at 106, posted 0, off the queue without a post 5, need a look 101; 101 still queued
