@@ -1519,3 +1519,5 @@
 12-03 03:22:46 #15343: no report for head 69e2a4df5c that tested (conflict)
 12-03 03:22:56 post: looked at 117, posted 10, off the queue without a post 5, need a look 102; 102 still queued
 12-03 03:39:10 post: looked at 102, posted 0, off the queue without a post 0, need a look 102; 102 still queued
+12-03 04:08:19 #24133: closed, nothing posted
+12-03 04:08:47 post: looked at 102, posted 0, off the queue without a post 1, need a look 101; 101 still queued
