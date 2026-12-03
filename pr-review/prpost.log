@@ -1675,3 +1675,5 @@
 12-03 20:48:50 #22703: posted https://github.com/boykopovar/AnyPS5/pull/22703#issuecomment-7391838769 (2 machine reports)
 12-03 20:49:17 #22690: posted https://github.com/boykopovar/AnyPS5/pull/22690#issuecomment-7391851305 (2 machine reports)
 12-03 20:49:58 post: looked at 123, posted 11, off the queue without a post 4, need a look 108; 108 still queued
+12-03 21:03:40 #27937: no report for head 8b51962cd8 that tested (clean, older head)
+12-03 21:04:53 post: looked at 108, posted 0, off the queue without a post 1, need a look 107; 107 still queued
