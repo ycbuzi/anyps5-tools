@@ -1494,3 +1494,5 @@
 12-03 01:12:34 post: looked at 115, posted 5, off the queue without a post 6, need a look 104; 104 still queued
 12-03 01:43:10 #27893: closed, nothing posted
 12-03 01:44:07 post: looked at 104, posted 0, off the queue without a post 1, need a look 103; 103 still queued
+12-03 02:07:58 #27288: no report for head aac7a48569 that tested (older head)
+12-03 02:08:45 post: looked at 103, posted 0, off the queue without a post 1, need a look 102; 102 still queued
