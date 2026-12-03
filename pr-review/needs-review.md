@@ -90,6 +90,7 @@
 - #25785 head ccf8bfc872: gha-windows-2022-full.md: new guest_cpu_time_clocks
 - #25703 head 1cc583a13b: gha-windows-2022-full.md: new prx_thread_local_destructors; gha-windows-2025-full.md: new prx_thread_local_destructors
 - #25099 head 2ed1fbb49e: gha-windows-2022-full.md: new prx_thread_local_destructors; gha-windows-2025-full.md: new prx_thread_local_destructors
+- #24987 head 6096f27f64: gha-windows-2022-full.md: new guest_cpu_time_clocks
 - #24936 head 1fd75ef4b1: gha-windows-2022-full.md: new guest_cpu_time_clocks prx_thread_local_destructors; gha-windows-2025-full.md: new prx_thread_local_destructors
 - #24869 head f6f1333f23: gha-windows-2022-full.md: new guest_cpu_time_clocks
 - #24572 head 72fa74750e: gha-windows-2022-full.md: new guest_cpu_time_clocks
@@ -116,11 +117,13 @@
 - #21247 head 1d90f938e0: gha-windows-2022-full.md: new guest_cpu_time_clocks
 - #21238 head f554482d90: gha-lavapipe-gpu.md: new none
 - #20855 head 10897cb59c: gha-windows-2025-full.md: new guest_icu_utf_conversions
+- #20248 head 0f082a0b98: gha-windows-2022-full.md: new guest_cpu_time_clocks
 - #20126 head 422efbbb6a: gha-windows-2022-full.md: new guest_cpu_time_clocks
 - #19710 head 643efc656d: gha-windows-2022-full.md: new guest_cpu_time_clocks
 - #18414 head e70e5a3f21: gha-windows-2022-full.md: new guest_cpu_time_clocks
 - #18082 head 44b7839625: gha-lavapipe-gpu.md: new none
 - #17022 head 38140f23f6: gha-lavapipe-gpu.md: new none
+- #16879 head 02cd81ca11: gha-windows-2022-full.md: new guest_cpu_time_clocks
 - #15314 head a06a91ae53: gha-windows-2022-full.md: new guest_cpu_time_clocks
 - #12863 head 29b9fbcd20: gha-lavapipe-gpu.md: new none
 - #11630 head 301e49b659: gha-windows-2022-full.md: new guest_cpu_time_clocks
