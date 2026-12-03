@@ -1492,3 +1492,5 @@
 12-03 01:11:52 #27181: we already posted a test report on it
 12-03 01:12:07 #23811: no report for head c876381b1d that tested (older head, regression)
 12-03 01:12:34 post: looked at 115, posted 5, off the queue without a post 6, need a look 104; 104 still queued
+12-03 01:43:10 #27893: closed, nothing posted
+12-03 01:44:07 post: looked at 104, posted 0, off the queue without a post 1, need a look 103; 103 still queued
