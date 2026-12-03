@@ -1,6 +1,6 @@
 # #16814 on windows-2025 (full build), GitHub-hosted runner in the fork
-run: https://github.com/ycbuzi/AnyPS5/actions/runs/46553189375
-head 2febe6158e merged into main f670bccbdf as d1e8c78a87; runner win25-vs2026 20261123.321.1; WinLibs GCC 15.2.0
-build rc 0 in 1623s, failed targets 0; run 1: 100% tests passed, 0 tests failed out of 7501; run 2: 100% tests passed, 0 tests failed out of 7501
+run: https://github.com/ycbuzi/AnyPS5/actions/runs/47163545370
+head 43a3f80790 merged into main 6c3d937e7d as 65bc523111; runner win25-vs2026 20261123.321.1; WinLibs GCC 15.2.0
+build rc 0 in 2274s, failed targets 0; run 1: 100% tests passed, 0 tests failed out of 7540; run 2: 100% tests passed, 0 tests failed out of 7540
 failing on main too: none
 new failures: none
