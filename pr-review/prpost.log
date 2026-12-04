@@ -1787,3 +1787,5 @@
 12-04 07:28:11 #19839: we already posted a test report on it
 12-04 07:28:24 post: looked at 114, posted 8, off the queue without a post 10, need a look 96; 96 still queued
 12-04 07:33:11 post: looked at 96, posted 0, off the queue without a post 0, need a look 96; 96 still queued
+12-04 08:00:01 #28616: closed, nothing posted
+12-04 08:01:56 post: looked at 96, posted 0, off the queue without a post 1, need a look 95; 95 still queued
