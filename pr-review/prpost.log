@@ -1825,3 +1825,22 @@
 12-04 11:24:32 post: looked at 93, posted 0, off the queue without a post 0, need a look 93; 93 still queued
 12-04 11:53:13 #28564: no report for head f78e3037f6 that tested (clean, older head)
 12-04 11:54:40 post: looked at 93, posted 0, off the queue without a post 1, need a look 92; 92 still queued
+12-04 13:08:15 #28853: no report for head 5e6093c788 that tested (older head)
+12-04 13:08:15 #28852: closed, nothing posted
+12-04 13:08:18 #28851: posted https://github.com/boykopovar/AnyPS5/pull/28851#issuecomment-7412426405 (2 machine reports)
+12-04 13:08:45 #28850: posted https://github.com/boykopovar/AnyPS5/pull/28850#issuecomment-7412437925 (2 machine reports)
+12-04 13:09:10 #28849: closed, nothing posted
+12-04 13:09:13 #28848: posted https://github.com/boykopovar/AnyPS5/pull/28848#issuecomment-7412449279 (2 machine reports)
+12-04 13:09:38 #28847: no report for head 7a1520768e that tested (stale)
+12-04 13:09:39 #28846: no report for head 06cb98e525 that tested (older head)
+12-04 13:09:42 #28837: posted https://github.com/boykopovar/AnyPS5/pull/28837#issuecomment-7412461663 (2 machine reports)
+12-04 13:10:09 #28835: posted https://github.com/boykopovar/AnyPS5/pull/28835#issuecomment-7412474107 (2 machine reports)
+12-04 13:10:40 #28745: posted https://github.com/boykopovar/AnyPS5/pull/28745#issuecomment-7412487504 (2 machine reports)
+12-04 13:11:50 #28075: posted https://github.com/boykopovar/AnyPS5/pull/28075#issuecomment-7412518105 (2 machine reports)
+12-04 13:12:22 #27779: posted https://github.com/boykopovar/AnyPS5/pull/27779#issuecomment-7412532386 (2 machine reports)
+12-04 13:13:04 #27134: no report for head fb46fadd2a that tested (older head)
+12-04 13:13:09 #26232: no report for head 9e492e6704 that tested (older head)
+12-04 13:13:20 #24415: closed, nothing posted
+12-04 13:13:30 #22251: posted https://github.com/boykopovar/AnyPS5/pull/22251#issuecomment-7412562693 (2 machine reports)
+12-04 13:13:58 #18082: no report for head 7888d83e93 that tested (older head, regression)
+12-04 13:14:09 post: looked at 108, posted 9, off the queue without a post 9, need a look 90; 90 still queued

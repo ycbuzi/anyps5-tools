@@ -1,87 +1,68 @@
 # #27134 on windows-2022 (full build), GitHub-hosted runner in the fork
-run: https://github.com/ycbuzi/AnyPS5/actions/runs/45567747918
-head d7092a33fb merged into main bdd2c6fa94 as 52ad073fd8; runner win22 20261116.370.1; WinLibs GCC 15.2.0
-build rc 0 in 2723s, failed targets 0; run 1: 99% tests passed, 6 tests failed out of 6978; run 2: 99% tests passed, 7 tests failed out of 6978
+run: https://github.com/ycbuzi/AnyPS5/actions/runs/47288746963
+head 7ce15c5533 merged into main 6d99b6a9f2 as 9124233b7c; runner win22 20261129.381.1; WinLibs GCC 15.2.0
+build rc 0 in 2683s, failed targets 0; run 1: 99% tests passed, 4 tests failed out of 7617; run 2: 99% tests passed, 3 tests failed out of 7617
 failing on main too: video_out_host_fullscreen_failed_create video_out_host_fullscreen_window
-new failures: guest_cpu_time_clocks guest_net_recvmsg_name_faults guest_sce_net guest_socket_host_write_sceNetRecvmsg_tcp
-failed in one of the two runs only (not counted): guest_select
+new failures: guest_socket_host_write_sceNetRecvmsg_tcp
+failed in one of the two runs only (not counted): agc_pipeline_cache_mapped_stress
 
 ## failure output
 ```
-6210/6978 Test #6224: guest_cpu_time_clocks .....................................................................................................Exit code 0xc0000409***Exception:   1.12 sec
-[time] scheduler tick raised to 0.5 ms (was 0.50 ms, now 0.50 ms, timed waits fine, timers fire 498 us late)
-[src/HostCpu.cpp:220 operator()] host CPU AMD EPYC 7763 64-Core Processor: has SSE, SSE2, SSE3, SSSE3, SSE4.1, SSE4.2, POPCNT, LZCNT, BMI1, BMI2, MOVBE, CMPXCHG16B, LAHF/SAHF, AVX, AVX2, FMA, F16C, AES, PCLMULQDQ, RDRAND, RDSEED, ADX, SHA, CLFLUSHOPT, CLWB, RDPID, XSAVEOPT, XSAVEC, SSE4A, PREFETCHW, CLZERO, OS AVX state (XCR0); lacks none
-[src/Thread.cpp:1011 RunThread] RunThread entry=0x7ff6c6f318e0 arg=0000000000000000 self=00000000013897b0
-FATAL: abort() (SIGABRT) on thread 6212
-    #0 0x00007ff9da5c1c98 libc.prx+0x41c98
-  stack return address candidates:
-    [rsp+0x8] 0x00007ff9da5c1ea5 libc.prx+0x41ea5
-    [rsp+0x28] 0x00007ffa005d402b KERNELBASE.dll+0x5402b
-    [rsp+0x38] 0x00007ffa00a9bb04 ucrtbase.dll+0x7bb04
-    [rsp+0xb8] 0x00007ffa00a9cad1 ucrtbase.dll+0x7cad1
-    [rsp+0xe8] 0x00007ff6c6f338d9 guest_cpu_time_clocks_tests.exe+0x38d9
-    [rsp+0x108] 0x00007ffa02f12550 ntdll.dll+0x52550
-    [rsp+0x288] 0x00007ff6c6f3176b guest_cpu_time_clocks_tests.exe+0x176b
-    [rsp+0x298] 0x00007ff6c6f31da8 guest_cpu_time_clocks_tests.exe+0x1da8
-    [rsp+0x2c8] 0x00007ff6c6f313ba guest_cpu_time_clocks_tests.exe+0x13ba
-    [rsp+0x368] 0x00007ff6c6f31080 guest_cpu_time_clocks_tests.exe+0x1080
-    [rsp+0x3a8] 0x00007ffa01754f80 KERNEL32.DLL+0x14f80
-    [rsp+0x3d8] 0x00007ffa02f3edcb ntdll.dll+0x7edcb
-  all threads:
-  thread 716 '': rip 0x00007ffa02f63ec4 ntdll.dll+0xa3ec4 rsp 0x00000000016df918 rbp 0x0000000000000000
-    stack return address candidates:
-      0x00007ffa02ecb77f ntdll.dll+0xb77f
-      0x00007ffa01754f80 KERNEL32.DLL+0x14f80
-      0x00007ffa02f3edcb ntdll.dll+0x7edcb
-  thread 1156 '': rip 0x00007ffa02f63ec4 ntdll.dll+0xa3ec4 rsp 0x00000000018df548 rbp 0x0000000000000000
+4172/7617 Test #4003: agc_pipeline_cache_mapped_stress ..........................................................................................***Timeout  25.14 sec
+
+          Start 4188: ray_tracing_miss
+4173/7617 Test #4187: pixel_ancillary ...........................................................................................................   Passed    0.07 sec
+          Start 4189: scalar_bitcount64
+4174/7617 Test #4185: ir_dump_memory ............................................................................................................   Passed    0.10 sec
+          Start 4190: scalar_call
+4175/7617 Test #4188: ray_tracing_miss ..........................................................................................................   Passed    0.09 sec
+          Start 4191: scalar_saveexec
+4176/7617 Test #4189: scalar_bitcount64 .........................................................................................................   Passed    0.17 sec
+          Start 4192: scalar_scratch_load
+4177/7617 Test #4190: scalar_call ...............................................................................................................   Passed    0.19 sec
+          Start 4193: scalar_swappc
+4178/7617 Test #4191: scalar_saveexec ...........................................................................................................   Passed    0.18 sec
+          Start 4194: shader_buffer_address
+4179/7617 Test #4192: scalar_scratch_load .......................................................................................................   Passed    0.18 sec
+          Start 4195: shader_operand_types
+4180/7617 Test #4194: shader_buffer_address .....................................................................................................   Passed    0.10 sec
+          Start 4196: texture_format_lookup
+4181/7617 Test #4193: scalar_swappc .............................................................................................................   Passed    0.18 sec
+          Start 4197: vector_compare_const
+4182/7617 Test #4197: vector_compare_const ......................................................................................................   Passed    0.09 sec
+          Start 4198: vector_compare_i16_u16
+4183/7617 Test #4196: texture_format_lookup .....................................................................................................   Passed    0.12 sec
+          Start 4199: vector_constant_factor_tininess
+4184/7617 Test #4195: shader_operand_types ......................................................................................................   Passed    0.18 sec
 --
-   7/6978 Test #6224: guest_cpu_time_clocks .....................................................................................................Exit code 0xc0000409***Exception:   0.88 sec
-[time] scheduler tick raised to 0.5 ms (was 0.50 ms, now 0.50 ms, timed waits fine, timers fire 500 us late)
-[src/HostCpu.cpp:220 operator()] host CPU AMD EPYC 7763 64-Core Processor: has SSE, SSE2, SSE3, SSSE3, SSE4.1, SSE4.2, POPCNT, LZCNT, BMI1, BMI2, MOVBE, CMPXCHG16B, LAHF/SAHF, AVX, AVX2, FMA, F16C, AES, PCLMULQDQ, RDRAND, RDSEED, ADX, SHA, CLFLUSHOPT, CLWB, RDPID, XSAVEOPT, XSAVEC, SSE4A, PREFETCHW, CLZERO, OS AVX state (XCR0); lacks none
-[src/Thread.cpp:1011 RunThread] RunThread entry=0x7ff6c6f318e0 arg=0000000000000000 self=00000000006493b0
-FATAL: abort() (SIGABRT) on thread 32040
-    #0 0x00007ff9da5c1c98 libc.prx+0x41c98
-  stack return address candidates:
-    [rsp+0x8] 0x00007ff9da5c1ea5 libc.prx+0x41ea5
-    [rsp+0x28] 0x00007ffa005d402b KERNELBASE.dll+0x5402b
-    [rsp+0x38] 0x00007ffa00a9bb04 ucrtbase.dll+0x7bb04
-    [rsp+0xb8] 0x00007ffa00a9cad1 ucrtbase.dll+0x7cad1
-    [rsp+0xe8] 0x00007ff6c6f338d9 guest_cpu_time_clocks_tests.exe+0x38d9
-    [rsp+0x108] 0x00007ffa02f12550 ntdll.dll+0x52550
-5418/6978 Test #5431: guest_net_recvmsg_name_faults .............................................................................................Exit code 0xc0000409***Exception:   0.21 sec
-[time] scheduler tick raised to 0.5 ms (was 0.50 ms, now 0.50 ms, timed waits fine, timers fire 499 us late)
-[src/HostCpu.cpp:220 operator()] host CPU AMD EPYC 7763 64-Core Processor: has SSE, SSE2, SSE3, SSSE3, SSE4.1, SSE4.2, POPCNT, LZCNT, BMI1, BMI2, MOVBE, CMPXCHG16B, LAHF/SAHF, AVX, AVX2, FMA, F16C, AES, PCLMULQDQ, RDRAND, RDSEED, ADX, SHA, CLFLUSHOPT, CLWB, RDPID, XSAVEOPT, XSAVEC, SSE4A, PREFETCHW, CLZERO, OS AVX state (XCR0); lacks none
-guest_sce_net check failed at line 1549, sceNet errno 14
-FATAL: abort() (SIGABRT) on thread 4692
-    #0 0x00007ff9dbfb1c98 libc.prx+0x41c98
-  stack return address candidates:
-    [rsp+0x8] 0x00007ff9dbfb1ea5 libc.prx+0x41ea5
-    [rsp+0x28] 0x00007ffa005d402b KERNELBASE.dll+0x5402b
-    [rsp+0x38] 0x00007ffa00a9bb04 ucrtbase.dll+0x7bb04
-    [rsp+0xb8] 0x00007ffa00a9cad1 ucrtbase.dll+0x7cad1
-    [rsp+0xe8] 0x00007ff6e3d726de guest_sce_net_tests.exe+0x26de
-    [rsp+0x1c8] 0x00007ff6e3d7c729 guest_sce_net_tests.exe+0xc729
-    [rsp+0x3b8] 0x00007ff6e3da6897 guest_sce_net_tests.exe+0x36897
-    [rsp+0x468] 0x00007ffa02f553e9 ntdll.dll+0x953e9
-    [rsp+0x498] 0x00007ffa02f51891 ntdll.dll+0x91891
-    [rsp+0x4a8] 0x00007ffa02f553e9 ntdll.dll+0x953e9
-    [rsp+0x4b8] 0x00007ffa02f51891 ntdll.dll+0x91891
-    [rsp+0x4d8] 0x00007ffa02f51891 ntdll.dll+0x91891
-    [rsp+0x4e8] 0x00007ffa02eed4b1 ntdll.dll+0x2d4b1
-    [rsp+0x508] 0x00007ffa02eed056 ntdll.dll+0x2d056
-    [rsp+0x528] 0x00007ffa02eed4b1 ntdll.dll+0x2d4b1
-    [rsp+0x548] 0x00007ffa02eed056 ntdll.dll+0x2d056
-    [rsp+0x550] 0x00007ffa02f2b600 ntdll.dll+0x6b600
-    [rsp+0x628] 0x00007ffa02eecc41 ntdll.dll+0x2cc41
-    [rsp+0x6d8] 0x00007ffa02eec85f ntdll.dll+0x2c85f
---
-   3/6978 Test #5431: guest_net_recvmsg_name_faults .............................................................................................Exit code 0xc0000409***Exception:   0.34 sec
-[time] scheduler tick raised to 0.5 ms (was 0.50 ms, now 0.50 ms, timed waits fine, timers fire 499 us late)
-[src/HostCpu.cpp:220 operator()] host CPU AMD EPYC 7763 64-Core Processor: has SSE, SSE2, SSE3, SSSE3, SSE4.1, SSE4.2, POPCNT, LZCNT, BMI1, BMI2, MOVBE, CMPXCHG16B, LAHF/SAHF, AVX, AVX2, FMA, F16C, AES, PCLMULQDQ, RDRAND, RDSEED, ADX, SHA, CLFLUSHOPT, CLWB, RDPID, XSAVEOPT, XSAVEC, SSE4A, PREFETCHW, CLZERO, OS AVX state (XCR0); lacks none
-guest_sce_net check failed at line 1549, sceNet errno 14
-FATAL: abort() (SIGABRT) on thread 74292
-    #0 0x00007ff9da5c1c98 libc.prx+0x41c98
-  stack return address candidates:
-    [rsp+0x8] 0x00007ff9da5c1ea5 libc.prx+0x41ea5
-    [rsp+0x28] 0x00007ffa005d402b KERNELBASE.dll+0
+   6/7617 Test #4003: agc_pipeline_cache_mapped_stress ..........................................................................................   Passed   14.73 sec
+          Start 4432: guest_ces_unicode
+   7/7617 Test #4436: guest_ces_wide ............................................................................................................   Passed   38.81 sec
+          Start 4433: guest_ces_unicode_module
+   8/7617 Test #4437: guest_ces_wide_module .....................................................................................................   Passed   39.91 sec
+          Start 2968: agc_graphics_profile_draw
+   9/7617 Test #7048: guest_file_vector .........................................................................................................   Passed   42.52 sec
+          Start 2979: agc_driver_graphics
+  10/7617 Test #4432: guest_ces_unicode .........................................................................................................   Passed   38.04 sec
+          Start 6878: guest_pthread_mutex_contention
+  11/7617 Test #2968: agc_graphics_profile_draw .................................................................................................   Passed   31.36 sec
+          Start  177: conventions_function_bodies
+  12/7617 Test #2979: agc_driver_graphics .......................................................................................................   Passed   31.25 sec
+5945/7617 Test #5962: guest_socket_host_write_sceNetRecvmsg_tcp .................................................................................***Failed    0.18 sec
+[time] scheduler tick raised to 0.5 ms (was 0.50 ms, now 0.50 ms, timed waits fine, timers fire 496 us late)
+[src/HostCpu.cpp:220 operator()] host CPU AMD EPYC 9V74 80-Core Processor: has SSE, SSE2, SSE3, SSSE3, SSE4.1, SSE4.2, POPCNT, LZCNT, BMI1, BMI2, MOVBE, CMPXCHG16B, LAHF/SAHF, AVX, AVX2, FMA, F16C, AES, PCLMULQDQ, RDRAND, RDSEED, ADX, SHA, CLFLUSHOPT, CLWB, RDPID, XSAVEOPT, XSAVEC, SSE4A, PREFETCHW, CLZERO, OS AVX state (XCR0); lacks none
+read-only receive name fails with EFAULT
+
+          Start 5965: net_empty_stream_recv_peek
+5946/7617 Test #5963: net_empty_stream_recv_empty ...............................................................................................   Passed    0.17 sec
+          Start 5966: net_empty_stream_recv_nonblocking
+5947/7617 Test #5964: net_empty_stream_recv_dontwait ............................................................................................   Passed    0.16 sec
+          Start 5967: net_empty_stream_recv_queued
+5948/7617 Test #5967: net_empty_stream_recv_queued ..............................................................................................   Passed    0.12 sec
+          Start 5968: net_empty_stream_recv_nullbuf
+5949/7617 Test #5965: net_empty_stream_recv_peek ................................................................................................   Passed    0.18 sec
+          Start 5969: net_empty_stream_recv_errors
+5950/7617 Test #5947: guest_refused_connect .....................................................................................................   Passed    1.21 sec
+          Start 5970: net_empty_stream_recv_datagram
+5951/7617 Test #5966: net_empty_stream_recv_nonblocking ............
 ```

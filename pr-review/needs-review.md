@@ -135,6 +135,7 @@
 - #23774 head 85bad3a7eb: gha-windows-2022-full.md: new guest_cpu_time_clocks
 - #23548 head a3867ec143: gha-windows-2022-full.md: new guest_cpu_time_clocks
 - #23482 head 6407a6eef1: gha-windows-2022-full.md: new guest_cpu_time_clocks
+- #23004 head 7384a5b5aa: gha-windows-2022-full.md: new agc_driver_satomic_translation; gha-windows-2025-full.md: new agc_driver_satomic_translation
 - #22891 head 1b6e324ef3: gha-windows-2022-full.md: new nkwebkit_securityorigin; gha-windows-2025-full.md: new nkwebkit_securityorigin
 - #22731 head 7265e470f6: gha-windows-2022-full.md: new guest_cpu_time_clocks
 - #22712 head 9d023ce7ed: gha-lavapipe-gpu.md: new none
