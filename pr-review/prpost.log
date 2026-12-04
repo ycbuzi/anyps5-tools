@@ -1708,3 +1708,11 @@
 12-03 23:23:05 post: looked at 120, posted 4, off the queue without a post 15, need a look 101; 101 still queued
 12-03 23:25:33 post: looked at 101, posted 0, off the queue without a post 0, need a look 101; 101 still queued
 12-03 23:55:25 post: looked at 101, posted 0, off the queue without a post 0, need a look 101; 101 still queued
+12-04 00:23:43 #28802: no report for head 16917e8e97 that tested (clean)
+12-04 00:23:59 #28414: no report for head 2668003847 that tested (clean, older head)
+12-04 00:24:11 #28218: closed, nothing posted
+12-04 00:24:11 #28195: no report for head 0646b3c51e that tested (clean)
+12-04 00:24:13 #28119: no report for head 514e072911 that tested (clean)
+12-04 00:24:16 #27812: no report for head 2ba7d8b57b that tested (clean)
+12-04 00:24:19 #27672: no report for head 9a48678378 that tested (clean)
+12-04 00:24:55 post: looked at 107, posted 0, off the queue without a post 7, need a look 100; 100 still queued
