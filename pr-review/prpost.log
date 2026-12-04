@@ -1894,3 +1894,20 @@
 12-04 18:24:56 post: looked at 95, posted 0, off the queue without a post 0, need a look 95; 95 still queued
 12-04 18:53:28 #28668: no report for head c9e70573e3 that tested (older head, regression)
 12-04 18:55:05 post: looked at 95, posted 0, off the queue without a post 1, need a look 94; 94 still queued
+12-04 19:56:34 #28909: closed, nothing posted
+12-04 19:56:35 #28908: no report for head 4ab3486933 that tested (stale)
+12-04 19:56:35 #28907: no report for head 76708ea0d0 that tested (stale)
+12-04 19:56:36 #28906: closed, nothing posted
+12-04 19:56:38 #28897: posted https://github.com/boykopovar/AnyPS5/pull/28897#issuecomment-7422599890 (2 machine reports)
+12-04 19:57:05 #28896: posted https://github.com/boykopovar/AnyPS5/pull/28896#issuecomment-7422610195 (2 machine reports)
+12-04 19:57:31 #28895: closed, nothing posted
+12-04 19:57:31 #28894: no report for head 13021c427c that tested (not tested: gate exit 2, stale)
+12-04 19:57:32 #28892: no report for head d56ec94b15 that tested (stale)
+12-04 19:57:33 #28868: closed, nothing posted
+12-04 19:57:48 #28579: we already posted a test report on it
+12-04 19:57:50 #28564: no report for head 36fd650085 that tested (clean, stale)
+12-04 19:57:51 #28549: we already posted a test report on it
+12-04 19:57:59 #28410: we already posted a test report on it
+12-04 19:58:53 #25549: closed, nothing posted
+12-04 19:59:00 #24434: closed, nothing posted
+12-04 19:59:23 post: looked at 110, posted 2, off the queue without a post 14, need a look 94; 94 still queued
