@@ -1789,3 +1789,9 @@
 12-04 07:33:11 post: looked at 96, posted 0, off the queue without a post 0, need a look 96; 96 still queued
 12-04 08:00:01 #28616: closed, nothing posted
 12-04 08:01:56 post: looked at 96, posted 0, off the queue without a post 1, need a look 95; 95 still queued
+12-04 08:29:49 #28837: no report for head 2efcfc52c6 that tested (clean, stale)
+12-04 08:30:32 #27779: no report for head dd0f964d16 that tested (clean)
+12-04 08:31:07 #23004: no report for head 7384a5b5aa that tested (clean)
+12-04 08:31:09 #22251: no report for head a373e8b6f8 that tested (clean)
+12-04 08:31:12 #20063: we already posted a test report on it
+12-04 08:31:23 post: looked at 100, posted 0, off the queue without a post 5, need a look 95; 95 still queued
