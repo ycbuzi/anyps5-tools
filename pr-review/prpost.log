@@ -1937,3 +1937,9 @@
 12-04 21:53:12 #7085: we already posted a test report on it
 12-04 21:53:12 post: looked at 110, posted 11, off the queue without a post 4, need a look 95; 95 still queued
 12-04 22:22:12 post: looked at 95, posted 0, off the queue without a post 0, need a look 95; 95 still queued
+12-04 22:49:05 #27288: no report for head aac7a48569 that tested (not tested: gate exit 2, older head)
+12-04 22:49:09 #26913: no report for head e32c56df0a that tested (clean, older head)
+12-04 22:49:10 #26819: we already posted a test report on it
+12-04 22:49:11 #26802: no report for head dba267ff50 that tested (clean, older head)
+12-04 22:49:11 #26797: no report for head f1bb5f8409 that tested (clean)
+12-04 22:49:43 post: looked at 100, posted 0, off the queue without a post 5, need a look 95; 95 still queued
