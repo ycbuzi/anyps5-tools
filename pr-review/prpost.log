@@ -1913,3 +1913,10 @@
 12-04 19:59:23 post: looked at 110, posted 2, off the queue without a post 14, need a look 94; 94 still queued
 12-04 20:06:09 post: looked at 94, posted 0, off the queue without a post 0, need a look 94; 94 still queued
 12-04 20:36:32 post: looked at 94, posted 0, off the queue without a post 0, need a look 94; 94 still queued
+12-04 21:00:49 #28975: no report for head 83d7f915c7 that tested (clean)
+12-04 21:00:50 #28974: no report for head 817eeeaabd that tested (clean)
+12-04 21:00:50 #28973: no report for head 9216509dd6 that tested (clean)
+12-04 21:00:51 #28950: no report for head 105d2ad16b that tested (clean)
+12-04 21:00:52 #28948: no report for head 2ff1b9b00a that tested (clean)
+12-04 21:02:14 #12568: no report for head 448afc1a60 that tested (clean, older head)
+12-04 21:02:19 post: looked at 100, posted 0, off the queue without a post 6, need a look 94; 94 still queued
