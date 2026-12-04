@@ -1,5 +1,6 @@
 # PR reports that need a look before posting
 
+- #28846 head 125af9c269: gha-windows-2022-full.md: new guest_libressl3_pem_keys, build failed; gha-windows-2025-full.md: new guest_libressl3_pem_keys, build failed
 - #28817 head d0fc267ef6: gha-lavapipe-gpu.md: new none
 - #28748 head fb9e1f8567: gha-windows-2022-full.md: new guest_icu_right_to_left_data, build failed; gha-windows-2025-full.md: new guest_icu_right_to_left_data, build failed
 - #28702 head 54da838f90: gha-lavapipe-gpu.md: new none
