@@ -1,0 +1,7 @@
+# #28772 on Linux under qemu-x86_64 -cpu SandyBridge (relinker-only build), GitHub-hosted runner in the fork
+run: https://github.com/ycbuzi/AnyPS5/actions/runs/47340809989
+head 3346c9dd26 merged into main 484b0368d3 as fbea4239a5; runner ubuntu24 20261129.29.1; GCC 13.3.0; qemu-x86_64 version 8.2.2 (Debian 1:8.2.2+ds-0ubuntu1.20)
+70 of 1158 tests under qemu-x86_64 -cpu SandyBridge; Python-driven tests and child processes run natively; instruction trap check: ok; tests took 105s
+build rc 0 in 41s, failed targets 0; run 1: 99% tests passed, 2 tests failed out of 1158; run 2: rerun of run 1 failures: 0% tests passed, 2 tests failed out of 2
+failing on main too: amd64_only_converter red_zone_framer_execution
+new failures: none
