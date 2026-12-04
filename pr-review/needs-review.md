@@ -1,5 +1,6 @@
 # PR reports that need a look before posting
 
+- #28817 head d0fc267ef6: gha-lavapipe-gpu.md: new none
 - #28748 head fb9e1f8567: gha-windows-2022-full.md: new guest_icu_right_to_left_data, build failed; gha-windows-2025-full.md: new guest_icu_right_to_left_data, build failed
 - #28702 head 54da838f90: gha-lavapipe-gpu.md: new none
 - #28697 head 987b341998: gha-windows-2025-full.md: new guest_icu_comparisons

@@ -1767,3 +1767,22 @@
 12-04 05:21:53 post: looked at 105, posted 0, off the queue without a post 6, need a look 99; 99 still queued
 12-04 05:51:13 post: looked at 99, posted 0, off the queue without a post 0, need a look 99; 99 still queued
 12-04 06:21:51 post: looked at 99, posted 0, off the queue without a post 0, need a look 99; 99 still queued
+12-04 07:23:03 #28838: posted https://github.com/boykopovar/AnyPS5/pull/28838#issuecomment-7404606083 (2 machine reports)
+12-04 07:23:28 #28837: no report for head 2efcfc52c6 that tested (stale)
+12-04 07:23:29 #28836: no report for head 5f41376669 that tested (conflict)
+12-04 07:23:29 #28835: no report for head 8a169808e9 that tested (older head)
+12-04 07:23:30 #28834: no report for head 4631bf19a7 that tested (stale)
+12-04 07:23:32 #28818: posted https://github.com/boykopovar/AnyPS5/pull/28818#issuecomment-7404616438 (2 machine reports)
+12-04 07:23:59 #28816: closed, nothing posted
+12-04 07:24:02 #28815: posted https://github.com/boykopovar/AnyPS5/pull/28815#issuecomment-7404626711 (2 machine reports)
+12-04 07:24:29 #28814: posted https://github.com/boykopovar/AnyPS5/pull/28814#issuecomment-7404636425 (2 machine reports)
+12-04 07:24:57 #28780: posted https://github.com/boykopovar/AnyPS5/pull/28780#issuecomment-7404645512 (2 machine reports)
+12-04 07:25:24 #28758: posted https://github.com/boykopovar/AnyPS5/pull/28758#issuecomment-7404654593 (2 machine reports)
+12-04 07:25:51 #28710: no report for head 21e427c3a7 that tested (stale)
+12-04 07:26:34 #28119: posted https://github.com/boykopovar/AnyPS5/pull/28119#issuecomment-7404677613 (2 machine reports)
+12-04 07:27:04 #27892: closed, nothing posted
+12-04 07:27:08 #27609: closed, nothing posted
+12-04 07:27:24 #26232: no report for head ae35e79d44 that tested (older head)
+12-04 07:27:43 #22731: posted https://github.com/boykopovar/AnyPS5/pull/22731#issuecomment-7404699409 (2 machine reports)
+12-04 07:28:11 #19839: we already posted a test report on it
+12-04 07:28:24 post: looked at 114, posted 8, off the queue without a post 10, need a look 96; 96 still queued
