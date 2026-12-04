@@ -1758,3 +1758,10 @@
 12-04 04:39:59 #12568: we already posted a test report on it
 12-04 04:40:05 post: looked at 116, posted 5, off the queue without a post 12, need a look 99; 99 still queued
 12-04 04:51:56 post: looked at 99, posted 0, off the queue without a post 0, need a look 99; 99 still queued
+12-04 05:20:03 #28793: no report for head d59f2aa74d that tested (clean)
+12-04 05:20:05 #28747: no report for head b653d2ab63 that tested (clean)
+12-04 05:20:47 #28234: no report for head 325ce999b1 that tested (conflict, regression)
+12-04 05:20:49 #28220: no report for head ecbcc30f51 that tested (clean, older head)
+12-04 05:20:49 #28175: no report for head b3d536026e that tested (clean, older head)
+12-04 05:21:08 #27364: no report for head 0529079f23 that tested (clean, older head)
+12-04 05:21:53 post: looked at 105, posted 0, off the queue without a post 6, need a look 99; 99 still queued

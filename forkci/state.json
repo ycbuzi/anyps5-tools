@@ -159,7 +159,8 @@
   "47226226730",
   "47198900719",
   "47246696972",
-  "47226226806"
+  "47226226806",
+  "47267740346"
  ],
  "gpu_queued": {
   "11483": [
@@ -174,33 +175,9 @@
    "1e8560a802764cf51e9e247135aa9448d8117925",
    1796319141
   ],
-  "27364": [
-   "0529079f2347d40c6fe17fb8ab88d87218219508",
-   1796358951
-  ],
-  "28175": [
-   "b3d536026ef72a9b8fbdc5d37bd888c4e89dbc2b",
-   1796358951
-  ],
-  "28220": [
-   "ecbcc30f519a102b3966624f3299eaf49aca9895",
-   1796358951
-  ],
-  "28234": [
-   "4d290deb485a1c1672095cf259c8fa3621bfaeb1",
-   1796358951
-  ],
   "28537": [
    "a13c4491795ce6553f124b734a3e47bc0994a80a",
    1796330578
-  ],
-  "28747": [
-   "b653d2ab63e7ebe2aa01c70969bf559e52e5b3be",
-   1796358951
-  ],
-  "28793": [
-   "d59f2aa74d050c6ee0a2c47e5b4a5a7ed3448f9e",
-   1796358951
   ],
   "28808": [
    "28d3dea933c05b0a6af9e631b43d185a244d6476",
@@ -7767,7 +7744,7 @@
    "windows-2025/full": "33f76697874fc3e346e4b266debd447c0dc8e866"
   },
   "27364": {
-   "lavapipe/gpu": "a1b09641670de093b155d79442b42ee2e2d53fd4",
+   "lavapipe/gpu": "0529079f2347d40c6fe17fb8ab88d87218219508",
    "windows-2022/full": "a1b09641670de093b155d79442b42ee2e2d53fd4",
    "windows-2025/full": "a1b09641670de093b155d79442b42ee2e2d53fd4"
   },
@@ -8291,7 +8268,7 @@
    "windows-2025/full": "d8c7b574bc50be2f343ce80934e846eb3c1213f3"
   },
   "28175": {
-   "lavapipe/gpu": "15d9546d691759d41104c959617bf45d23cebcff",
+   "lavapipe/gpu": "b3d536026ef72a9b8fbdc5d37bd888c4e89dbc2b",
    "windows-2022/full": "15d9546d691759d41104c959617bf45d23cebcff",
    "windows-2025/full": "15d9546d691759d41104c959617bf45d23cebcff"
   },
@@ -8381,6 +8358,7 @@
    "windows-2025/full": "df657f4f268f68dc4a09d52b8012f2d7a17a3da1"
   },
   "28220": {
+   "lavapipe/gpu": "ecbcc30f519a102b3966624f3299eaf49aca9895",
    "windows-2022/full": "43fc5fd7d3fdc64f6f08fcb5daaf993b56293528",
    "windows-2025/full": "43fc5fd7d3fdc64f6f08fcb5daaf993b56293528"
   },
@@ -8402,6 +8380,7 @@
    "windows-2025/full": "b26f305b9e9c28db77a7a06e5a6d69af22f71258"
   },
   "28234": {
+   "lavapipe/gpu": "4d290deb485a1c1672095cf259c8fa3621bfaeb1",
    "windows-2022/full": "a60a0482b35302a99517724becc8e0778e888ea1",
    "windows-2025/full": "a60a0482b35302a99517724becc8e0778e888ea1"
   },
@@ -9584,6 +9563,9 @@
    "windows-2022/full": "7ed572c9cfc81b40e1749b691712bbbd184d98e9",
    "windows-2025/full": "7ed572c9cfc81b40e1749b691712bbbd184d98e9"
   },
+  "28747": {
+   "lavapipe/gpu": "b653d2ab63e7ebe2aa01c70969bf559e52e5b3be"
+  },
   "28748": {
    "windows-2022/full": "fb9e1f8567ad88bbbdab5cacc2580a10fc039815",
    "windows-2025/full": "fb9e1f8567ad88bbbdab5cacc2580a10fc039815"
@@ -9622,6 +9604,9 @@
   "28788": {
    "windows-2022/full": "fd6001d9ffd89184c48cc7a2bef63719703c97c4",
    "windows-2025/full": "fd6001d9ffd89184c48cc7a2bef63719703c97c4"
+  },
+  "28793": {
+   "lavapipe/gpu": "d59f2aa74d050c6ee0a2c47e5b4a5a7ed3448f9e"
   },
   "28802": {
    "lavapipe/gpu": "16917e8e973de0572acd50dc4e4476ec9ba64738",
