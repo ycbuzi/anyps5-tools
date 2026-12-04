@@ -1866,3 +1866,8 @@
 12-04 15:23:13 #15052: no report for head ec326f3dc6 that tested (older head)
 12-04 15:23:23 post: looked at 106, posted 5, off the queue without a post 8, need a look 93; 93 still queued
 12-04 15:50:19 post: looked at 93, posted 0, off the queue without a post 0, need a look 93; 93 still queued
+12-04 16:17:29 #28896: no report for head 52ef5d6061 that tested (clean)
+12-04 16:17:30 #28894: no report for head 1da07022cb that tested (not tested: gate exit 2)
+12-04 16:17:31 #28868: closed, nothing posted
+12-04 16:17:59 #28410: no report for head 14d3d2b37d that tested (clean, older head)
+12-04 16:19:37 post: looked at 97, posted 0, off the queue without a post 4, need a look 93; 93 still queued
