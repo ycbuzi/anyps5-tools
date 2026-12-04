@@ -1851,3 +1851,17 @@
 12-04 13:48:58 post: looked at 93, posted 0, off the queue without a post 3, need a look 90; 90 still queued
 12-04 14:18:45 post: looked at 90, posted 0, off the queue without a post 0, need a look 90; 90 still queued
 12-04 14:48:49 post: looked at 90, posted 0, off the queue without a post 0, need a look 90; 90 still queued
+12-04 15:20:37 #20130: posted https://github.com/boykopovar/AnyPS5/pull/20130#issuecomment-7415710506 (2 machine reports)
+12-04 15:21:08 #19972: posted https://github.com/boykopovar/AnyPS5/pull/19972#issuecomment-7415723226 (2 machine reports)
+12-04 15:21:33 #19852: no report for head 04c6422ff5 that tested (not tested: gate exit 2, stale)
+12-04 15:21:35 #18400: we already posted a test report on it
+12-04 15:21:38 #17916: posted https://github.com/boykopovar/AnyPS5/pull/17916#issuecomment-7415735772 (2 machine reports)
+12-04 15:22:04 #17852: we already posted a test report on it
+12-04 15:22:09 #16935: posted https://github.com/boykopovar/AnyPS5/pull/16935#issuecomment-7415749372 (2 machine reports)
+12-04 15:22:37 #16631: we already posted a test report on it
+12-04 15:22:38 #16472: we already posted a test report on it
+12-04 15:22:42 #16415: posted https://github.com/boykopovar/AnyPS5/pull/16415#issuecomment-7415762868 (2 machine reports)
+12-04 15:23:08 #16321: we already posted a test report on it
+12-04 15:23:10 #16260: we already posted a test report on it
+12-04 15:23:13 #15052: no report for head ec326f3dc6 that tested (older head)
+12-04 15:23:23 post: looked at 106, posted 5, off the queue without a post 8, need a look 93; 93 still queued
