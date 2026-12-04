@@ -37,6 +37,7 @@
 - #28458 head effd3f085e: gha-windows-2022-full.md: new guest_cpu_time_clocks
 - #28429 head 9f327d4217: gha-windows-2022-full.md: new guest_cpu_time_clocks
 - #28425 head 8b372a4e09: gha-windows-2022-full.md: new guest_cpu_time_clocks
+- #28401 head f9d57efc08: gha-linux-sandybridge.md: new andn_lowering mulx_lowering; gha-linux-westmere.md: new andn_lowering mulx_lowering
 - #28395 head de45850b69: gha-lavapipe-gpu.md: new none
 - #28394 head ca3126b0ef: gha-windows-2022-full.md: new file_streams guest_allocating_strings guest_append_writes guest_curl_transfers guest_file_vector guest_filesystem guest_fios2 guest_fios2_cache_bounds guest_fios2_directory_bounds guest_gvmp4_parser guest_hid_control guest_kernel_fcntl guest_kernel_fcntl_sync guest_kernel_fstat guest_kernel_ioctl_fionread guest_kernel_rename guest_kernel_sync guest_kernel_sys guest_kernel_sys_aio guest_kqueue guest_libc_filesystem guest_path_case guest_path_name_length guest_png_metadata_writer guest_poll guest_posix_mkdtemp guest_posix_spawn guest_rename_dot guest_select guest_socket_events guest_stream_close guest_terminal guest_truncate_extend guest_windows_permission_bits nkwebkit_wtf shader_cache_file_read windows_file_writer_binary windows_file_writer_failure_binary windows_file_writer_text
 - #28391 head 7f123d7100: gha-lavapipe-gpu.md: new none
@@ -66,6 +67,7 @@
 - #28182 head bd1ecf1c0d: gha-windows-2022-full.md: new guest_cpu_time_clocks
 - #28176 head 26c97050e8: gha-windows-2022-full.md: new agc_driver_key_miss; gha-windows-2025-full.md: new agc_driver_key_miss
 - #28132 head ae5024fed9: gha-windows-2022-full.md: new guest_cpu_time_clocks
+- #28119 head 514e072911: gha-windows-2022-full.md: new guest_cpu_time_clocks
 - #28098 head e800df15af: gha-windows-11-arm-relinker.md: new select_tests_FixtureBuildTests select_tests_SelectBuildTests
 - #28093 head 9391748b23: gha-windows-2022-full.md: new guest_cpu_time_clocks
 - #28090 head 8192068b40: gha-windows-2022-full.md: new agc_driver_graphics agc_graphics_profile_draw agc_shader_table_binding_growth; gha-windows-2025-full.md: new agc_driver_graphics agc_graphics_profile_draw agc_shader_table_binding_growth
@@ -108,6 +110,7 @@
 - #26627 head 63cecc21bf: gha-windows-11-arm-relinker.md: new guest_gnu_hash
 - #26405 head a9f87aed6b: gha-windows-2022-full.md: new guest_jxr_wmp; gha-windows-2025-full.md: new guest_jxr_wmp
 - #26365 head 0bd2537e76: gha-windows-2022-full.md: new guest_cpu_time_clocks
+- #26232 head 3e9b84c938: gha-windows-2022-full.md: new guest_cpu_time_clocks
 - #26145 head 5ab3b98025: gha-windows-2022-full.md: new guest_cpu_time_clocks
 - #26084 head 31e0c79cde: gha-windows-2022-full.md: new guest_cpu_time_clocks
 - #26040 head 25063d71f6: gha-windows-2022-full.md: new guest_cpu_time_clocks
