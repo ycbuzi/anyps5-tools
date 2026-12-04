@@ -1737,3 +1737,5 @@
 12-04 01:53:02 post: looked at 116, posted 5, off the queue without a post 12, need a look 99; 99 still queued
 12-04 02:11:25 #20126: closed, nothing posted
 12-04 02:11:37 post: looked at 99, posted 0, off the queue without a post 1, need a look 98; 98 still queued
+12-04 02:40:30 #28182: no report for head 3431ecec2c that tested (older head)
+12-04 02:41:19 post: looked at 98, posted 0, off the queue without a post 1, need a look 97; 97 still queued
