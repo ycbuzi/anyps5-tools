@@ -2172,3 +2172,9 @@
 12-05 17:49:52 post: looked at 92, posted 0, off the queue without a post 0, need a look 92; 92 still queued
 12-05 18:17:17 post: looked at 92, posted 0, off the queue without a post 0, need a look 92; 92 still queued
 12-05 18:26:08 post: looked at 92, posted 0, off the queue without a post 0, need a look 92; 92 still queued
+12-05 18:54:30 #29085: no report for head 172cf4d886 that tested (not tested: gate exit 2, stale)
+12-05 18:54:30 #29084: no report for head 3e44c7c150 that tested (older head, regression)
+12-05 18:54:32 #29076: no report for head 117cd7e6f3 that tested (older head, regression)
+12-05 18:54:32 #29072: no report for head 403660527f that tested (clean, older head)
+12-05 18:54:33 #29067: no report for head 755756c49c that tested (older head, regression)
+12-05 18:55:54 post: looked at 97, posted 0, off the queue without a post 5, need a look 92; 92 still queued
