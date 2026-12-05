@@ -2211,3 +2211,17 @@
 12-05 22:25:18 #28636: closed, nothing posted
 12-05 22:25:18 #28633: closed, nothing posted
 12-05 22:26:15 post: looked at 94, posted 0, off the queue without a post 8, need a look 86; 86 still queued
+12-05 23:39:29 #29164: closed, nothing posted
+12-05 23:39:29 #29163: closed, nothing posted
+12-05 23:39:30 #29085: no report for head 172cf4d886 that tested (not tested: gate exit 2, stale)
+12-05 23:39:34 #29072: posted https://github.com/boykopovar/AnyPS5/pull/29072#issuecomment-7447742491 (2 machine reports)
+12-05 23:40:00 #29056: no report for head b0fb7b5c30 that tested (stale)
+12-05 23:40:12 #28458: closed, nothing posted
+12-05 23:40:13 #28395: closed, nothing posted
+12-05 23:40:26 #27812: we already posted a test report on it
+12-05 23:40:27 #27631: posted https://github.com/boykopovar/AnyPS5/pull/27631#issuecomment-7447753612 (2 machine reports)
+12-05 23:40:56 #27328: no report for head 3e0b2d276f that tested (older head)
+12-05 23:41:10 #24848: posted https://github.com/boykopovar/AnyPS5/pull/24848#issuecomment-7447762633 (2 machine reports)
+12-05 23:41:38 #23818: no report for head 98b06d71e4 that tested (stale)
+12-05 23:41:47 #15058: posted https://github.com/boykopovar/AnyPS5/pull/15058#issuecomment-7447770268 (2 machine reports)
+12-05 23:42:18 post: looked at 102, posted 4, off the queue without a post 9, need a look 89; 89 still queued
