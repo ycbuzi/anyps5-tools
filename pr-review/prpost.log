@@ -2047,3 +2047,4 @@
 12-05 08:16:48 #28958: no report for head e9fdb83bb9 that tested (not tested: gate exit 2)
 12-05 08:17:46 #25716: no report for head bf24ad6b3b that tested (clean, older head)
 12-05 08:18:12 post: looked at 102, posted 0, off the queue without a post 6, need a look 96; 96 still queued
+12-05 08:47:58 post: looked at 96, posted 0, off the queue without a post 0, need a look 96; 96 still queued
