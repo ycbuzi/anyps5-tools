@@ -2202,3 +2202,12 @@
 12-05 21:55:16 #28573: closed, nothing posted
 12-05 21:55:59 #27183: no report for head b830bd6755 that tested (older head)
 12-05 21:56:42 post: looked at 90, posted 0, off the queue without a post 2, need a look 88; 88 still queued
+12-05 22:25:09 #28952: no report for head 79d49c26f6 that tested (regression)
+12-05 22:25:10 #28948: no report for head 9d1e334dd9 that tested (clean, older head)
+12-05 22:25:10 #28945: no report for head ceb0c556e7 that tested (clean)
+12-05 22:25:11 #28943: no report for head 0664813460 that tested (not tested: gate exit 2)
+12-05 22:25:11 #28941: no report for head ef62b2a9dc that tested (not tested: gate exit 2)
+12-05 22:25:12 #28939: no report for head b5f44331d1 that tested (regression)
+12-05 22:25:18 #28636: closed, nothing posted
+12-05 22:25:18 #28633: closed, nothing posted
+12-05 22:26:15 post: looked at 94, posted 0, off the queue without a post 8, need a look 86; 86 still queued
