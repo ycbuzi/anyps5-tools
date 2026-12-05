@@ -2040,3 +2040,10 @@
 12-05 07:51:58 #25557: we already posted a test report on it
 12-05 07:52:00 #25489: posted https://github.com/boykopovar/AnyPS5/pull/25489#issuecomment-7434452037 (2 machine reports)
 12-05 07:52:47 post: looked at 112, posted 9, off the queue without a post 7, need a look 96; 96 still queued
+12-05 08:16:42 #29110: no report for head c87b4557b8 that tested (regression)
+12-05 08:16:43 #29087: no report for head 89716c225d that tested (conflict, regression)
+12-05 08:16:44 #29072: no report for head d30817420b that tested (clean)
+12-05 08:16:44 #29042: no report for head 6bc065f29c that tested (regression)
+12-05 08:16:48 #28958: no report for head e9fdb83bb9 that tested (not tested: gate exit 2)
+12-05 08:17:46 #25716: no report for head bf24ad6b3b that tested (clean, older head)
+12-05 08:18:12 post: looked at 102, posted 0, off the queue without a post 6, need a look 96; 96 still queued

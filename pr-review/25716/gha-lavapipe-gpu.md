@@ -1,7 +1,7 @@
 # #25716 GPU tests on lavapipe (Mesa software Vulkan), GitHub-hosted runner in the fork
-run: https://github.com/ycbuzi/AnyPS5/actions/runs/47468427318
-head 79a8be9b4c merged into main 0da1e9d48b as 37bbf22fed; device llvmpipe (LLVM 20.1.2, 256 bits); driver Mesa 25.2.8-0ubuntu0.24.04.5 (LLVM 20.1.2); GCC 14.2.0; runner ubuntu24 20261129.29.1
-vulkan_validation_gate.py exit 0 in 379s; 4 tests (AGC), each run twice on both sides
+run: https://github.com/ycbuzi/AnyPS5/actions/runs/47495801112
+head d59bb46295 merged into main ceaf7b3e93 as df7f94d224; device llvmpipe (LLVM 20.1.2, 256 bits); driver Mesa 25.2.8-0ubuntu0.24.04.5 (LLVM 20.1.2); GCC 14.2.0; runner ubuntu24 20261129.29.1
+vulkan_validation_gate.py exit 0 in 614s; 4 tests (AGC), each run twice on both sides
 new validation messages: none
 problems: none
 result: clean
