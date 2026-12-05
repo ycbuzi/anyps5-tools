@@ -2018,3 +2018,8 @@
 12-05 06:26:49 post: looked at 98, posted 0, off the queue without a post 1, need a look 97; 97 still queued
 12-05 06:46:32 #29089: no report for head b4d7ab2692 that tested (older head, regression)
 12-05 06:47:49 post: looked at 97, posted 0, off the queue without a post 1, need a look 96; 96 still queued
+12-05 07:16:40 #29108: no report for head 2c2c72876d that tested (regression)
+12-05 07:16:40 #29057: no report for head 73b5c964d1 that tested (clean)
+12-05 07:16:44 #29002: no report for head d22ac77584 that tested (not tested: gate exit 2)
+12-05 07:17:36 #27734: no report for head c418eca7ff that tested (older head, regression)
+12-05 07:18:33 post: looked at 100, posted 0, off the queue without a post 4, need a look 96; 96 still queued
