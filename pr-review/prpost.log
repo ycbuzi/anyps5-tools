@@ -2142,3 +2142,6 @@
 12-05 15:53:38 #29006: closed, nothing posted
 12-05 15:54:09 #28019: we already posted a test report on it
 12-05 15:54:43 post: looked at 110, posted 0, off the queue without a post 14, need a look 96; 96 still queued
+12-05 16:07:38 #29095: no report for head 1c14f3fe1e that tested (older head)
+12-05 16:07:39 #29042: no report for head 1e7cdf7382 that tested (older head, regression)
+12-05 16:08:53 post: looked at 96, posted 0, off the queue without a post 2, need a look 94; 94 still queued
