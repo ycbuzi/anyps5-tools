@@ -15,6 +15,7 @@
 - #28794 head e6ea97f6ef: gha-lavapipe-gpu.md: new none
 - #28772 head 3346c9dd26: gha-windows-11-arm-relinker.md: new build_changed_guest_tests
 - #28748 head fb9e1f8567: gha-windows-2022-full.md: new guest_icu_right_to_left_data, build failed; gha-windows-2025-full.md: new guest_icu_right_to_left_data, build failed
+- #28744 head 2a896f98a9: gha-windows-2022-full.md: new guest_cpu_time_clocks
 - #28702 head 54da838f90: gha-lavapipe-gpu.md: new none
 - #28697 head 987b341998: gha-windows-2025-full.md: new guest_icu_comparisons
 - #28671 head b3d640e127: gha-linux-sandybridge.md: new xsave_lowering
