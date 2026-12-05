@@ -1,6 +1,6 @@
 # #25561 on windows-2022 (full build), GitHub-hosted runner in the fork
-run: https://github.com/ycbuzi/AnyPS5/actions/runs/45274235794
-head e2b82392c7 merged into main 5ae28f2373 as 343b9ac80e; runner win22 20261116.370.1; WinLibs GCC 14.2.0
-build rc  in s, failed targets ; run 1: ; run 2: 
-failing on main too: none
+run: https://github.com/ycbuzi/AnyPS5/actions/runs/47468427417
+head 13a9e3c48b merged into main 0da1e9d48b as d0f8ad6522; runner win22 20261129.381.1; WinLibs GCC 15.2.0
+build rc 0 in 533s, failed targets 0; run 1: 99% tests passed, 2 tests failed out of 7668; run 2: 99% tests passed, 2 tests failed out of 7668
+failing on main too: video_out_host_fullscreen_failed_create video_out_host_fullscreen_window
 new failures: none
