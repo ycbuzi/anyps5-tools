@@ -352,10 +352,6 @@
    "gha-windows-2022-full",
    "gha-windows-2025-full"
   ],
-  "28748": [
-   "gha-windows-2022-full",
-   "gha-windows-2025-full"
-  ],
   "28772": [
    "gha-linux-westmere",
    "gha-windows-11-arm-relinker",
@@ -379,6 +375,10 @@
   "28915": [
    "gha-windows-2022-full",
    "gha-windows-2025-full"
+  ],
+  "28973": [
+   "gha-windows-2025-full",
+   "gha-windows-2022-full"
   ],
   "7173": [
    "gha-linux-sandybridge",

@@ -1946,3 +1946,20 @@
 12-04 23:19:12 post: looked at 95, posted 0, off the queue without a post 0, need a look 95; 95 still queued
 12-04 23:49:40 post: looked at 95, posted 0, off the queue without a post 0, need a look 95; 95 still queued
 12-05 00:19:29 post: looked at 95, posted 0, off the queue without a post 0, need a look 95; 95 still queued
+12-05 01:05:57 #28975: no report for head 821efcd164 that tested (clean, older head)
+12-05 01:05:58 #28974: no report for head 817eeeaabd that tested (clean, stale)
+12-05 01:06:00 #28972: no report for head 56cb08cf2b that tested (stale)
+12-05 01:06:00 #28971: no report for head ceb00ba4f7 that tested (older head)
+12-05 01:06:03 #28950: posted https://github.com/boykopovar/AnyPS5/pull/28950#issuecomment-7428930873 (2 machine reports)
+12-05 01:06:30 #28949: posted https://github.com/boykopovar/AnyPS5/pull/28949#issuecomment-7428937837 (2 machine reports)
+12-05 01:06:57 #28948: posted https://github.com/boykopovar/AnyPS5/pull/28948#issuecomment-7428944545 (2 machine reports)
+12-05 01:07:22 #28936: no report for head e7f98549b6 that tested (older head)
+12-05 01:07:23 #28934: no report for head 7a2dc43c70 that tested (older head)
+12-05 01:07:26 #28888: posted https://github.com/boykopovar/AnyPS5/pull/28888#issuecomment-7428952335 (2 machine reports)
+12-05 01:07:53 #28884: posted https://github.com/boykopovar/AnyPS5/pull/28884#issuecomment-7428959505 (2 machine reports)
+12-05 01:08:20 #28883: posted https://github.com/boykopovar/AnyPS5/pull/28883#issuecomment-7428966851 (2 machine reports)
+12-05 01:08:51 #28748: no report for head 93a0a5f263 that tested (older head)
+12-05 01:08:59 #28625: posted https://github.com/boykopovar/AnyPS5/pull/28625#issuecomment-7428979441 (2 machine reports)
+12-05 01:10:26 #24748: posted https://github.com/boykopovar/AnyPS5/pull/24748#issuecomment-7429010981 (2 machine reports)
+12-05 01:11:12 #12568: no report for head 2a8bf9ee17 that tested (clean, older head)
+12-05 01:11:17 post: looked at 111, posted 8, off the queue without a post 8, need a look 95; 95 still queued
