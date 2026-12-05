@@ -2065,3 +2065,11 @@
 12-05 09:35:48 post: looked at 112, posted 2, off the queue without a post 12, need a look 98; 98 still queued
 12-05 09:39:18 post: looked at 98, posted 0, off the queue without a post 0, need a look 98; 98 still queued
 12-05 10:08:32 post: looked at 98, posted 0, off the queue without a post 0, need a look 98; 98 still queued
+12-05 10:37:19 #29118: no report for head aa19e12856 that tested (regression)
+12-05 10:37:19 #29089: no report for head f69edfb3e8 that tested (older head, regression)
+12-05 10:37:20 #29085: no report for head adf4dc090e that tested (not tested: gate exit 2)
+12-05 10:37:20 #29084: no report for head fac5f07a5c that tested (regression)
+12-05 10:37:22 #29076: no report for head fe32117d92 that tested (regression)
+12-05 10:37:22 #29033: no report for head d38f0c43e8 that tested (regression, stale)
+12-05 10:38:08 #27670: no report for head 190b3799ed that tested (clean, older head)
+12-05 10:38:54 post: looked at 104, posted 0, off the queue without a post 7, need a look 97; 97 still queued
