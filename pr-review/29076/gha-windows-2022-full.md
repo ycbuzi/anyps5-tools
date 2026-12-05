@@ -1,8 +1,8 @@
 # #29076 on windows-2022 (full build), GitHub-hosted runner in the fork
-run: https://github.com/ycbuzi/AnyPS5/actions/runs/47495801094
-head 2b8a5e9801 merged into main ceaf7b3e93 as 03024f1a09; runner win22 20261129.381.1; WinLibs GCC 15.2.0
-build rc 1 in 1249s, failed targets 1; run 1: 99% tests passed, 45 tests failed out of 7712; run 2: 99% tests passed, 45 tests failed out of 7712
-failing on main too: video_out_host_fullscreen_failed_create video_out_host_fullscreen_window
+run: https://github.com/ycbuzi/AnyPS5/actions/runs/47504834988
+head fe32117d92 merged into main 70bfbe506e as 27dd36cfc0; runner win22 20261129.381.1; WinLibs GCC 15.2.0
+build rc 1 in 1647s, failed targets 1; run 1: 99% tests passed, 45 tests failed out of 7712; run 2: 99% tests passed, 46 tests failed out of 7712
+failing on main too: guest_cpu_time_clocks video_out_host_fullscreen_failed_create video_out_host_fullscreen_window
 new failures: agc_shader_bindless agc_shader_descriptor_phis agc_shader_empty_table_resolution agc_shader_entry_lane_proof_budget agc_shader_frontend_pair agc_shader_frontend_pair_off agc_shader_image_limits_mixed agc_shader_image_limits_refusals agc_shader_image_limits_table agc_shader_layer_specialization_kept agc_shader_layer_specialization_release agc_shader_layout_pair agc_shader_layout_pair_off agc_shader_memory agc_shader_memory_coherent_atomic_loads agc_shader_nested_parent_scan_budget agc_shader_nested_sampler_snapshot_retry agc_shader_nested_snapshot_retry agc_shader_quad_mask_no_demote agc_shader_region_merge agc_shader_registered_view_churn agc_shader_result_memo_budget agc_shader_result_memo_budget_masked agc_shader_result_memo_budget_threads agc_shader_result_memo_ways agc_shader_result_memo_ways_masked agc_shader_sampler_limits agc_shader_selected_records_direct_image_limit agc_shader_selected_records_direct_pair_limit agc_shader_selected_records_image_limit agc_shader_selected_records_pair_limit agc_shader_shared_table_resolution agc_shader_spanned_shuffle_memory agc_shader_specialized_bda_abi_none agc_shader_specialized_module_kept agc_shader_specialized_module_release agc_shader_srt_read_patching agc_shader_table_binding_growth agc_shader_table_keep agc_shader_table_resolution_growth agc_shader_table_snapshot_reuse agc_shader_table_snapshot_reuse_unmasked agc_shader_type_zero_image_materialization
 
 ## build errors
@@ -13,9 +13,9 @@ D:/a/AnyPS5/AnyPS5/core/libs/prx/libSceAgcDriver/tests/ShaderMemory.cpp: In func
 D:/a/AnyPS5/AnyPS5/core/libs/prx/libSceAgcDriver/tests/ShaderMemory.cpp:7228:86: error: no match for 'operator[]' (operand types are 'const ShaderRecompiler::BindlessImageAbi::TableUses' and 'int')
  7228 |     require(!reg.uses.empty() && ResourceMaterializer::FindBindlessInterface(reg.uses[0].interfaceId) != nullptr, "bindless heap lowering: bindless table use interfaceId is missing or unregistered");
       |                                                                                      ^
-[6529/13131] Building CXX object core/libs/prx/libSceAgcDriver/CMakeFiles/agc_snapshot_copy_failure_tests.dir/tests/AllocationFailure.cpp.obj
-[6530/13131] Building CXX object core/libs/prx/libSceAgcDriver/CMakeFiles/agc_shader_memory_tests.dir/Execution/src/ShaderMemory.cpp.obj
-[6531/13131] Building CXX object core/libs/prx/libSceAgcDriver/CMakeFiles/agc_snapshot_copy_failure_tests.dir/tests/SnapshotCopyFailure.cpp.obj
+[6541/13140] Building CXX object core/libs/prx/libSceAgcDriver/CMakeFiles/agc_snapshot_copy_failure_tests.dir/tests/SnapshotCopyFailure.cpp.obj
+[6542/13140] Building CXX object core/libs/prx/libSceAgcDriver/CMakeFiles/agc_shader_mode_register_tests.dir/tests/ShaderModeRegisters.cpp.obj
+[6543/13140] Building CXX object core/libs/prx/libSceAgcDriver/CMakeFiles/agc_spirv_dump_tests.dir/tests/SpirvDump.cpp.obj
 ```
 
 ## failure output
