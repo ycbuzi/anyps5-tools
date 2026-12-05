@@ -2169,3 +2169,4 @@
 12-05 17:11:01 #24641: no report for head db43545ada that tested (older head)
 12-05 17:11:17 #7085: we already posted a test report on it
 12-05 17:11:17 post: looked at 115, posted 3, off the queue without a post 20, need a look 92; 92 still queued
+12-05 17:49:52 post: looked at 92, posted 0, off the queue without a post 0, need a look 92; 92 still queued
