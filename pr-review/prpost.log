@@ -2124,3 +2124,5 @@
 12-05 14:08:18 #28280: no report for head 518bdba028 that tested (clean, older head)
 12-05 14:08:19 #28279: no report for head be952110d5 that tested (clean)
 12-05 14:09:10 post: looked at 99, posted 0, off the queue without a post 4, need a look 95; 95 still queued
+12-05 14:38:09 #27518: no report for head 0f97e8925f that tested (older head)
+12-05 14:38:44 post: looked at 95, posted 0, off the queue without a post 1, need a look 94; 94 still queued
