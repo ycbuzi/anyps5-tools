@@ -1987,3 +1987,12 @@
 12-05 02:38:39 #22697: no report for head 0570eab599 that tested (clean, older head)
 12-05 02:38:53 post: looked at 116, posted 4, off the queue without a post 14, need a look 98; 98 still queued
 12-05 03:06:24 post: looked at 98, posted 0, off the queue without a post 0, need a look 98; 98 still queued
+12-05 03:55:33 #29058: no report for head f851e140b2 that tested (regression)
+12-05 03:56:11 #27698: no report for head 30d8004b50 that tested (older head, regression)
+12-05 03:56:29 #26036: no report for head 8f5ca2b793 that tested (clean)
+12-05 03:56:30 #25978: no report for head 3960cbee22 that tested (clean, older head)
+12-05 03:56:32 #25767: we already posted a test report on it
+12-05 03:56:32 #25716: no report for head 79a8be9b4c that tested (clean, stale)
+12-05 03:56:33 #25489: no report for head 6b4cb562e3 that tested (clean, older head)
+12-05 03:56:48 #17022: no report for head b73e6ee387 that tested (older head, regression)
+12-05 03:56:56 post: looked at 104, posted 0, off the queue without a post 8, need a look 96; 96 still queued
