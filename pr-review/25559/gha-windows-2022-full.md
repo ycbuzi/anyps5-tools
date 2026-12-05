@@ -1,4 +1,6 @@
 # #25559 on windows-2022 (full build), GitHub-hosted runner in the fork
-run: https://github.com/ycbuzi/AnyPS5/actions/runs/47163545370
-head 1e8560a802 merged into main 6c3d937e7d as ; runner win22 20261129.381.1; WinLibs GCC 14.2.0
-not tested: stale (stale = PR has newer commits; conflict = does not merge into main; configure-failed = see run; emulator-not-trapping / emulator-not-applied = the QEMU lane could not prove the CPU model)
+run: https://github.com/ycbuzi/AnyPS5/actions/runs/47431875697
+head 38d2ae6bba merged into main c1580d03da as 1dbfc9d40c; runner win22 20261129.381.1; WinLibs GCC 15.2.0
+build rc 0 in 988s, failed targets 0; run 1: 99% tests passed, 3 tests failed out of 7659; run 2: 99% tests passed, 2 tests failed out of 7659
+failing on main too: guest_kernel_sys_ksem video_out_host_fullscreen_failed_create video_out_host_fullscreen_window
+new failures: none
