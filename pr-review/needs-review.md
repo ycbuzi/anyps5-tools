@@ -1,7 +1,9 @@
 # PR reports that need a look before posting
 
+- #29095 head 70f8d53e50: gha-windows-2025-full.md: new agc_driver_bindless_table agc_driver_texture_service agc_driver_texture_service_driver agc_driver_texture_service_one_dimensional_array agc_driver_texture_service_per_use_gain
 - #29089 head 73e36431fe: gha-lavapipe-gpu.md: new none
 - #29083 head 8a3c2329fb: gha-windows-2022-full.md: new guest_cpu_time_clocks
+- #29042 head cd16c5b101: gha-windows-2025-full.md: new agc_driver_bindless_table agc_driver_texture_service agc_driver_texture_service_driver agc_driver_texture_service_one_dimensional_array agc_driver_texture_service_per_use_gain
 - #29025 head 067471194f: gha-windows-2022-full.md: new guest_cpu_time_clocks
 - #29022 head c6ae34882e: gha-windows-2022-full.md: new guest_cpu_time_clocks
 - #29018 head ee97a506df: gha-windows-2022-full.md: new guest_cpu_time_clocks
