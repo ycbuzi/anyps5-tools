@@ -2048,3 +2048,18 @@
 12-05 08:17:46 #25716: no report for head bf24ad6b3b that tested (clean, older head)
 12-05 08:18:12 post: looked at 102, posted 0, off the queue without a post 6, need a look 96; 96 still queued
 12-05 08:47:58 post: looked at 96, posted 0, off the queue without a post 0, need a look 96; 96 still queued
+12-05 09:33:10 #29108: no report for head 3518ff1145 that tested (regression, stale)
+12-05 09:33:11 #29104: no report for head 0e113dfc47 that tested (stale)
+12-05 09:33:11 #29102: no report for head 711095c81b that tested (stale)
+12-05 09:33:11 #29101: no report for head 29af1ca056 that tested (conflict)
+12-05 09:33:12 #29095: no report for head b2a04fff92 that tested (stale)
+12-05 09:33:13 #29091: no report for head 33bb0f2e4f that tested (stale)
+12-05 09:33:16 #29082: posted https://github.com/boykopovar/AnyPS5/pull/29082#issuecomment-7435732003 (2 machine reports)
+12-05 09:33:42 #29072: no report for head e7d5c52f45 that tested (clean, stale)
+12-05 09:33:44 #29057: posted https://github.com/boykopovar/AnyPS5/pull/29057#issuecomment-7435737877 (2 machine reports)
+12-05 09:34:10 #29033: no report for head d38f0c43e8 that tested (stale)
+12-05 09:34:13 #29002: no report for head 33cce1f011 that tested (not tested: gate exit 2, older head)
+12-05 09:34:14 #28936: no report for head 0438adcbde that tested (stale)
+12-05 09:34:15 #28920: no report for head c77b9ceaa0 that tested (clean, stale)
+12-05 09:34:53 #28124: we already posted a test report on it
+12-05 09:35:48 post: looked at 112, posted 2, off the queue without a post 12, need a look 98; 98 still queued

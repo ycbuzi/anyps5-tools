@@ -1,6 +1,7 @@
 # PR reports that need a look before posting
 
 - #29089 head 73e36431fe: gha-lavapipe-gpu.md: new none
+- #29083 head 8a3c2329fb: gha-windows-2022-full.md: new guest_cpu_time_clocks
 - #29025 head 067471194f: gha-windows-2022-full.md: new guest_cpu_time_clocks
 - #29022 head c6ae34882e: gha-windows-2022-full.md: new guest_cpu_time_clocks
 - #29018 head ee97a506df: gha-windows-2022-full.md: new guest_cpu_time_clocks
@@ -93,7 +94,7 @@
 - #27886 head 8f4ad97f11: gha-windows-2022-full.md: new guest_libressl_ssl_io_data; gha-windows-2025-full.md: new guest_libressl_ssl_io_data
 - #27816 head dc2d3bbfca: gha-windows-2022-full.md: new guest_cpu_time_clocks
 - #27815 head dacb625325: gha-windows-2022-full.md: new guest_cpu_time_clocks
-- #27734 head f321697b7e: gha-lavapipe-gpu.md: new none
+- #27734 head c418eca7ff: gha-lavapipe-gpu.md: new none
 - #27698 head 4b5ccab82d: gha-lavapipe-gpu.md: new none
 - #27670 head d8288a02e9: gha-windows-2022-full.md: new file_streams guest_allocating_strings guest_append_writes guest_curl_transfers guest_file_vector guest_filesystem guest_fios2 guest_fios2_cache_bounds guest_fios2_directory_bounds guest_gvmp4_parser guest_hid_control guest_kernel_fcntl guest_kernel_fcntl_sync guest_kernel_fstat guest_kernel_ioctl_fionread guest_kernel_rename guest_kernel_sync guest_kernel_sys guest_kernel_sys_aio guest_kqueue guest_libc_filesystem guest_path_case guest_path_name_length guest_png_metadata_writer guest_poll guest_posix_mkdtemp guest_posix_spawn guest_rename_dot guest_select guest_socket_events guest_stream_close guest_terminal guest_truncate_extend guest_windows_permission_bits nkwebkit_wtf shader_cache_file_read windows_file_writer_binary windows_file_writer_failure_binary windows_file_writer_text
 - #27609 head ab5bcf4ce5: gha-windows-11-arm-relinker.md: new call_zero_padding
