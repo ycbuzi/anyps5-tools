@@ -2145,3 +2145,27 @@
 12-05 16:07:38 #29095: no report for head 1c14f3fe1e that tested (older head)
 12-05 16:07:39 #29042: no report for head 1e7cdf7382 that tested (older head, regression)
 12-05 16:08:53 post: looked at 96, posted 0, off the queue without a post 2, need a look 94; 94 still queued
+12-05 17:08:40 #29153: posted https://github.com/boykopovar/AnyPS5/pull/29153#issuecomment-7441892116 (2 machine reports)
+12-05 17:09:07 #29152: posted https://github.com/boykopovar/AnyPS5/pull/29152#issuecomment-7441898704 (2 machine reports)
+12-05 17:09:33 #29123: no report for head d9a27f15fc that tested (older head)
+12-05 17:09:33 #29121: no report for head 003a789071 that tested (regression, stale)
+12-05 17:09:34 #29120: no report for head 2b3a0d4c4c that tested (stale)
+12-05 17:09:34 #29119: no report for head d789713ff4 that tested (stale)
+12-05 17:09:35 #29118: no report for head 86f8139bb1 that tested (regression, stale)
+12-05 17:09:35 #29117: no report for head 2ee5292cb5 that tested (regression, stale)
+12-05 17:09:36 #29116: no report for head 60bb1c39de that tested (regression, stale)
+12-05 17:09:36 #29115: no report for head 5dd16078a3 that tested (stale)
+12-05 17:09:37 #29105: no report for head 3eafb24159 that tested (not tested: gate exit 2)
+12-05 17:09:39 #29022: no report for head d2f7ca8edf that tested (older head, regression)
+12-05 17:09:45 #28744: no report for head 2a896f98a9 that tested (clean)
+12-05 17:09:50 #28622: no report for head 3d8dcf581e that tested (clean, older head)
+12-05 17:09:52 #28537: no report for head 6d24671507 that tested (clean, stale)
+12-05 17:09:59 #28400: we already posted a test report on it
+12-05 17:10:12 #28289: we already posted a test report on it
+12-05 17:10:12 #28280: we already posted a test report on it
+12-05 17:10:15 #28279: posted https://github.com/boykopovar/AnyPS5/pull/28279#issuecomment-7441914611 (2 machine reports)
+12-05 17:10:46 #27734: closed, nothing posted
+12-05 17:10:58 #25561: no report for head e325330917 that tested (clean, older head)
+12-05 17:11:01 #24641: no report for head db43545ada that tested (older head)
+12-05 17:11:17 #7085: we already posted a test report on it
+12-05 17:11:17 post: looked at 115, posted 3, off the queue without a post 20, need a look 92; 92 still queued

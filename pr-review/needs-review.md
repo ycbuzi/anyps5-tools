@@ -179,6 +179,7 @@
 - #16879 head 02cd81ca11: gha-windows-2022-full.md: new guest_cpu_time_clocks
 - #15529 head 244fb62f95: gha-windows-2022-full.md: new guest_cpu_time_clocks
 - #15314 head a06a91ae53: gha-windows-2022-full.md: new guest_cpu_time_clocks
+- #12910 head 1372b5ece4: gha-linux-sandybridge.md: new function_symbol_roots_rejected leb128_bounds unwind_record_bounds; gha-linux-westmere.md: new function_symbol_roots_rejected leb128_bounds unwind_record_bounds; gha-windows-2022-full.md: new function_symbol_roots_rejected leb128_bounds unwind_record_bounds, build failed; gha-windows-2025-full.md: new function_symbol_roots_rejected leb128_bounds unwind_record_bounds, build failed
 - #12863 head 29b9fbcd20: gha-lavapipe-gpu.md: new none
 - #11630 head 301e49b659: gha-windows-2022-full.md: new guest_cpu_time_clocks
 - #10409 head 28df803867: gha-windows-2022-full.md: new guest_cpu_time_clocks
