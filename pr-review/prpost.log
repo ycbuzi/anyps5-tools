@@ -2119,3 +2119,8 @@
 12-05 13:12:34 post: looked at 112, posted 6, off the queue without a post 10, need a look 96; 96 still queued
 12-05 13:52:05 #27243: closed, nothing posted
 12-05 13:52:42 post: looked at 96, posted 0, off the queue without a post 1, need a look 95; 95 still queued
+12-05 14:08:03 #28400: no report for head f00e908dd5 that tested (clean, older head)
+12-05 14:08:18 #28289: no report for head d84dce3013 that tested (clean, older head)
+12-05 14:08:18 #28280: no report for head 518bdba028 that tested (clean, older head)
+12-05 14:08:19 #28279: no report for head be952110d5 that tested (clean)
+12-05 14:09:10 post: looked at 99, posted 0, off the queue without a post 4, need a look 95; 95 still queued
