@@ -1999,3 +1999,18 @@
 12-05 04:05:29 post: looked at 96, posted 0, off the queue without a post 0, need a look 96; 96 still queued
 12-05 04:35:26 post: looked at 96, posted 0, off the queue without a post 0, need a look 96; 96 still queued
 12-05 05:05:22 post: looked at 96, posted 0, off the queue without a post 0, need a look 96; 96 still queued
+12-05 05:53:19 #29087: no report for head 133e2a22cf that tested (conflict)
+12-05 05:53:20 #29056: no report for head 88bbb174c7 that tested (stale)
+12-05 05:53:21 #29043: no report for head 7aef92d6eb that tested (older head)
+12-05 05:53:21 #29040: no report for head fb874832c1 that tested (older head)
+12-05 05:53:22 #29030: closed, nothing posted
+12-05 05:53:22 #29026: closed, nothing posted
+12-05 05:53:27 #29021: posted https://github.com/boykopovar/AnyPS5/pull/29021#issuecomment-7432952730 (2 machine reports)
+12-05 05:53:53 #29020: no report for head 7fd08bcb5b that tested (clean, stale)
+12-05 05:54:03 #28666: no report for head 2214ecb333 that tested (older head)
+12-05 05:54:45 #27734: no report for head c418eca7ff that tested (older head, regression)
+12-05 05:55:28 #22697: we already posted a test report on it
+12-05 05:55:34 #18029: we already posted a test report on it
+12-05 05:55:35 #17943: we already posted a test report on it
+12-05 05:55:41 #12568: we already posted a test report on it
+12-05 05:55:47 post: looked at 112, posted 1, off the queue without a post 13, need a look 98; 98 still queued
