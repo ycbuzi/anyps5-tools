@@ -2093,3 +2093,10 @@
 12-05 11:26:06 post: looked at 113, posted 2, off the queue without a post 15, need a look 96; 96 still queued
 12-05 11:53:07 post: looked at 96, posted 0, off the queue without a post 0, need a look 96; 96 still queued
 12-05 12:08:42 post: looked at 96, posted 0, off the queue without a post 0, need a look 96; 96 still queued
+12-05 12:37:28 #29117: no report for head 0482b5226f that tested (older head, regression, stale)
+12-05 12:37:29 #29116: no report for head 207278da36 that tested (regression)
+12-05 12:37:30 #29098: no report for head 9aa984e5d7 that tested (regression)
+12-05 12:37:31 #29067: no report for head 1fd1b93cd4 that tested (regression, stale)
+12-05 12:37:32 #29066: no report for head af99386f6f that tested (regression)
+12-05 12:37:33 #29042: no report for head cd16c5b101 that tested (older head, regression)
+12-05 12:39:19 post: looked at 102, posted 0, off the queue without a post 6, need a look 96; 96 still queued
