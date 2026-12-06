@@ -2446,3 +2446,10 @@
 12-06 21:28:31 #23811: no report for head a94ab58e20 that tested (older head, regression)
 12-06 21:28:44 post: looked at 76, posted 0, off the queue without a post 1, need a look 75; 75 still queued
 12-06 21:38:19 post: looked at 75, posted 0, off the queue without a post 0, need a look 75; 75 still queued
+12-06 22:07:28 #29409: no report for head 1b859b55e3 that tested (regression)
+12-06 22:07:32 #29113: no report for head 46883492b6 that tested (regression, stale)
+12-06 22:07:35 #29072: no report for head ede5dce163 that tested (clean, older head)
+12-06 22:07:36 #29070: no report for head cce186294c that tested (clean, older head)
+12-06 22:07:36 #29069: no report for head d800b4d3b0 that tested (clean)
+12-06 22:07:37 #29067: no report for head b9ec6f1e00 that tested (older head, regression)
+12-06 22:08:48 post: looked at 81, posted 0, off the queue without a post 6, need a look 75; 75 still queued
