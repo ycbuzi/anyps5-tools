@@ -395,3 +395,5 @@
 12-06 01:34:04 run 47569300182 (success): 32 PR reports, mains ['windows-2022/full', 'windows-2025/full']
 12-06 01:34:05 ignoring run 47583592470: still queued after 12 h (GitHub never started it)
 12-06 01:34:31 queued 37 jobs and 6 lavapipe GPU jobs for 15845 18272 20130 20519 21776 23418 25483 26099 26100 27134 27712 28296 28325 28446 28682 29206 on main d89e8c4fb4
+12-06 02:58:15 run 47593772399 (failure): 5 PR reports, mains []
+12-06 02:58:17 not_vulkan.txt: +2
