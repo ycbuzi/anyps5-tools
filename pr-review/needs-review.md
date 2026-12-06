@@ -1,5 +1,6 @@
 # PR reports that need a look before posting
 
+- #29248 head 3c6e7a118c: gha-windows-2022-full.md: new guest_cpu_time_clocks; gha-windows-2025-full.md: new agc_driver_host_memory_split
 - #29225 head 753c4fd5ab: gha-windows-11-arm-relinker.md: new select_tests_FixtureBuildTests windows_sparse_load
 - #29223 head 3d9283f6c3: gha-windows-11-arm-relinker.md: new select_tests_FixtureBuildTests
 - #29221 head 0611a90c49: gha-windows-11-arm-relinker.md: new windows_sparse_load
