@@ -2419,3 +2419,9 @@
 12-06 19:09:22 #23242: posted https://github.com/boykopovar/AnyPS5/pull/23242#issuecomment-7463110336 (2 machine reports)
 12-06 19:09:51 #22841: posted https://github.com/boykopovar/AnyPS5/pull/22841#issuecomment-7463117825 (2 machine reports)
 12-06 19:10:35 post: looked at 92, posted 9, off the queue without a post 6, need a look 77; 77 still queued
+12-06 19:34:04 #29393: no report for head 4aa516f226 that tested (not tested: gate exit 2)
+12-06 19:34:08 #29120: no report for head 581b6e7e2e that tested (regression, stale)
+12-06 19:34:28 #28311: no report for head 835e96aa2f that tested (clean)
+12-06 19:34:28 #28279: no report for head efef29e583 that tested (clean, older head)
+12-06 19:35:03 #11630: no report for head a01cb48c7c that tested (older head)
+12-06 19:35:06 post: looked at 81, posted 0, off the queue without a post 5, need a look 76; 76 still queued
