@@ -2443,3 +2443,5 @@
 12-06 20:37:47 #28956: posted https://github.com/boykopovar/AnyPS5/pull/28956#issuecomment-7464520268 (2 machine reports)
 12-06 20:38:14 #28955: posted https://github.com/boykopovar/AnyPS5/pull/28955#issuecomment-7464526770 (2 machine reports)
 12-06 20:39:41 post: looked at 92, posted 7, off the queue without a post 9, need a look 76; 76 still queued
+12-06 21:28:31 #23811: no report for head a94ab58e20 that tested (older head, regression)
+12-06 21:28:44 post: looked at 76, posted 0, off the queue without a post 1, need a look 75; 75 still queued
