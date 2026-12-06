@@ -2278,3 +2278,12 @@
 12-06 05:18:43 post: looked at 92, posted 0, off the queue without a post 0, need a look 92; 92 still queued
 12-06 05:29:37 post: looked at 92, posted 0, off the queue without a post 0, need a look 92; 92 still queued
 12-06 05:59:49 post: looked at 92, posted 0, off the queue without a post 0, need a look 92; 92 still queued
+12-06 06:28:33 #29227: no report for head c3f095666f that tested (clean)
+12-06 06:28:36 #29102: no report for head 39a2460053 that tested (regression, stale)
+12-06 06:28:36 #29098: no report for head e609a277b0 that tested (regression, stale)
+12-06 06:28:36 #29097: no report for head f6118eaede that tested (regression)
+12-06 06:28:37 #29096: no report for head 7f0c0ec3e2 that tested (regression)
+12-06 06:28:42 #28973: closed, nothing posted
+12-06 06:28:44 #28939: closed, nothing posted
+12-06 06:28:53 #28492: no report for head dc3e2c826f that tested (older head, regression)
+12-06 06:29:48 post: looked at 97, posted 0, off the queue without a post 8, need a look 89; 89 still queued
