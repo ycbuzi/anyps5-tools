@@ -2360,3 +2360,25 @@
 12-06 14:00:27 #28363: closed, nothing posted
 12-06 14:01:12 post: looked at 88, posted 0, off the queue without a post 2, need a look 86; 86 still queued
 12-06 14:29:44 post: looked at 86, posted 0, off the queue without a post 0, need a look 86; 86 still queued
+12-06 15:58:10 #29288: posted https://github.com/boykopovar/AnyPS5/pull/29288#issuecomment-7460315207 (2 machine reports)
+12-06 15:58:35 #29263: no report for head aa1ec006a8 that tested (clean)
+12-06 15:58:47 #28943: no report for head 946d8a2e06 that tested (not tested: gate exit 2, older head)
+12-06 15:58:48 #28930: we already posted a test report on it
+12-06 15:58:52 #28639: closed, nothing posted
+12-06 15:59:07 #27236: posted https://github.com/boykopovar/AnyPS5/pull/27236#issuecomment-7460328769 (2 machine reports)
+12-06 15:59:48 #23242: no report for head 687eb13002 that tested (clean, older head)
+12-06 15:59:50 #22841: no report for head 1c486b62fe that tested (clean)
+12-06 15:59:54 #16427: we already posted a test report on it
+12-06 15:59:54 #16354: we already posted a test report on it
+12-06 15:59:56 #16214: posted https://github.com/boykopovar/AnyPS5/pull/16214#issuecomment-7460339975 (2 machine reports)
+12-06 16:00:21 #15973: no report for head e8be7be0f9 that tested (conflict)
+12-06 16:00:22 #15950: we already posted a test report on it
+12-06 16:00:23 #15555: no report for head 215d1820e3 that tested (conflict)
+12-06 16:00:26 #15488: posted https://github.com/boykopovar/AnyPS5/pull/15488#issuecomment-7460347194 (2 machine reports)
+12-06 16:00:54 #15295: posted https://github.com/boykopovar/AnyPS5/pull/15295#issuecomment-7460354154 (2 machine reports)
+12-06 16:01:19 #15040: no report for head e9b10a8e1d that tested (conflict)
+12-06 16:01:21 #14964: posted https://github.com/boykopovar/AnyPS5/pull/14964#issuecomment-7460360877 (2 machine reports)
+12-06 16:01:48 #14871: posted https://github.com/boykopovar/AnyPS5/pull/14871#issuecomment-7460367577 (2 machine reports)
+12-06 16:02:14 #14853: no report for head 3a4b5d8fde that tested (conflict)
+12-06 16:02:14 #14443: no report for head 98b7164b46 that tested (conflict)
+12-06 16:02:22 post: looked at 106, posted 7, off the queue without a post 14, need a look 85; 85 still queued
