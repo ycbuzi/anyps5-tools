@@ -2305,3 +2305,11 @@
 12-06 07:10:08 post: looked at 105, posted 9, off the queue without a post 6, need a look 90; 90 still queued
 12-06 07:29:44 post: looked at 90, posted 0, off the queue without a post 0, need a look 90; 90 still queued
 12-06 07:46:11 post: looked at 90, posted 0, off the queue without a post 0, need a look 90; 90 still queued
+12-06 08:14:54 #29107: no report for head ee6500cf6c that tested (not tested: gate exit 2)
+12-06 08:14:55 #29106: no report for head b16284c0eb that tested (not tested: gate exit 2)
+12-06 08:14:56 #29094: no report for head 1af7203d7f that tested (not tested: gate exit 2)
+12-06 08:15:03 #28980: no report for head bae27fd609 that tested (clean)
+12-06 08:15:04 #28970: no report for head 87568d7e34 that tested (clean)
+12-06 08:15:06 #28950: no report for head 44144ab7c6 that tested (clean, older head)
+12-06 08:15:39 #28098: no report for head 2fe26b47d1 that tested (older head)
+12-06 08:16:37 post: looked at 96, posted 0, off the queue without a post 7, need a look 89; 89 still queued
