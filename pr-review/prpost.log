@@ -2426,3 +2426,20 @@
 12-06 19:35:03 #11630: no report for head a01cb48c7c that tested (older head)
 12-06 19:35:06 post: looked at 81, posted 0, off the queue without a post 5, need a look 76; 76 still queued
 12-06 20:05:17 post: looked at 76, posted 0, off the queue without a post 0, need a look 76; 76 still queued
+12-06 20:35:25 #28986: no report for head b59e70ffb6 that tested (clean, stale)
+12-06 20:35:25 #28985: no report for head 81dd07369f that tested (clean, stale)
+12-06 20:35:28 #28984: posted https://github.com/boykopovar/AnyPS5/pull/28984#issuecomment-7464487210 (2 machine reports)
+12-06 20:35:53 #28983: no report for head 01504d952b that tested (clean, stale)
+12-06 20:35:54 #28975: no report for head c9ec550ac5 that tested (clean, stale)
+12-06 20:35:56 #28971: posted https://github.com/boykopovar/AnyPS5/pull/28971#issuecomment-7464494086 (2 machine reports)
+12-06 20:36:21 #28968: no report for head 4dcd97fb05 that tested (stale)
+12-06 20:36:22 #28965: no report for head 5fbae173c7 that tested (stale)
+12-06 20:36:24 #28964: posted https://github.com/boykopovar/AnyPS5/pull/28964#issuecomment-7464500770 (2 machine reports)
+12-06 20:36:50 #28963: no report for head 78298c4566 that tested (stale)
+12-06 20:36:51 #28962: posted https://github.com/boykopovar/AnyPS5/pull/28962#issuecomment-7464507119 (2 machine reports)
+12-06 20:37:17 #28960: no report for head 14868f06ca that tested (stale)
+12-06 20:37:18 #28959: no report for head 388a186c69 that tested (stale)
+12-06 20:37:21 #28957: posted https://github.com/boykopovar/AnyPS5/pull/28957#issuecomment-7464513799 (2 machine reports)
+12-06 20:37:47 #28956: posted https://github.com/boykopovar/AnyPS5/pull/28956#issuecomment-7464520268 (2 machine reports)
+12-06 20:38:14 #28955: posted https://github.com/boykopovar/AnyPS5/pull/28955#issuecomment-7464526770 (2 machine reports)
+12-06 20:39:41 post: looked at 92, posted 7, off the queue without a post 9, need a look 76; 76 still queued
