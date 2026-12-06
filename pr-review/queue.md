@@ -1,6 +1,6 @@
 # PR reports waiting for review
 
-Updated 2026-12-06 11:32
+Updated 2026-12-06 12:03
 
 - #7173: gha-linux-sandybridge, gha-linux-westmere, gha-windows-2022-full, gha-windows-2025-full -> /home/runner/work/anyps5-tools/anyps5-tools/work/reports/pr-review/7173
 - #7689: gha-windows-2022-full, gha-windows-2025-full -> /home/runner/work/anyps5-tools/anyps5-tools/work/reports/pr-review/7689
@@ -49,7 +49,6 @@ Updated 2026-12-06 11:32
 - #27383: gha-windows-2022-full, gha-windows-2025-full -> /home/runner/work/anyps5-tools/anyps5-tools/work/reports/pr-review/27383
 - #27384: gha-windows-2022-full, gha-windows-2025-full -> /home/runner/work/anyps5-tools/anyps5-tools/work/reports/pr-review/27384
 - #27430: gha-windows-2022-full, gha-windows-2025-full -> /home/runner/work/anyps5-tools/anyps5-tools/work/reports/pr-review/27430
-- #27988: gha-windows-2022-full, gha-windows-2025-full -> /home/runner/work/anyps5-tools/anyps5-tools/work/reports/pr-review/27988
 - #28001: gha-windows-2022-full, gha-windows-2025-full -> /home/runner/work/anyps5-tools/anyps5-tools/work/reports/pr-review/28001
 - #28006: gha-windows-2022-full, gha-windows-2025-full -> /home/runner/work/anyps5-tools/anyps5-tools/work/reports/pr-review/28006
 - #28043: gha-windows-2022-full, gha-windows-2025-full -> /home/runner/work/anyps5-tools/anyps5-tools/work/reports/pr-review/28043
