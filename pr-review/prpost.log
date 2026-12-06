@@ -2228,3 +2228,10 @@
 12-05 23:53:04 post: looked at 89, posted 0, off the queue without a post 0, need a look 89; 89 still queued
 12-06 00:21:48 post: looked at 89, posted 0, off the queue without a post 0, need a look 89; 89 still queued
 12-06 00:29:30 post: looked at 89, posted 0, off the queue without a post 0, need a look 89; 89 still queued
+12-06 00:58:08 #29202: no report for head 706e39acfd that tested (clean)
+12-06 00:58:08 #29188: no report for head f120f1e22b that tested (clean)
+12-06 00:58:09 #29186: no report for head d20791e46b that tested (clean)
+12-06 00:58:21 #28670: no report for head 54612330f4 that tested (regression)
+12-06 00:58:36 #28325: no report for head 3ab106c196 that tested (older head)
+12-06 00:58:53 #26691: no report for head d45203e3a8 that tested (not tested: gate exit 2, older head)
+12-06 00:59:20 post: looked at 94, posted 0, off the queue without a post 6, need a look 88; 88 still queued
