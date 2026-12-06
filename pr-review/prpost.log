@@ -2356,3 +2356,6 @@
 12-06 13:55:44 #28352: closed, nothing posted
 12-06 13:56:09 #20519: no report for head 633de5a134 that tested (older head, regression)
 12-06 13:56:18 post: looked at 105, posted 8, off the queue without a post 9, need a look 88; 88 still queued
+12-06 14:00:26 #28364: closed, nothing posted
+12-06 14:00:27 #28363: closed, nothing posted
+12-06 14:01:12 post: looked at 88, posted 0, off the queue without a post 2, need a look 86; 86 still queued
