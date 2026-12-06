@@ -2255,3 +2255,5 @@
 12-06 03:00:03 #20130: no report for head 2b0eefb783 that tested (not tested: gate exit 2, older head)
 12-06 03:00:07 #15845: no report for head eef132d406 that tested (not tested: gate exit 2)
 12-06 03:00:23 post: looked at 98, posted 0, off the queue without a post 5, need a look 93; 93 still queued
+12-06 03:28:19 #29083: no report for head 06b5bfd667 that tested (older head)
+12-06 03:29:29 post: looked at 93, posted 0, off the queue without a post 1, need a look 92; 92 still queued
