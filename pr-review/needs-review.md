@@ -23,6 +23,7 @@
 - #29025 head 067471194f: gha-windows-2022-full.md: new guest_cpu_time_clocks
 - #29022 head c6ae34882e: gha-windows-2022-full.md: new guest_cpu_time_clocks
 - #29018 head ee97a506df: gha-windows-2022-full.md: new guest_cpu_time_clocks
+- #28980 head bae27fd609: gha-windows-2025-full.md: new agc_driver_host_memory_split
 - #28973 head 9216509dd6: gha-windows-2025-full.md: new guest_timed_wait_cpu
 - #28952 head 79d49c26f6: gha-lavapipe-gpu.md: new none
 - #28945 head ceb0c556e7: gha-windows-2022-full.md: new guest_cpu_time_clocks
