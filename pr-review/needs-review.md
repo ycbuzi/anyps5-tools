@@ -1,6 +1,7 @@
 # PR reports that need a look before posting
 
 - #29210 head 91a6cc63c8: gha-windows-2022-full.md: new guest_sandbox_certificate_race
+- #29206 head 5100152e59: gha-windows-2022-full.md: new guest_cpu_time_clocks
 - #29201 head f087d5c5f1: gha-windows-2022-full.md: new conventions_ci_gate; gha-windows-2025-full.md: new conventions_ci_gate
 - #29165 head 581eaf447a: gha-windows-2022-full.md: new guest_freetype_outline_bitmap; gha-windows-2025-full.md: new guest_freetype_outline_bitmap
 - #29095 head 70f8d53e50: gha-windows-2025-full.md: new agc_driver_bindless_table agc_driver_texture_service agc_driver_texture_service_driver agc_driver_texture_service_one_dimensional_array agc_driver_texture_service_per_use_gain
@@ -182,6 +183,7 @@
 - #21247 head 1d90f938e0: gha-windows-2022-full.md: new guest_cpu_time_clocks
 - #21238 head f554482d90: gha-lavapipe-gpu.md: new none
 - #20855 head 10897cb59c: gha-windows-2025-full.md: new guest_icu_utf_conversions
+- #20519 head 9df6ebfdde: gha-lavapipe-gpu.md: new none
 - #20248 head 0f082a0b98: gha-windows-2022-full.md: new guest_cpu_time_clocks
 - #20126 head 422efbbb6a: gha-windows-2022-full.md: new guest_cpu_time_clocks
 - #20041 head 3f1bb663fa: gha-lavapipe-gpu.md: new none
