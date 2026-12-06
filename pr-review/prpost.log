@@ -2396,3 +2396,10 @@
 12-06 18:03:58 #29219: closed, nothing posted
 12-06 18:04:06 #28980: no report for head ef0b9ae8b4 that tested (clean, older head)
 12-06 18:05:04 post: looked at 84, posted 0, off the queue without a post 2, need a look 82; 82 still queued
+12-06 18:33:57 #29225: closed, nothing posted
+12-06 18:33:59 #29220: closed, nothing posted
+12-06 18:34:03 #29087: no report for head 84e62c6941 that tested (older head, regression)
+12-06 18:34:04 #29084: no report for head c49d32a217 that tested (older head, regression)
+12-06 18:34:05 #29076: no report for head ea7aba2663 that tested (older head, regression)
+12-06 18:34:05 #29067: no report for head b9ec6f1e00 that tested (older head, regression)
+12-06 18:35:12 post: looked at 82, posted 0, off the queue without a post 6, need a look 76; 76 still queued
