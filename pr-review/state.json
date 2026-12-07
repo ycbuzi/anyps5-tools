@@ -82,11 +82,6 @@
    "gha-windows-2025-full",
    "gha-windows-2022-full"
   ],
-  "26040": [
-   "gha-windows-2025-full",
-   "gha-windows-2022-full",
-   "gha-lavapipe-gpu"
-  ],
   "26084": [
    "gha-windows-2022-full",
    "gha-windows-2025-full"
@@ -110,12 +105,6 @@
   "26797": [
    "gha-windows-2022-full",
    "gha-windows-2025-full"
-  ],
-  "27013": [
-   "gha-linux-westmere",
-   "gha-linux-sandybridge",
-   "gha-windows-11-arm-relinker",
-   "gha-windows-2022-relinker"
   ],
   "27164": [
    "gha-windows-2025-full",
