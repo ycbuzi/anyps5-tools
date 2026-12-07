@@ -2666,3 +2666,20 @@
 12-07 19:09:31 post: looked at 69, posted 0, off the queue without a post 7, need a look 62; 62 still queued
 12-07 19:39:09 post: looked at 62, posted 0, off the queue without a post 0, need a look 62; 62 still queued
 12-07 20:09:17 post: looked at 62, posted 0, off the queue without a post 0, need a look 62; 62 still queued
+12-07 20:54:49 #29596: posted https://github.com/boykopovar/AnyPS5/pull/29596#issuecomment-7495832091 (2 machine reports)
+12-07 20:55:15 #29595: no report for head 7ce528d9b8 that tested (stale)
+12-07 20:55:17 #29572: posted https://github.com/boykopovar/AnyPS5/pull/29572#issuecomment-7495843444 (2 machine reports)
+12-07 20:55:44 #29551: posted https://github.com/boykopovar/AnyPS5/pull/29551#issuecomment-7495855157 (2 machine reports)
+12-07 20:56:11 #29550: posted https://github.com/boykopovar/AnyPS5/pull/29550#issuecomment-7495866200 (2 machine reports)
+12-07 20:56:36 #29549: closed, nothing posted
+12-07 20:56:39 #29546: posted https://github.com/boykopovar/AnyPS5/pull/29546#issuecomment-7495877839 (2 machine reports)
+12-07 20:57:07 #29469: posted https://github.com/boykopovar/AnyPS5/pull/29469#issuecomment-7495889709 (2 machine reports)
+12-07 20:57:35 #29039: no report for head 21bd2a616e that tested (older head)
+12-07 20:57:35 #28952: no report for head 2202b697f5 that tested (older head, regression)
+12-07 20:57:58 #25489: we already posted a test report on it
+12-07 20:58:05 #22328: posted https://github.com/boykopovar/AnyPS5/pull/22328#issuecomment-7495913874 (2 machine reports)
+12-07 20:58:36 #16260: we already posted a test report on it
+12-07 20:58:39 #14853: posted https://github.com/boykopovar/AnyPS5/pull/14853#issuecomment-7495927682 (2 machine reports)
+12-07 20:59:06 #11176: closed, nothing posted
+12-07 20:59:06 #10743: no report for head 5bb4f9f738 that tested (conflict)
+12-07 20:59:09 post: looked at 77, posted 8, off the queue without a post 8, need a look 61; 61 still queued

@@ -1,5 +1,7 @@
 # PR reports that need a look before posting
 
+- #29597 head e1f0f56dd8: gha-windows-2025-full.md: new agc_pipeline_cache_mapped_stress
+- #29566 head f371cf9256: gha-windows-2022-full.md: new guest_copy_out_arena_windows guest_http2_guest_pointers guest_np_common_state_predicates; gha-windows-2025-full.md: new guest_copy_out_arena_windows guest_http2_guest_pointers guest_np_common_state_predicates
 - #29548 head e77fa0404e: gha-linux-sandybridge.md: new reloc_table_bounds; gha-linux-westmere.md: new reloc_table_bounds; gha-windows-11-arm-relinker.md: new reloc_table_bounds; gha-windows-2022-relinker.md: new reloc_table_bounds
 - #29520 head 9c7007911c: gha-lavapipe-gpu.md: new none
 - #29483 head 55efe43cc6: gha-lavapipe-gpu.md: new none

@@ -1,7 +1,7 @@
 # #25489 on windows-2022 (full build), GitHub-hosted runner in the fork
-run: https://github.com/ycbuzi/AnyPS5/actions/runs/47468427417
-head 6b4cb562e3 merged into main 0da1e9d48b as 061c71129c; runner win22 20261129.381.1; WinLibs GCC 15.2.0
-build rc 0 in 1495s, failed targets 0; run 1: 99% tests passed, 3 tests failed out of 7669; run 2: 99% tests passed, 2 tests failed out of 7669
-failing on main too: video_out_host_fullscreen_failed_create video_out_host_fullscreen_window
+run: https://github.com/ycbuzi/AnyPS5/actions/runs/47848930759
+head 505093611e merged into main 31a0bcaeac as 059e4bf03c; runner win22 20261129.381.1; WinLibs GCC 15.2.0
+build rc 0 in 2950s, failed targets 0; run 1: 100% tests passed, 0 tests failed out of 8140; run 2: 99% tests passed, 1 tests failed out of 8140
+failing on main too: none
 new failures: none
-failed in one of the two runs only (not counted): guest_kernel_sys_ksem
+failed in one of the two runs only (not counted): agc_pipeline_cache_mapped_stress
