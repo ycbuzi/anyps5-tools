@@ -2519,3 +2519,6 @@
 12-07 05:54:15 #25978: no report for head 544281cc79 that tested (clean, stale)
 12-07 05:54:26 #20518: no report for head 30c4389fb7 that tested (older head, regression)
 12-07 05:54:37 post: looked at 68, posted 0, off the queue without a post 4, need a look 64; 64 still queued
+12-07 06:22:41 #29248: no report for head 196d876d9a that tested (older head)
+12-07 06:23:23 #24402: no report for head 2e65f934ae that tested (older head)
+12-07 06:23:38 post: looked at 64, posted 0, off the queue without a post 2, need a look 62; 62 still queued
