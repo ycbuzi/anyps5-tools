@@ -2485,3 +2485,11 @@
 12-07 01:19:13 post: looked at 67, posted 0, off the queue without a post 2, need a look 65; 65 still queued
 12-07 01:29:16 post: looked at 65, posted 0, off the queue without a post 0, need a look 65; 65 still queued
 12-07 01:59:07 post: looked at 65, posted 0, off the queue without a post 0, need a look 65; 65 still queued
+12-07 02:28:28 #29118: no report for head 5f8d8e2819 that tested (clean, stale)
+12-07 02:28:29 #29101: no report for head 66a6900e6c that tested (clean, conflict)
+12-07 02:28:29 #29087: no report for head 1e2b9e203f that tested (clean, older head)
+12-07 02:28:30 #29084: no report for head cc581a8610 that tested (clean, older head)
+12-07 02:28:30 #29076: no report for head d615ca9653 that tested (clean, older head)
+12-07 02:29:09 #22891: no report for head 7cef104f51 that tested (older head)
+12-07 02:29:12 #19852: no report for head 62f8860b87 that tested (clean, stale)
+12-07 02:29:20 post: looked at 71, posted 0, off the queue without a post 7, need a look 64; 64 still queued
