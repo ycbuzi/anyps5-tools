@@ -2564,3 +2564,10 @@
 12-07 10:03:01 post: looked at 77, posted 6, off the queue without a post 6, need a look 65; 65 still queued
 12-07 10:19:59 post: looked at 65, posted 0, off the queue without a post 0, need a look 65; 65 still queued
 12-07 10:44:17 post: looked at 65, posted 0, off the queue without a post 0, need a look 65; 65 still queued
+12-07 11:11:52 #29524: no report for head c274a304da that tested (clean)
+12-07 11:11:53 #29522: no report for head 3db00dd89a that tested (clean)
+12-07 11:11:54 #29520: no report for head 9c7007911c that tested (regression)
+12-07 11:11:55 #29510: no report for head c07af0f98e that tested (not tested: gate exit 2)
+12-07 11:12:40 #23596: no report for head 8e52054524 that tested (clean)
+12-07 11:12:42 #22424: no report for head c98ab946f3 that tested (clean)
+12-07 11:12:56 post: looked at 71, posted 0, off the queue without a post 6, need a look 65; 65 still queued
