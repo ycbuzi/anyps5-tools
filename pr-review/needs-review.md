@@ -10,6 +10,7 @@
 - #29206 head 5100152e59: gha-windows-2022-full.md: new guest_cpu_time_clocks
 - #29201 head f087d5c5f1: gha-windows-2022-full.md: new conventions_ci_gate; gha-windows-2025-full.md: new conventions_ci_gate
 - #29165 head 581eaf447a: gha-windows-2022-full.md: new guest_freetype_outline_bitmap; gha-windows-2025-full.md: new guest_freetype_outline_bitmap
+- #29120 head 581b6e7e2e: gha-lavapipe-gpu.md: new none
 - #29102 head 39a2460053: gha-lavapipe-gpu.md: new none
 - #29097 head f6118eaede: gha-lavapipe-gpu.md: new none
 - #29096 head 7f0c0ec3e2: gha-lavapipe-gpu.md: new none

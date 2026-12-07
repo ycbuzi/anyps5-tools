@@ -2458,3 +2458,24 @@
 12-06 22:37:46 #28321: no report for head 5256f13faa that tested (older head)
 12-06 22:38:25 post: looked at 75, posted 0, off the queue without a post 3, need a look 72; 72 still queued
 12-06 23:08:21 post: looked at 72, posted 0, off the queue without a post 0, need a look 72; 72 still queued
+12-07 00:08:17 #29393: no report for head cb260995d8 that tested (not tested: gate exit 2, older head)
+12-07 00:08:18 #29392: closed, nothing posted
+12-07 00:08:21 #29371: posted https://github.com/boykopovar/AnyPS5/pull/29371#issuecomment-7467625945 (2 machine reports)
+12-07 00:08:46 #29356: closed, nothing posted
+12-07 00:08:49 #29354: posted https://github.com/boykopovar/AnyPS5/pull/29354#issuecomment-7467633449 (2 machine reports)
+12-07 00:09:17 #29341: posted https://github.com/boykopovar/AnyPS5/pull/29341#issuecomment-7467641087 (2 machine reports)
+12-07 00:09:42 #29339: closed, nothing posted
+12-07 00:09:43 #29270: no report for head ec03e2c3ac that tested (older head)
+12-07 00:09:46 #29221: closed, nothing posted
+12-07 00:09:49 #29099: no report for head 0e946a3563 that tested (older head)
+12-07 00:09:50 #29097: no report for head 793104bacc that tested (older head, regression)
+12-07 00:09:51 #29096: no report for head 4abdb07a96 that tested (older head, regression)
+12-07 00:09:57 #28881: closed, nothing posted
+12-07 00:09:58 #28772: closed, nothing posted
+12-07 00:10:16 #28311: posted https://github.com/boykopovar/AnyPS5/pull/28311#issuecomment-7467657447 (2 machine reports)
+12-07 00:10:42 #28279: we already posted a test report on it
+12-07 00:10:48 #28182: posted https://github.com/boykopovar/AnyPS5/pull/28182#issuecomment-7467666798 (2 machine reports)
+12-07 00:11:36 #25483: we already posted a test report on it
+12-07 00:11:42 #24572: no report for head 8b386741cb that tested (clean, older head)
+12-07 00:11:45 #23861: no report for head 009939ac94 that tested (stale)
+12-07 00:12:02 post: looked at 87, posted 5, off the queue without a post 15, need a look 67; 67 still queued
