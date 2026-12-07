@@ -1,4 +1,7 @@
 # #29118 on windows-2022 (full build), GitHub-hosted runner in the fork
-run: https://github.com/ycbuzi/AnyPS5/actions/runs/47523352264
-head 332799a0c5 merged into main 39c6857a2c as ; runner win22 20261129.381.1; WinLibs GCC 14.2.0
-not tested: stale (stale = PR has newer commits; conflict = does not merge into main; configure-failed = see run; emulator-not-trapping / emulator-not-applied = the QEMU lane could not prove the CPU model)
+run: https://github.com/ycbuzi/AnyPS5/actions/runs/47720378607
+head 5f8d8e2819 merged into main 83a772b4df as e30758dd8b; runner win22 20261129.381.1; WinLibs GCC 15.2.0
+build rc 0 in 4173s, failed targets 0; run 1: 99% tests passed, 1 tests failed out of 8091; run 2: 100% tests passed, 0 tests failed out of 8091
+failing on main too: none
+new failures: none
+failed in one of the two runs only (not counted): guest_kernel_sys_ksem

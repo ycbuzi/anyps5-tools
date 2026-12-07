@@ -439,3 +439,6 @@
 12-07 03:28:39 ignoring run 47720378607: still queued after 12 h (GitHub never started it)
 12-07 03:29:04 queued 34 jobs and 6 lavapipe GPU jobs for 16831 18468 20518 22479 25978 27698 28955 29015 29038 29039 29111 29121 29123 29200 29274 29442 on main f13d9677ac
 12-07 05:53:38 run 47742692470 (failure): 4 PR reports, mains []
+12-07 07:23:53 run 47720378607 (failure): 32 PR reports, mains ['windows-2022/full', 'windows-2025/full']
+12-07 07:23:53 ignoring run 47742692472: still queued after 12 h (GitHub never started it)
+12-07 07:24:16 queued 36 jobs and 6 lavapipe GPU jobs for 18241 24648 24704 28647 29318 29452 29464 29470 29472 29480 29482 29483 29485 29486 29487 29488 on main eec029f204

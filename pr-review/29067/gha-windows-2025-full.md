@@ -1,4 +1,6 @@
 # #29067 on windows-2025 (full build), GitHub-hosted runner in the fork
-run: https://github.com/ycbuzi/AnyPS5/actions/runs/47698567655
-head b9ec6f1e00 merged into main 2c85c0108d as ; runner win25-vs2026 20261129.326.1; WinLibs GCC 15.2.0
-not tested: stale (stale = PR has newer commits; conflict = does not merge into main; configure-failed = see run; emulator-not-trapping / emulator-not-applied = the QEMU lane could not prove the CPU model)
+run: https://github.com/ycbuzi/AnyPS5/actions/runs/47720378607
+head a290feecf6 merged into main 83a772b4df as 7bd19598a9; runner win25-vs2026 20261129.326.1; WinLibs GCC 15.2.0
+build rc 0 in 5626s, failed targets 0; run 1: 100% tests passed, 0 tests failed out of 8089; run 2: 99% tests passed, 1 tests failed out of 8089
+failing on main too: agc_pipeline_cache_mapped_stress
+new failures: none

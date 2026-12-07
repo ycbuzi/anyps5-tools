@@ -1,7 +1,7 @@
 # #29066 on windows-2022 (full build), GitHub-hosted runner in the fork
-run: https://github.com/ycbuzi/AnyPS5/actions/runs/47698567655
-head b5b6725b86 merged into main 2c85c0108d as c1556a2e27; runner win22 20261129.381.1; WinLibs GCC 15.2.0
-build rc 0 in 1581s, failed targets 0; run 1: 99% tests passed, 1 tests failed out of 8064; run 2: 100% tests passed, 0 tests failed out of 8064
+run: https://github.com/ycbuzi/AnyPS5/actions/runs/47720378607
+head 57169df9c6 merged into main 83a772b4df as ad0d480bef; runner win22 20261129.381.1; WinLibs GCC 15.2.0
+build rc 0 in 4793s, failed targets 0; run 1: 100% tests passed, 0 tests failed out of 8089; run 2: 99% tests passed, 2 tests failed out of 8089
 failing on main too: none
 new failures: none
-failed in one of the two runs only (not counted): guest_kernel_sys_ksem
+failed in one of the two runs only (not counted): guest_kqueue guest_sandbox_certificate_race

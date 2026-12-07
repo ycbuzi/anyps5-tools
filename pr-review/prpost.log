@@ -2523,3 +2523,20 @@
 12-07 06:23:23 #24402: no report for head 2e65f934ae that tested (older head)
 12-07 06:23:38 post: looked at 64, posted 0, off the queue without a post 2, need a look 62; 62 still queued
 12-07 06:53:47 post: looked at 62, posted 0, off the queue without a post 0, need a look 62; 62 still queued
+12-07 07:24:19 #29445: posted https://github.com/boykopovar/AnyPS5/pull/29445#issuecomment-7474940819 (2 machine reports)
+12-07 07:24:46 #29444: posted https://github.com/boykopovar/AnyPS5/pull/29444#issuecomment-7474949282 (2 machine reports)
+12-07 07:25:13 #29369: no report for head cc98e14ed2 that tested (stale)
+12-07 07:25:14 #29227: we already posted a test report on it
+12-07 07:25:17 #29118: posted https://github.com/boykopovar/AnyPS5/pull/29118#issuecomment-7474958816 (2 machine reports)
+12-07 07:25:43 #29110: no report for head 51d66dba4a that tested (regression, stale)
+12-07 07:25:43 #29101: no report for head 3a1eb89d9f that tested (clean, older head)
+12-07 07:25:45 #29087: posted https://github.com/boykopovar/AnyPS5/pull/29087#issuecomment-7474967846 (2 machine reports)
+12-07 07:26:12 #29084: posted https://github.com/boykopovar/AnyPS5/pull/29084#issuecomment-7474976308 (2 machine reports)
+12-07 07:26:39 #29076: posted https://github.com/boykopovar/AnyPS5/pull/29076#issuecomment-7474984992 (2 machine reports)
+12-07 07:27:06 #29067: posted https://github.com/boykopovar/AnyPS5/pull/29067#issuecomment-7474993617 (2 machine reports)
+12-07 07:27:34 #29066: posted https://github.com/boykopovar/AnyPS5/pull/29066#issuecomment-7475002562 (2 machine reports)
+12-07 07:28:01 #29042: posted https://github.com/boykopovar/AnyPS5/pull/29042#issuecomment-7475011301 (2 machine reports)
+12-07 07:28:45 #27973: no report for head 4983b11227 that tested (stale)
+12-07 07:29:10 #22690: we already posted a test report on it
+12-07 07:29:15 #19852: posted https://github.com/boykopovar/AnyPS5/pull/19852#issuecomment-7475035550 (2 machine reports)
+12-07 07:29:49 post: looked at 78, posted 10, off the queue without a post 6, need a look 62; 62 still queued
