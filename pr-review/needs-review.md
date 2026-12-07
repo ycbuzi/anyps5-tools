@@ -1,5 +1,6 @@
 # PR reports that need a look before posting
 
+- #29520 head 9c7007911c: gha-lavapipe-gpu.md: new none
 - #29483 head 55efe43cc6: gha-lavapipe-gpu.md: new none
 - #29409 head 1b859b55e3: gha-lavapipe-gpu.md: new none
 - #29248 head 3c6e7a118c: gha-windows-2022-full.md: new guest_cpu_time_clocks; gha-windows-2025-full.md: new agc_driver_host_memory_split

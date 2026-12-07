@@ -1,6 +1,6 @@
 # #29487 on windows-2022 (full build), GitHub-hosted runner in the fork
-run: https://github.com/ycbuzi/AnyPS5/actions/runs/47771503522
-head 960d8927c7 merged into main eec029f204 as 54ff20fd9f; runner win22 20261129.381.1; WinLibs GCC 15.2.0
-build rc 0 in 1034s, failed targets 0; run 1: 100% tests passed, 0 tests failed out of 8107; run 2: 100% tests passed, 0 tests failed out of 8107
-failing on main too: none
+run: https://github.com/ycbuzi/AnyPS5/actions/runs/47795452199
+head 960d8927c7 merged into main 75af31a6f8 as 2ba1c71705; runner win22 20261129.381.1; WinLibs GCC 15.2.0
+build rc 0 in 1464s, failed targets 0; run 1: 99% tests passed, 1 tests failed out of 8115; run 2: 100% tests passed, 0 tests failed out of 8115
+failing on main too: guest_kernel_sys_ksem
 new failures: none
