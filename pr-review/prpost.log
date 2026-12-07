@@ -2594,3 +2594,8 @@
 12-07 12:56:39 #29200: no report for head 2aae025239 that tested (older head, regression)
 12-07 12:57:36 #23953: no report for head aafae5ed00 that tested (older head)
 12-07 12:57:55 post: looked at 66, posted 0, off the queue without a post 2, need a look 63; 64 still queued
+12-07 13:27:47 #29581: no report for head a70e0882d3 that tested (clean)
+12-07 13:27:48 #29486: waiting for its lavapipe GPU report
+12-07 13:27:55 #28765: no report for head ed4d66e142 that tested (regression)
+12-07 13:28:29 #21924: no report for head e0ee56ece6 that tested (clean)
+12-07 13:28:43 post: looked at 67, posted 0, off the queue without a post 3, need a look 63; 64 still queued
