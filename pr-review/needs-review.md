@@ -1,5 +1,6 @@
 # PR reports that need a look before posting
 
+- #29548 head e77fa0404e: gha-linux-sandybridge.md: new reloc_table_bounds; gha-linux-westmere.md: new reloc_table_bounds; gha-windows-11-arm-relinker.md: new reloc_table_bounds; gha-windows-2022-relinker.md: new reloc_table_bounds
 - #29520 head 9c7007911c: gha-lavapipe-gpu.md: new none
 - #29483 head 55efe43cc6: gha-lavapipe-gpu.md: new none
 - #29409 head 1b859b55e3: gha-lavapipe-gpu.md: new none
@@ -43,6 +44,7 @@
 - #28817 head d0fc267ef6: gha-lavapipe-gpu.md: new none
 - #28794 head e6ea97f6ef: gha-lavapipe-gpu.md: new none
 - #28772 head 3346c9dd26: gha-windows-11-arm-relinker.md: new build_changed_guest_tests
+- #28765 head ed4d66e142: gha-lavapipe-gpu.md: new none
 - #28748 head fb9e1f8567: gha-windows-2022-full.md: new guest_icu_right_to_left_data, build failed; gha-windows-2025-full.md: new guest_icu_right_to_left_data, build failed
 - #28744 head 2a896f98a9: gha-windows-2022-full.md: new guest_cpu_time_clocks
 - #28702 head 54da838f90: gha-lavapipe-gpu.md: new none
