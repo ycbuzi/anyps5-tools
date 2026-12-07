@@ -2590,3 +2590,7 @@
 12-07 12:20:26 post: looked at 81, posted 12, off the queue without a post 3, need a look 65; 66 still queued
 12-07 12:44:01 #29486: waiting for its lavapipe GPU report
 12-07 12:45:31 post: looked at 66, posted 0, off the queue without a post 0, need a look 65; 66 still queued
+12-07 12:56:35 #29486: waiting for its lavapipe GPU report
+12-07 12:56:39 #29200: no report for head 2aae025239 that tested (older head, regression)
+12-07 12:57:36 #23953: no report for head aafae5ed00 that tested (older head)
+12-07 12:57:55 post: looked at 66, posted 0, off the queue without a post 2, need a look 63; 64 still queued
