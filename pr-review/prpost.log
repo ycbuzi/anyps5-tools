@@ -2480,3 +2480,6 @@
 12-07 00:11:45 #23861: no report for head 009939ac94 that tested (stale)
 12-07 00:12:02 post: looked at 87, posted 5, off the queue without a post 15, need a look 67; 67 still queued
 12-07 00:23:23 post: looked at 67, posted 0, off the queue without a post 0, need a look 67; 67 still queued
+12-07 01:18:14 #29120: no report for head 304c829048 that tested (older head, regression)
+12-07 01:18:28 #28350: no report for head 5b73461f6d that tested (older head)
+12-07 01:19:13 post: looked at 67, posted 0, off the queue without a post 2, need a look 65; 65 still queued

@@ -194,10 +194,6 @@
    "gha-windows-2022-full",
    "gha-windows-2025-full"
   ],
-  "28350": [
-   "gha-windows-2025-full",
-   "gha-windows-2022-full"
-  ],
   "28385": [
    "gha-windows-2022-full",
    "gha-windows-2025-full"
@@ -245,10 +241,6 @@
    "gha-windows-2025-full"
   ],
   "29018": [
-   "gha-windows-2022-full",
-   "gha-windows-2025-full"
-  ],
-  "29120": [
    "gha-windows-2022-full",
    "gha-windows-2025-full"
   ],
