@@ -10,6 +10,7 @@
 - #29210 head 91a6cc63c8: gha-windows-2022-full.md: new guest_sandbox_certificate_race
 - #29206 head 5100152e59: gha-windows-2022-full.md: new guest_cpu_time_clocks
 - #29201 head f087d5c5f1: gha-windows-2022-full.md: new conventions_ci_gate; gha-windows-2025-full.md: new conventions_ci_gate
+- #29200 head db6c922c85: gha-lavapipe-gpu.md: new none
 - #29165 head 581eaf447a: gha-windows-2022-full.md: new guest_freetype_outline_bitmap; gha-windows-2025-full.md: new guest_freetype_outline_bitmap
 - #29120 head 581b6e7e2e: gha-lavapipe-gpu.md: new none
 - #29102 head 39a2460053: gha-lavapipe-gpu.md: new none
@@ -23,6 +24,7 @@
 - #29076 head 117cd7e6f3: gha-windows-2025-full.md: new agc_driver_bindless_table agc_driver_texture_service agc_driver_texture_service_backing agc_driver_texture_service_driver agc_driver_texture_service_one_dimensional_array agc_driver_texture_service_per_use_gain
 - #29067 head 755756c49c: gha-windows-2025-full.md: new agc_driver_bindless_table agc_driver_texture_service agc_driver_texture_service_driver agc_driver_texture_service_one_dimensional_array agc_driver_texture_service_per_use_gain
 - #29042 head cd16c5b101: gha-windows-2025-full.md: new agc_driver_bindless_table agc_driver_texture_service agc_driver_texture_service_driver agc_driver_texture_service_one_dimensional_array agc_driver_texture_service_per_use_gain
+- #29039 head b20e11d43d: gha-windows-2022-full.md: new none; gha-windows-2025-full.md: new none
 - #29025 head 067471194f: gha-windows-2022-full.md: new guest_cpu_time_clocks
 - #29022 head c6ae34882e: gha-windows-2022-full.md: new guest_cpu_time_clocks
 - #29018 head ee97a506df: gha-windows-2022-full.md: new guest_cpu_time_clocks
@@ -196,10 +198,12 @@
 - #21238 head f554482d90: gha-lavapipe-gpu.md: new none
 - #20855 head 10897cb59c: gha-windows-2025-full.md: new guest_icu_utf_conversions
 - #20519 head 9df6ebfdde: gha-lavapipe-gpu.md: new none
+- #20518 head 30c4389fb7: gha-lavapipe-gpu.md: new none
 - #20248 head 0f082a0b98: gha-windows-2022-full.md: new guest_cpu_time_clocks
 - #20126 head 422efbbb6a: gha-windows-2022-full.md: new guest_cpu_time_clocks
 - #20041 head 3f1bb663fa: gha-lavapipe-gpu.md: new none
 - #19710 head 643efc656d: gha-windows-2022-full.md: new guest_cpu_time_clocks
+- #18468 head 2d43c4ca7f: gha-windows-2025-full.md: new none
 - #18414 head e70e5a3f21: gha-windows-2022-full.md: new guest_cpu_time_clocks
 - #18082 head 44b7839625: gha-lavapipe-gpu.md: new none
 - #17022 head 38140f23f6: gha-lavapipe-gpu.md: new none
