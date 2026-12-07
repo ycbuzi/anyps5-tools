@@ -2571,3 +2571,20 @@
 12-07 11:12:40 #23596: no report for head 8e52054524 that tested (clean)
 12-07 11:12:42 #22424: no report for head c98ab946f3 that tested (clean)
 12-07 11:12:56 post: looked at 71, posted 0, off the queue without a post 6, need a look 65; 65 still queued
+12-07 12:13:46 #29488: posted https://github.com/boykopovar/AnyPS5/pull/29488#issuecomment-7481660339 (2 machine reports)
+12-07 12:14:13 #29487: posted https://github.com/boykopovar/AnyPS5/pull/29487#issuecomment-7481671535 (2 machine reports)
+12-07 12:14:39 #29486: waiting for its lavapipe GPU report
+12-07 12:14:41 #29485: posted https://github.com/boykopovar/AnyPS5/pull/29485#issuecomment-7481682850 (2 machine reports)
+12-07 12:15:10 #29482: posted https://github.com/boykopovar/AnyPS5/pull/29482#issuecomment-7481694588 (2 machine reports)
+12-07 12:15:37 #29480: posted https://github.com/boykopovar/AnyPS5/pull/29480#issuecomment-7481705992 (2 machine reports)
+12-07 12:16:05 #29472: posted https://github.com/boykopovar/AnyPS5/pull/29472#issuecomment-7481717457 (1 machine reports)
+12-07 12:16:32 #29470: posted https://github.com/boykopovar/AnyPS5/pull/29470#issuecomment-7481728616 (2 machine reports)
+12-07 12:16:58 #29464: no report for head dfb1a9e9f9 that tested (older head, regression)
+12-07 12:17:00 #29452: posted https://github.com/boykopovar/AnyPS5/pull/29452#issuecomment-7481740419 (2 machine reports)
+12-07 12:17:29 #29318: posted https://github.com/boykopovar/AnyPS5/pull/29318#issuecomment-7481752169 (2 machine reports)
+12-07 12:18:02 #28915: no report for head 1c081a350a that tested (older head)
+12-07 12:18:03 #28647: we already posted a test report on it
+12-07 12:18:45 #24704: posted https://github.com/boykopovar/AnyPS5/pull/24704#issuecomment-7481784057 (2 machine reports)
+12-07 12:19:13 #24648: posted https://github.com/boykopovar/AnyPS5/pull/24648#issuecomment-7481795622 (2 machine reports)
+12-07 12:19:50 #18241: posted https://github.com/boykopovar/AnyPS5/pull/18241#issuecomment-7481811711 (2 machine reports)
+12-07 12:20:26 post: looked at 81, posted 12, off the queue without a post 3, need a look 65; 66 still queued
