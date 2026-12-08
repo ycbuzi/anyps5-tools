@@ -2720,3 +2720,21 @@
 12-08 00:25:10 post: looked at 62, posted 0, off the queue without a post 5, need a look 57; 57 still queued
 12-08 00:55:03 post: looked at 57, posted 0, off the queue without a post 0, need a look 57; 57 still queued
 12-08 01:25:02 post: looked at 57, posted 0, off the queue without a post 0, need a look 57; 57 still queued
+12-08 02:03:19 #29602: posted https://github.com/boykopovar/AnyPS5/pull/29602#issuecomment-7502782820 (2 machine reports)
+12-08 02:03:46 #29601: posted https://github.com/boykopovar/AnyPS5/pull/29601#issuecomment-7502793947 (2 machine reports)
+12-08 02:04:14 #29600: posted https://github.com/boykopovar/AnyPS5/pull/29600#issuecomment-7502805212 (2 machine reports)
+12-08 02:04:41 #29599: posted https://github.com/boykopovar/AnyPS5/pull/29599#issuecomment-7502816322 (2 machine reports)
+12-08 02:05:09 #29598: posted https://github.com/boykopovar/AnyPS5/pull/29598#issuecomment-7502827525 (2 machine reports)
+12-08 02:05:36 #29595: no report for head 8f9cd1c410 that tested (older head)
+12-08 02:05:38 #29593: posted https://github.com/boykopovar/AnyPS5/pull/29593#issuecomment-7502839931 (2 machine reports)
+12-08 02:06:07 #29558: posted https://github.com/boykopovar/AnyPS5/pull/29558#issuecomment-7502852141 (2 machine reports)
+12-08 02:06:34 #29442: we already posted a test report on it
+12-08 02:06:40 #29190: posted https://github.com/boykopovar/AnyPS5/pull/29190#issuecomment-7502866440 (2 machine reports)
+12-08 02:07:06 #29069: no report for head c994262e30 that tested (clean, older head)
+12-08 02:07:07 #28964: we already posted a test report on it
+12-08 02:07:09 #28962: we already posted a test report on it
+12-08 02:07:11 #28952: posted https://github.com/boykopovar/AnyPS5/pull/28952#issuecomment-7502880012 (2 machine reports)
+12-08 02:08:10 #26365: closed, nothing posted
+12-08 02:08:16 #25574: we already posted a test report on it
+12-08 02:08:27 #22251: we already posted a test report on it
+12-08 02:08:47 post: looked at 73, posted 9, off the queue without a post 8, need a look 56; 56 still queued
