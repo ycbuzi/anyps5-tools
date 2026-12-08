@@ -2740,3 +2740,6 @@
 12-08 02:08:47 post: looked at 73, posted 9, off the queue without a post 8, need a look 56; 56 still queued
 12-08 02:31:56 post: looked at 56, posted 0, off the queue without a post 0, need a look 56; 56 still queued
 12-08 02:55:19 post: looked at 56, posted 0, off the queue without a post 0, need a look 56; 56 still queued
+12-08 03:24:32 #28659: no report for head 06747e4e43 that tested (clean, older head)
+12-08 03:25:11 #10743: no report for head c7ff7c0b7e that tested (clean, conflict)
+12-08 03:25:15 post: looked at 58, posted 0, off the queue without a post 2, need a look 56; 56 still queued
