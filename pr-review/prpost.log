@@ -2899,3 +2899,11 @@
 12-08 19:48:15 post: looked at 57, posted 0, off the queue without a post 1, need a look 55; 56 still queued
 12-08 20:17:23 #29595: waiting for its lavapipe GPU report
 12-08 20:18:22 post: looked at 56, posted 0, off the queue without a post 0, need a look 55; 56 still queued
+12-08 20:47:20 #29599: no report for head 114085eef0 that tested (clean, older head)
+12-08 20:47:22 #29595: waiting for its lavapipe GPU report
+12-08 20:47:27 #29095: no report for head ea81eec822 that tested (clean, older head)
+12-08 20:47:27 #29089: no report for head e71ce02c31 that tested (clean, stale)
+12-08 20:47:28 #29087: no report for head 8a85380e0d that tested (clean, older head)
+12-08 20:47:48 #24704: no report for head 3f942cfbba that tested (clean, older head)
+12-08 20:47:56 #19101: no report for head 6fd47e5191 that tested (regression)
+12-08 20:48:02 post: looked at 62, posted 0, off the queue without a post 6, need a look 55; 56 still queued
