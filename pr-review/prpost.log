@@ -2864,3 +2864,5 @@
 12-08 17:15:36 #29595: waiting for its lavapipe GPU report
 12-08 17:15:43 #28765: no report for head b03b892053 that tested (older head, regression)
 12-08 17:16:33 post: looked at 57, posted 0, off the queue without a post 1, need a look 55; 56 still queued
+12-08 17:17:07 #29595: waiting for its lavapipe GPU report
+12-08 17:18:06 post: looked at 56, posted 0, off the queue without a post 0, need a look 55; 56 still queued
