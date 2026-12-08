@@ -2757,3 +2757,6 @@
 12-08 04:12:27 #27670: no report for head 8aac6723a6 that tested (clean, conflict)
 12-08 04:12:36 #27178: posted https://github.com/boykopovar/AnyPS5/pull/27178#issuecomment-7505630799 (4 machine reports)
 12-08 04:13:30 post: looked at 71, posted 6, off the queue without a post 7, need a look 58; 58 still queued
+12-08 04:45:20 #28487: no report for head d02b8b2022 that tested (older head, regression)
+12-08 04:45:20 #28486: no report for head ac653d9cf3 that tested (clean, older head)
+12-08 04:46:04 post: looked at 58, posted 0, off the queue without a post 2, need a look 56; 56 still queued
