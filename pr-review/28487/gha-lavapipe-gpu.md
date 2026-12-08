@@ -1,13 +1,14 @@
 # #28487 GPU tests on lavapipe (Mesa software Vulkan), GitHub-hosted runner in the fork
-run: https://github.com/ycbuzi/AnyPS5/actions/runs/47026366323
-head 2565a71a98 merged into main 6a7918a6bc as ddf3fa3748; device llvmpipe (LLVM 20.1.2, 256 bits); driver Mesa 25.2.8-0ubuntu0.24.04.5 (LLVM 20.1.2); GCC 14.2.0; runner ubuntu24 20261122.23.1
-vulkan_validation_gate.py exit 1 in 729s; 27 tests (AGC, shader recompiler, Vulkan), each run twice on both sides
+run: https://github.com/ycbuzi/AnyPS5/actions/runs/48067882742
+head d02b8b2022 merged into main d80787d443 as 1f8ae6245c; device llvmpipe (LLVM 20.1.2, 256 bits); driver Mesa 25.2.8-0ubuntu0.24.04.5 (LLVM 20.1.2); GCC 14.2.0; runner ubuntu24 20261129.29.1
+vulkan_validation_gate.py exit 1 in 2435s; 34 tests (AGC, shader recompiler), each run twice on both sides
 new validation messages: none
-problems: [{"side":"baseline","iteration":1,"returncode":0,"problems":["agc_pipeline_cache_file"]},{"side":"candidate","iteration":1,"returncode":0,"problems":["agc_pipeline_cache_file"]},{"side":"candidate","iteration":2,"returncode":0,"problems":["agc_pipeline_cache_file"]},{"side":"baseline","iteration":2,"returncode":0,"problems":["agc_pipeline_cache_file"]}]
+problems: [{"side":"baseline","iteration":1,"returncode":0,"problems":["shader_special_registers","agc_driver_frame_replay_shader_host_cache_hit","agc_driver_frame_replay_mapper_window_access_upgrade","agc_driver_frame_replay_mapper_window_edge_settlement","agc_driver_frame_replay_mapper_window_page_settlement","agc_driver_frame_replay_mapper_window_deltas","agc_driver_frame_replay_mapper_window_deltas_watched","agc_driver_frame_replay_mapper_window_trapped_stall","agc_pipeline_cache_file","agc_pipeline_cache_unloadable_data","agc_pipeline_cache_snapshot_lock","agc_pipeline_library_builds_shared","agc_pipeline_library_builds_independent","agc_pipeline_library_builds_failure","agc_pipeline_library_builds_exception","agc_pipeline_library_builds_clear","agc_pipeline_store_builds_shared","agc_pipeline_store_builds_independent","agc_pipeline_store_builds_cached","agc_pipeline_store_builds_failure","agc_pipeline_store_builds_exception"]},{"side":"candidate","iteration":1,"returncode":0,"problems":["shader_special_registers","agc_driver_frame_replay_shader_host_cache_hit","agc_driver_frame_replay_mapper_window_access_upgrade","agc_driver_frame_replay_mapper_window_edge_settlement","agc_driver_frame_replay_mapper_window_page_settlement","agc_driver_frame_replay_mapper_window_deltas","agc_driver_frame_replay_mapper_window_deltas_watched","agc_driver_frame_replay_mapper_window_trapped_stall","agc_pipeline_cache_file","agc_pipeline_cache_unloadable_data","agc_pipeline_cache_snapshot_lock","agc_pi
+left out (pass without opening Vulkan, so the gate cannot check them): agc_driver_frame_replay_mapper_window_access_upgrade agc_driver_frame_replay_mapper_window_deltas agc_driver_frame_replay_mapper_window_deltas_watched agc_driver_frame_replay_mapper_window_edge_settlement agc_driver_frame_replay_mapper_window_page_settlement agc_driver_frame_replay_mapper_window_trapped_stall agc_driver_frame_replay_shader_host_cache_hit agc_pipeline_cache_snapshot_lock agc_pipeline_cache_unloadable_data agc_pipeline_library_builds_clear agc_pipeline_library_builds_exception agc_pipeline_library_builds_failure agc_pipeline_library_builds_independent agc_pipeline_library_builds_shared agc_pipeline_store_builds_cached agc_pipeline_store_builds_exception agc_pipeline_store_builds_failure agc_pipeline_store_builds_independent agc_pipeline_store_builds_shared shader_special_registers
 result: regression
 
 ## gate.log (end)
 ```
-27 tests, 2 iterations per build; report: /home/runner/w/gate/report.json
+34 tests, 2 iterations per build; report: /home/runner/w/gate/report.json
 
 ```
