@@ -2761,3 +2761,9 @@
 12-08 04:45:20 #28486: no report for head ac653d9cf3 that tested (clean, older head)
 12-08 04:46:04 post: looked at 58, posted 0, off the queue without a post 2, need a look 56; 56 still queued
 12-08 05:06:50 post: looked at 56, posted 0, off the queue without a post 0, need a look 56; 56 still queued
+12-08 05:27:35 #29653: no report for head 6089abce50 that tested (clean)
+12-08 05:27:35 #29652: no report for head 11ba5f28c5 that tested (not tested: gate exit 2)
+12-08 05:27:41 #29340: no report for head 30a53c8b4e that tested (clean)
+12-08 05:27:43 #28780: no report for head 4067564fee that tested (clean, older head)
+12-08 05:27:45 #28583: no report for head b058725b89 that tested (clean, older head)
+12-08 05:28:26 post: looked at 61, posted 0, off the queue without a post 5, need a look 56; 56 still queued
