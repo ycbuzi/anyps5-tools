@@ -4,10 +4,6 @@
    "gha-windows-2025-full",
    "gha-windows-2022-full"
   ],
-  "12863": [
-   "gha-windows-2022-full",
-   "gha-windows-2025-full"
-  ],
   "12910": [
    "gha-linux-westmere",
    "gha-windows-2022-full",
