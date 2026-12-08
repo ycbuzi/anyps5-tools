@@ -2866,3 +2866,11 @@
 12-08 17:16:33 post: looked at 57, posted 0, off the queue without a post 1, need a look 55; 56 still queued
 12-08 17:17:07 #29595: waiting for its lavapipe GPU report
 12-08 17:18:06 post: looked at 56, posted 0, off the queue without a post 0, need a look 55; 56 still queued
+12-08 17:47:10 #29595: waiting for its lavapipe GPU report
+12-08 17:47:13 #29501: no report for head f989497a7c that tested (clean)
+12-08 17:47:14 #29481: no report for head 7dbb3676c7 that tested (clean)
+12-08 17:47:19 #29093: no report for head 2931bc3103 that tested (not tested: gate exit 2, older head)
+12-08 17:47:19 #28964: no report for head f297b10b5d that tested (older head, regression)
+12-08 17:47:20 #28934: no report for head 557025b356 that tested (older head, regression)
+12-08 17:47:21 #28925: no report for head c99a3b78f1 that tested (older head, regression)
+12-08 17:48:13 post: looked at 62, posted 0, off the queue without a post 6, need a look 55; 56 still queued
