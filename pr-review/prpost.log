@@ -2845,3 +2845,17 @@
 12-08 15:31:16 #18956: no report for head f016337cef that tested (clean)
 12-08 15:31:20 #16260: no report for head f292dc14b3 that tested (clean, older head)
 12-08 15:31:29 post: looked at 57, posted 0, off the queue without a post 4, need a look 53; 53 still queued
+12-08 16:01:08 #29704: no report for head 524811a632 that tested (stale)
+12-08 16:01:12 #29595: waiting for its lavapipe GPU report
+12-08 16:01:14 #29581: we already posted a test report on it
+12-08 16:01:16 #29562: posted https://github.com/boykopovar/AnyPS5/pull/29562#issuecomment-7522735808 (2 machine reports)
+12-08 16:01:41 #29558: no report for head ce32d2df48 that tested (conflict)
+12-08 16:01:45 #29497: posted https://github.com/boykopovar/AnyPS5/pull/29497#issuecomment-7522749564 (2 machine reports)
+12-08 16:02:16 #28702: posted https://github.com/boykopovar/AnyPS5/pull/28702#issuecomment-7522763803 (2 machine reports)
+12-08 16:02:41 #28638: no report for head b75161aa62 that tested (clean, stale)
+12-08 16:02:43 #28536: closed, nothing posted
+12-08 16:02:50 #27915: posted https://github.com/boykopovar/AnyPS5/pull/27915#issuecomment-7522779872 (2 machine reports)
+12-08 16:03:32 #22514: closed, nothing posted
+12-08 16:03:34 #22409: posted https://github.com/boykopovar/AnyPS5/pull/22409#issuecomment-7522800139 (2 machine reports)
+12-08 16:04:06 #18324: posted https://github.com/boykopovar/AnyPS5/pull/18324#issuecomment-7522815031 (2 machine reports)
+12-08 16:04:36 post: looked at 69, posted 6, off the queue without a post 6, need a look 56; 57 still queued
