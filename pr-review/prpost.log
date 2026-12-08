@@ -2806,3 +2806,6 @@
 12-08 09:09:21 #16971: we already posted a test report on it
 12-08 09:09:27 post: looked at 70, posted 5, off the queue without a post 8, need a look 57; 57 still queued
 12-08 09:29:45 post: looked at 57, posted 0, off the queue without a post 0, need a look 57; 57 still queued
+12-08 10:21:06 #29566: no report for head df4eef8bc6 that tested (older head)
+12-08 10:21:20 #28043: closed, nothing posted
+12-08 10:21:57 post: looked at 57, posted 0, off the queue without a post 2, need a look 55; 55 still queued
