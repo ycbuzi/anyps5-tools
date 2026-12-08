@@ -2712,3 +2712,9 @@
 12-07 23:39:19 #26040: closed, nothing posted
 12-07 23:39:39 post: looked at 60, posted 0, off the queue without a post 2, need a look 58; 58 still queued
 12-07 23:55:12 post: looked at 58, posted 0, off the queue without a post 0, need a look 58; 58 still queued
+12-08 00:24:18 #29548: no report for head 8457018946 that tested (older head)
+12-08 00:24:36 #27812: we already posted a test report on it
+12-08 00:24:37 #27811: no report for head 521abd4f75 that tested (clean)
+12-08 00:24:37 #27773: no report for head e03f84e01a that tested (clean)
+12-08 00:24:38 #27744: no report for head 71f5f6378c that tested (clean, older head)
+12-08 00:25:10 post: looked at 62, posted 0, off the queue without a post 5, need a look 57; 57 still queued
