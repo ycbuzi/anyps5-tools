@@ -1,6 +1,7 @@
 # #25493 on windows-2025 (full build), GitHub-hosted runner in the fork
-run: https://github.com/ycbuzi/AnyPS5/actions/runs/47129453188
-head 3a600bcdfc merged into main c1593e4e1d as 2f5a720e97; runner win25-vs2026 20261123.321.1; WinLibs GCC 15.2.0
-build rc 0 in 5704s, failed targets 0; run 1: 100% tests passed, 0 tests failed out of 7534; run 2: 100% tests passed, 0 tests failed out of 7534
-failing on main too: none
+run: https://github.com/ycbuzi/AnyPS5/actions/runs/48303779119
+head 36734fda8b merged into main 1e0df5eb2a as a556d792d1; runner win25-vs2026 20261129.326.1; WinLibs GCC 15.2.0
+build rc 0 in 1400s, failed targets 0; run 1: 99% tests passed, 1 tests failed out of 8376; run 2: 99% tests passed, 1 tests failed out of 8376
+failing on main too: guest_software_version_missing
 new failures: none
+failed in one of the two runs only (not counted): guest_fios2

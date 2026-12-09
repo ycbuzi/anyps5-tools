@@ -1,7 +1,6 @@
 # #25483 on windows-2025 (full build), GitHub-hosted runner in the fork
-run: https://github.com/ycbuzi/AnyPS5/actions/runs/47689170667
-head d248dee153 merged into main 195bf91978 as 91811f6170; runner win25-vs2026 20261129.326.1; WinLibs GCC 15.2.0
-build rc 0 in 1003s, failed targets 0; run 1: 100% tests passed, 0 tests failed out of 8047; run 2: 99% tests passed, 1 tests failed out of 8047
-failing on main too: none
+run: https://github.com/ycbuzi/AnyPS5/actions/runs/48303779119
+head 5cf359339d merged into main 1e0df5eb2a as c212920696; runner win25-vs2026 20261129.326.1; WinLibs GCC 15.2.0
+build rc 0 in 1243s, failed targets 0; run 1: 99% tests passed, 1 tests failed out of 8377; run 2: 100% tests passed, 0 tests failed out of 8377
+failing on main too: guest_software_version_missing
 new failures: none
-failed in one of the two runs only (not counted): agc_driver_host_memory_split
