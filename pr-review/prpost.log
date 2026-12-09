@@ -3108,3 +3108,10 @@
 12-09 18:47:48 post: looked at 49, posted 0, off the queue without a post 0, need a look 49; 49 still queued
 12-09 19:11:43 #29838: closed, nothing posted
 12-09 19:12:42 post: looked at 49, posted 0, off the queue without a post 1, need a look 48; 48 still queued
+12-09 19:41:53 #29610: no report for head 4deba659f5 that tested (clean, older head)
+12-09 19:41:55 #29582: no report for head bb095a94e0 that tested (clean)
+12-09 19:42:01 #28293: no report for head dc0e1181a5 that tested (older head, regression)
+12-09 19:42:02 #28292: no report for head 4a50ad61e2 that tested (older head, regression)
+12-09 19:42:03 #28291: no report for head 6275ecd1cc that tested (clean, older head)
+12-09 19:42:03 #28290: no report for head ac27a41d11 that tested (clean, older head)
+12-09 19:42:39 post: looked at 54, posted 0, off the queue without a post 6, need a look 48; 48 still queued
