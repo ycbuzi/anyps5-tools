@@ -2,6 +2,7 @@
 
 - #29838 head fb278b6f5f: gha-windows-11-arm-relinker.md: new fma_double_lowering fma_lowering red_zone_framer_execution
 - #29834 head 17a7356422: gha-windows-11-arm-relinker.md: new fma_double_lowering fma_lowering red_zone_framer_execution
+- #29828 head 3e5204ba35: gha-windows-11-arm-relinker.md: new select_tests_FixtureBuildTests
 - #29773 head 7247eb4f14: gha-windows-11-arm-relinker.md: new windows_sparse_load
 - #29770 head 4f51c9dedd: gha-lavapipe-gpu.md: new none
 - #29708 head 47174a36ca: gha-windows-11-arm-relinker.md: new red_zone_framer_execution
@@ -218,6 +219,7 @@
 - #21464 head 4867ff7706: gha-windows-2022-full.md: new guest_sce_pthread_suspend
 - #21247 head 1d90f938e0: gha-windows-2022-full.md: new guest_cpu_time_clocks
 - #21238 head f554482d90: gha-lavapipe-gpu.md: new none
+- #21199 head 17133d5c71: gha-windows-2022-full.md: new agc_formatted_buffer_once; gha-windows-2025-full.md: new agc_formatted_buffer_once
 - #20855 head 10897cb59c: gha-windows-2025-full.md: new guest_icu_utf_conversions
 - #20519 head 9df6ebfdde: gha-lavapipe-gpu.md: new none
 - #20518 head 30c4389fb7: gha-lavapipe-gpu.md: new none

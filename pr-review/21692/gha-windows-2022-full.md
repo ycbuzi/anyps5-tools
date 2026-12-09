@@ -1,6 +1,6 @@
 # #21692 on windows-2022 (full build), GitHub-hosted runner in the fork
-run: https://github.com/ycbuzi/AnyPS5/actions/runs/45134381691
-head 6eba2cf4a8 merged into main c3f6f735e0 as afbd07c5bd; runner win22 20261116.370.1; WinLibs GCC 15.2.0
-build rc 0 in 1495s, failed targets 0; run 1: 99% tests passed, 2 tests failed out of 6777; run 2: 99% tests passed, 3 tests failed out of 6777
-failing on main too: guest_cpu_time_clocks video_out_host_fullscreen_failed_create video_out_host_fullscreen_window
+run: https://github.com/ycbuzi/AnyPS5/actions/runs/48267837571
+head 2ad73920a9 merged into main 570abbae80 as 8f5f7bcc35; runner win22 20261207.389.1; WinLibs GCC 15.2.0
+build rc 0 in 1613s, failed targets 0; run 1: 99% tests passed, 1 tests failed out of 8374; run 2: 99% tests passed, 1 tests failed out of 8374
+failing on main too: guest_sandbox_certificate_race guest_software_version_missing
 new failures: none

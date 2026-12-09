@@ -3066,3 +3066,18 @@
 12-09 14:05:14 #24987: no report for head 13c03cd0cb that tested (not tested: gate exit 2, older head)
 12-09 14:05:29 post: looked at 51, posted 0, off the queue without a post 5, need a look 46; 46 still queued
 12-09 14:35:38 post: looked at 46, posted 0, off the queue without a post 0, need a look 46; 46 still queued
+12-09 15:34:27 #29904: closed, nothing posted
+12-09 15:34:30 #29903: posted https://github.com/boykopovar/AnyPS5/pull/29903#issuecomment-7556375412 (2 machine reports)
+12-09 15:34:57 #29902: posted https://github.com/boykopovar/AnyPS5/pull/29902#issuecomment-7556390636 (2 machine reports)
+12-09 15:35:25 #29897: posted https://github.com/boykopovar/AnyPS5/pull/29897#issuecomment-7556406306 (2 machine reports)
+12-09 15:35:53 #29896: posted https://github.com/boykopovar/AnyPS5/pull/29896#issuecomment-7556422071 (2 machine reports)
+12-09 15:36:18 #29856: closed, nothing posted
+12-09 15:36:22 #29820: closed, nothing posted
+12-09 15:36:25 #29812: posted https://github.com/boykopovar/AnyPS5/pull/29812#issuecomment-7556439334 (2 machine reports)
+12-09 15:36:50 #29809: closed, nothing posted
+12-09 15:37:08 #27526: we already posted a test report on it
+12-09 15:37:10 #27521: we already posted a test report on it
+12-09 15:37:11 #27504: we already posted a test report on it
+12-09 15:37:37 #21692: we already posted a test report on it
+12-09 15:37:44 #17844: we already posted a test report on it
+12-09 15:37:53 post: looked at 62, posted 5, off the queue without a post 9, need a look 48; 48 still queued
