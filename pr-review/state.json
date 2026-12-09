@@ -153,14 +153,6 @@
    "gha-windows-2025-full",
    "gha-windows-2022-full"
   ],
-  "29409": [
-   "gha-windows-2025-full",
-   "gha-windows-2022-full"
-  ],
-  "29494": [
-   "gha-windows-2025-full",
-   "gha-windows-2022-full"
-  ],
   "29583": [
    "gha-windows-2022-full",
    "gha-windows-2025-full"
@@ -182,6 +174,14 @@
    "gha-windows-2022-full"
   ],
   "29773": [
+   "gha-windows-2022-relinker",
+   "gha-windows-11-arm-relinker"
+  ],
+  "29834": [
+   "gha-windows-11-arm-relinker",
+   "gha-windows-2022-relinker"
+  ],
+  "29838": [
    "gha-windows-2022-relinker",
    "gha-windows-11-arm-relinker"
   ],

@@ -1,5 +1,7 @@
 # PR reports that need a look before posting
 
+- #29838 head fb278b6f5f: gha-windows-11-arm-relinker.md: new fma_double_lowering fma_lowering red_zone_framer_execution
+- #29834 head 17a7356422: gha-windows-11-arm-relinker.md: new fma_double_lowering fma_lowering red_zone_framer_execution
 - #29773 head 7247eb4f14: gha-windows-11-arm-relinker.md: new windows_sparse_load
 - #29770 head 4f51c9dedd: gha-lavapipe-gpu.md: new none
 - #29708 head 47174a36ca: gha-windows-11-arm-relinker.md: new red_zone_framer_execution
