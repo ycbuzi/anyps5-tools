@@ -3042,3 +3042,18 @@
 12-09 11:05:23 post: looked at 46, posted 0, off the queue without a post 0, need a look 46; 46 still queued
 12-09 11:35:24 post: looked at 46, posted 0, off the queue without a post 0, need a look 46; 46 still queued
 12-09 12:05:28 post: looked at 46, posted 0, off the queue without a post 0, need a look 46; 46 still queued
+12-09 12:39:02 #29879: no report for head 7060fe85a9 that tested (stale)
+12-09 12:39:04 #29878: posted https://github.com/boykopovar/AnyPS5/pull/29878#issuecomment-7551261326 (2 machine reports)
+12-09 12:39:30 #29876: no report for head a9636aa749 that tested (stale)
+12-09 12:39:33 #29870: posted https://github.com/boykopovar/AnyPS5/pull/29870#issuecomment-7551273701 (4 machine reports)
+12-09 12:40:00 #29864: posted https://github.com/boykopovar/AnyPS5/pull/29864#issuecomment-7551285462 (2 machine reports)
+12-09 12:40:27 #29854: posted https://github.com/boykopovar/AnyPS5/pull/29854#issuecomment-7551296974 (2 machine reports)
+12-09 12:40:56 #29836: posted https://github.com/boykopovar/AnyPS5/pull/29836#issuecomment-7551309364 (2 machine reports)
+12-09 12:41:29 #29573: posted https://github.com/boykopovar/AnyPS5/pull/29573#issuecomment-7551323982 (2 machine reports)
+12-09 12:41:57 #29564: posted https://github.com/boykopovar/AnyPS5/pull/29564#issuecomment-7551335791 (4 machine reports)
+12-09 12:42:25 #29553: posted https://github.com/boykopovar/AnyPS5/pull/29553#issuecomment-7551346935 (2 machine reports)
+12-09 12:42:52 #29494: posted https://github.com/boykopovar/AnyPS5/pull/29494#issuecomment-7551358725 (2 machine reports)
+12-09 12:43:29 #28228: posted https://github.com/boykopovar/AnyPS5/pull/28228#issuecomment-7551374480 (2 machine reports)
+12-09 12:44:12 #25716: posted https://github.com/boykopovar/AnyPS5/pull/25716#issuecomment-7551393041 (2 machine reports)
+12-09 12:44:49 #18293: we already posted a test report on it
+12-09 12:44:56 post: looked at 60, posted 11, off the queue without a post 3, need a look 46; 46 still queued
