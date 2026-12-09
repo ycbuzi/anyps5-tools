@@ -503,3 +503,6 @@
 12-08 21:24:10 queued 34 jobs and 6 lavapipe GPU jobs for 17553 20967 22602 24907 29053 29058 29101 29369 29445 29465 29468 29494 29770 29818 29822 29823 on main dc51767e1b
 12-08 23:39:06 run 48164778077 (failure): 5 PR reports, mains []
 12-08 23:39:08 not_vulkan.txt: +1
+12-09 01:01:31 run 48141378060 (failure): 36 PR reports, mains ['linux/sandybridge', 'linux/westmere', 'windows-11-arm/relinker', 'windows-2022/full', 'windows-2022/relinker', 'windows-2025/full']
+12-09 01:01:32 ignoring run 48164777941: still queued after 12 h (GitHub never started it)
+12-09 01:01:55 queued 37 jobs and 6 lavapipe GPU jobs for 6186 7085 9289 9915 9969 28605 29438 29736 29833 29834 29837 29838 29841 29842 29849 29850 29851 on main dfe37e03fd
