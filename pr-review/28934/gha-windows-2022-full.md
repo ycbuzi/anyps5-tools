@@ -1,7 +1,7 @@
 # #28934 on windows-2022 (full build), GitHub-hosted runner in the fork
-run: https://github.com/ycbuzi/AnyPS5/actions/runs/48100649990
-head 557025b356 merged into main 19b85eb278 as 0f9e06bc51; runner win22 20261129.381.1; WinLibs GCC 15.2.0
-build rc 0 in 997s, failed targets 0; run 1: 99% tests passed, 3 tests failed out of 8317; run 2: 99% tests passed, 1 tests failed out of 8317
-failing on main too: guest_amm_placement guest_software_version_missing
+run: https://github.com/ycbuzi/AnyPS5/actions/runs/48338027875
+head 2b9a2cc8b3 merged into main 2698753d4d as 4941da1795; runner win22 20261129.381.1; WinLibs GCC 15.2.0
+build rc 0 in 3521s, failed targets 0; run 1: 99% tests passed, 1 tests failed out of 8382; run 2: 99% tests passed, 1 tests failed out of 8382
+failing on main too: guest_software_version_missing
 new failures: none
-failed in one of the two runs only (not counted): guest_fios2
+failed in one of the two runs only (not counted): agc_driver_wait_timeout_report
