@@ -3011,3 +3011,9 @@
 12-09 06:39:16 post: looked at 48, posted 0, off the queue without a post 0, need a look 48; 48 still queued
 12-09 07:09:23 post: looked at 48, posted 0, off the queue without a post 0, need a look 48; 48 still queued
 12-09 07:38:28 post: looked at 48, posted 0, off the queue without a post 0, need a look 48; 48 still queued
+12-09 08:07:40 #29854: no report for head 13f06e1f1b that tested (clean)
+12-09 08:07:42 #29836: no report for head c59df57cf1 that tested (clean)
+12-09 08:07:55 #28228: no report for head 7474862f56 that tested (clean, older head)
+12-09 08:08:08 #25716: no report for head f07c599853 that tested (clean, stale)
+12-09 08:08:20 #18293: no report for head d479f9a1c0 that tested (clean, older head)
+12-09 08:08:27 post: looked at 53, posted 0, off the queue without a post 5, need a look 48; 48 still queued
