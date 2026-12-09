@@ -3137,3 +3137,10 @@
 12-09 21:40:27 post: looked at 63, posted 4, off the queue without a post 12, need a look 47; 47 still queued
 12-09 21:47:56 post: looked at 47, posted 0, off the queue without a post 0, need a look 47; 47 still queued
 12-09 22:14:42 post: looked at 47, posted 0, off the queue without a post 0, need a look 47; 47 still queued
+12-09 22:44:09 #29959: no report for head 81327dc311 that tested (clean)
+12-09 22:44:14 #29679: no report for head 620fc6eb55 that tested (clean)
+12-09 22:44:19 #29435: no report for head 93a4383a53 that tested (clean)
+12-09 22:44:26 #28325: no report for head 9b8103579b that tested (clean, older head)
+12-09 22:44:44 #26100: no report for head 9cdc28d9c8 that tested (clean, older head)
+12-09 22:44:44 #26099: no report for head 2230fd3b3f that tested (clean, older head)
+12-09 22:45:13 post: looked at 53, posted 0, off the queue without a post 6, need a look 47; 47 still queued
