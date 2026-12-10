@@ -3356,3 +3356,4 @@
 12-10 20:55:12 #30067: no report for head 778c7ffa0c that tested (clean)
 12-10 20:55:34 #26691: no report for head 5b6a2a37dd that tested (not tested: gate exit 2, older head)
 12-10 20:56:02 post: looked at 47, posted 0, off the queue without a post 3, need a look 44; 44 still queued
+12-10 21:25:50 post: looked at 44, posted 0, off the queue without a post 0, need a look 44; 44 still queued
