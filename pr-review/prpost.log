@@ -3373,3 +3373,6 @@
 12-10 22:07:44 #27539: no report for head 3d76d03b50 that tested (stale)
 12-10 22:08:12 post: looked at 60, posted 10, off the queue without a post 4, need a look 46; 46 still queued
 12-10 22:42:02 post: looked at 46, posted 0, off the queue without a post 0, need a look 46; 46 still queued
+12-10 22:55:47 #28576: no report for head e3481e50c2 that tested (older head)
+12-10 22:56:13 #19710: no report for head 43bca12797 that tested (clean, older head)
+12-10 22:56:24 post: looked at 46, posted 0, off the queue without a post 2, need a look 44; 44 still queued
