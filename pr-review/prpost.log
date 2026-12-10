@@ -3377,3 +3377,8 @@
 12-10 22:56:13 #19710: no report for head 43bca12797 that tested (clean, older head)
 12-10 22:56:24 post: looked at 46, posted 0, off the queue without a post 2, need a look 44; 44 still queued
 12-10 23:25:40 post: looked at 44, posted 0, off the queue without a post 0, need a look 44; 44 still queued
+12-10 23:55:05 #30117: no report for head 761fa82639 that tested (clean)
+12-10 23:55:05 #30115: no report for head 1585992234 that tested (clean)
+12-10 23:55:06 #30096: no report for head 3ca7e5f1a7 that tested (clean)
+12-10 23:55:34 #21745: closed, nothing posted
+12-10 23:55:46 post: looked at 47, posted 0, off the queue without a post 4, need a look 43; 43 still queued
