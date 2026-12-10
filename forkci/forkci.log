@@ -570,3 +570,4 @@
 12-10 19:48:35 run 48563385535 (failure): 34 PR reports, mains ['linux/sandybridge', 'linux/westmere', 'windows-11-arm/relinker', 'windows-2022/full', 'windows-2022/relinker', 'windows-2025/full']
 12-10 19:48:36 ignoring run 48608670497: still queued after 12 h (GitHub never started it)
 12-10 19:48:59 queued 38 jobs and 3 lavapipe GPU jobs for 26691 30050 30051 30052 30053 30057 30059 30060 30061 30062 30065 30066 30067 30074 30083 30092 on main 27072f1c4f
+12-10 20:55:08 run 48632598884 (success): 3 PR reports, mains []
