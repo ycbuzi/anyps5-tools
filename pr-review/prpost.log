@@ -3145,3 +3145,19 @@
 12-09 22:44:44 #26099: no report for head 2230fd3b3f that tested (clean, older head)
 12-09 22:45:13 post: looked at 53, posted 0, off the queue without a post 6, need a look 47; 47 still queued
 12-09 23:14:54 post: looked at 47, posted 0, off the queue without a post 0, need a look 47; 47 still queued
+12-10 00:30:18 #29936: no report for head 3c271a8315 that tested (stale)
+12-10 00:30:18 #29934: no report for head a1985018b5 that tested (stale)
+12-10 00:30:19 #29854: we already posted a test report on it
+12-10 00:30:27 #29610: posted https://github.com/boykopovar/AnyPS5/pull/29610#issuecomment-7570575789 (2 machine reports)
+12-10 00:30:55 #29582: posted https://github.com/boykopovar/AnyPS5/pull/29582#issuecomment-7570585980 (2 machine reports)
+12-10 00:31:23 #28579: we already posted a test report on it
+12-10 00:31:24 #28578: we already posted a test report on it
+12-10 00:31:25 #28577: we already posted a test report on it
+12-10 00:31:28 #28575: posted https://github.com/boykopovar/AnyPS5/pull/28575#issuecomment-7570597274 (2 machine reports)
+12-10 00:31:54 #28569: we already posted a test report on it
+12-10 00:31:58 #28293: we already posted a test report on it
+12-10 00:31:59 #28292: we already posted a test report on it
+12-10 00:32:00 #28291: we already posted a test report on it
+12-10 00:32:01 #28290: we already posted a test report on it
+12-10 00:32:13 #26613: we already posted a test report on it
+12-10 00:32:37 post: looked at 63, posted 3, off the queue without a post 12, need a look 48; 48 still queued
