@@ -3198,3 +3198,19 @@
 12-10 05:36:05 post: looked at 52, posted 0, off the queue without a post 5, need a look 47; 47 still queued
 12-10 06:06:18 post: looked at 47, posted 0, off the queue without a post 0, need a look 47; 47 still queued
 12-10 06:09:49 post: looked at 47, posted 0, off the queue without a post 0, need a look 47; 47 still queued
+12-10 06:47:23 #29965: posted https://github.com/boykopovar/AnyPS5/pull/29965#issuecomment-7577798194 (2 machine reports)
+12-10 06:47:50 #29964: posted https://github.com/boykopovar/AnyPS5/pull/29964#issuecomment-7577806907 (2 machine reports)
+12-10 06:48:17 #29935: posted https://github.com/boykopovar/AnyPS5/pull/29935#issuecomment-7577815842 (2 machine reports)
+12-10 06:48:45 #29934: posted https://github.com/boykopovar/AnyPS5/pull/29934#issuecomment-7577825463 (2 machine reports)
+12-10 06:49:12 #29930: posted https://github.com/boykopovar/AnyPS5/pull/29930#issuecomment-7577834948 (2 machine reports)
+12-10 06:49:37 #29915: no report for head 63079cc6e4 that tested (older head)
+12-10 06:49:43 #29468: waiting for its lavapipe GPU report
+12-10 06:49:45 #29261: closed, nothing posted
+12-10 06:49:48 #29178: posted https://github.com/boykopovar/AnyPS5/pull/29178#issuecomment-7577846656 (2 machine reports)
+12-10 06:50:13 #29141: we already posted a test report on it
+12-10 06:50:21 #28013: no report for head 776c3517f3 that tested (older head, stale)
+12-10 06:50:28 #27134: we already posted a test report on it
+12-10 06:50:43 #21199: no report for head 0c7fc4f186 that tested (clean, older head)
+12-10 06:50:47 #20130: we already posted a test report on it
+12-10 06:50:51 #16831: we already posted a test report on it
+12-10 06:50:58 post: looked at 63, posted 6, off the queue without a post 8, need a look 48; 49 still queued

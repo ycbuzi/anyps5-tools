@@ -19,6 +19,7 @@
 - #29483 head 55efe43cc6: gha-lavapipe-gpu.md: new none
 - #29409 head 1b859b55e3: gha-lavapipe-gpu.md: new none
 - #29340 head 30a53c8b4e: gha-windows-2022-full.md: new agc_graphics_profile_draw
+- #29268 head 5e9e25e857: gha-windows-2022-full.md: new guest_libcxx_istringstream_vtable guest_libcxx_ostringstream_vtable; gha-windows-2025-full.md: new guest_libcxx_istringstream_vtable guest_libcxx_ostringstream_vtable
 - #29248 head 3c6e7a118c: gha-windows-2022-full.md: new guest_cpu_time_clocks; gha-windows-2025-full.md: new agc_driver_host_memory_split
 - #29225 head 753c4fd5ab: gha-windows-11-arm-relinker.md: new select_tests_FixtureBuildTests windows_sparse_load
 - #29223 head 3d9283f6c3: gha-windows-11-arm-relinker.md: new select_tests_FixtureBuildTests
@@ -227,7 +228,7 @@
 - #20248 head 0f082a0b98: gha-windows-2022-full.md: new guest_cpu_time_clocks
 - #20126 head 422efbbb6a: gha-windows-2022-full.md: new guest_cpu_time_clocks
 - #20041 head 3f1bb663fa: gha-lavapipe-gpu.md: new none
-- #19710 head 643efc656d: gha-windows-2022-full.md: new guest_cpu_time_clocks
+- #19710 head 96f2d045f9: gha-windows-2022-full.md: new agc_shader_mode_register, build failed; gha-windows-2025-full.md: new agc_shader_mode_register, build failed
 - #18468 head 2d43c4ca7f: gha-windows-2025-full.md: new none
 - #18414 head e70e5a3f21: gha-windows-2022-full.md: new guest_cpu_time_clocks
 - #18082 head 44b7839625: gha-lavapipe-gpu.md: new none

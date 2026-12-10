@@ -1,76 +1,83 @@
 # #19710 on windows-2022 (full build), GitHub-hosted runner in the fork
-run: https://github.com/ycbuzi/AnyPS5/actions/runs/46485389277
-head 643efc656d merged into main 76d0a4a7dc as e6819e5c3e; runner win22 20261123.376.1; WinLibs GCC 15.2.0
-build rc 0 in 1365s, failed targets 0; run 1: 99% tests passed, 3 tests failed out of 7505; run 2: 99% tests passed, 5 tests failed out of 7505
-failing on main too: video_out_host_fullscreen_failed_create video_out_host_fullscreen_window
-new failures: guest_cpu_time_clocks
-failed in one of the two runs only (not counted): guest_sandbox_certificate_race guest_webrtc_thread
+run: https://github.com/ycbuzi/AnyPS5/actions/runs/48440307028
+head 96f2d045f9 merged into main d17a5e5c03 as 81a77a1b63; runner win22 20261129.381.1; WinLibs GCC 15.2.0
+build rc 1 in 3299s, failed targets 1; run 1: 99% tests passed, 1 tests failed out of 8407; run 2: 99% tests passed, 2 tests failed out of 8407
+failing on main too: none
+new failures: agc_shader_mode_register
+failed in one of the two runs only (not counted): audio_out2_port_buffers
+
+## build errors
+```
+FAILED: [code=1] core/libs/prx/libSceAgcDriver/CMakeFiles/agc_shader_mode_register_tests.dir/tests/ShaderModeRegisters.cpp.obj 
+ccache C:\winlibs\mingw64\bin\g++.exe -DANYPS5_ENABLE_SPIRV_TOOLS=0 -DAPS5_ENABLE_TIMING_LOG=0 -ID:/a/AnyPS5/AnyPS5/core/libs -ID:/a/AnyPS5/AnyPS5/core/shader/recompiler -ID:/a/AnyPS5/AnyPS5/core/shader/recompiler/RdnaDecoder/include -ID:/a/AnyPS5/AnyPS5/core/shader/recompiler/ControlFlow/include -ID:/a/AnyPS5/AnyPS5/core/shader/recompiler/IntermediateRepresentation/include -ID:/a/AnyPS5/AnyPS5/core/shader/recompiler/Translation/include -ID:/a/AnyPS5/AnyPS5/core/shader/recompiler/Optimization/include -ID:/a/AnyPS5/AnyPS5/core/shader/recompiler/SpirvBackend/include -ID:/a/AnyPS5/AnyPS5/3rdparty/SPIRV-Headers/include -ID:/a/AnyPS5/AnyPS5/3rdparty/glslang -O3 -DNDEBUG -std=c++20 -fmacro-prefix-map=D:/a/AnyPS5/AnyPS5/= -fno-asynchronous-unwind-tables -fzero-init-padding-bits=all -MD -MT core/libs/prx/libSceAgcDriver/CMakeFiles/agc_shader_mode_register_tests.dir/tests/ShaderModeRegisters.cpp.obj -MF core\libs\prx\libSceAgcDriver\CMakeFiles\agc_shader_mode_register_tests.dir\tests\ShaderModeRegisters.cpp.obj.d -o core/libs/prx/libSceAgcDriver/CMakeFiles/agc_shader_mode_register_tests.dir/tests/ShaderModeRegisters.cpp.obj -c D:/a/AnyPS5/AnyPS5/core/libs/prx/libSceAgcDriver/tests/ShaderModeRegisters.cpp
+D:/a/AnyPS5/AnyPS5/core/libs/prx/libSceAgcDriver/tests/ShaderModeRegisters.cpp: In function 'int main()':
+D:/a/AnyPS5/AnyPS5/core/libs/prx/libSceAgcDriver/tests/ShaderModeRegisters.cpp:618:6: error: too many initializers for 'std::__array_traits<main()::Check, 25>::_Type' {aka 'main()::Check [25]'}
+  618 |     }};
+      |      ^
+[5944/12851] Building CXX object core/libs/prx/libSceAgcDriver/CMakeFiles/agc_shader_memory_tests.dir/Graphics/src/GuestTextureResource.cpp.obj
+[5945/12851] Building CXX object core/libs/prx/libSceAgcDriver/CMakeFiles/agc_shared_write_tests.dir/tests/SharedWrites.cpp.obj
+[5946/12851] Building CXX object core/libs/prx/libSceAgcDriver/CMakeFiles/agc_shader_memory_tests.dir/Graphics/src/TextureTiling.cpp.obj
+```
 
 ## failure output
 ```
-6699/7505 Test #6719: guest_cpu_time_clocks .....................................................................................................Exit code 0xc0000409***Exception:   1.46 sec
-[time] scheduler tick raised to 0.5 ms (was 0.50 ms, now 0.50 ms, timed waits fine, timers fire 502 us late)
-[src/HostCpu.cpp:220 operator()] host CPU Intel(R) Xeon(R) Platinum 8370C CPU @ 2.80GHz: has SSE, SSE2, SSE3, SSSE3, SSE4.1, SSE4.2, POPCNT, LZCNT, BMI1, BMI2, MOVBE, CMPXCHG16B, LAHF/SAHF, AVX, AVX2, FMA, F16C, AES, PCLMULQDQ, RDRAND, RDSEED, ADX, SHA, CLFLUSHOPT, CLWB, RDPID, XSAVEOPT, XSAVEC, PREFETCHW, OS AVX state (XCR0); lacks SSE4A, CLZERO
-[src/Thread.cpp:1024 RunThread] RunThread entry=0x7ff6e65518e0 arg=0000000000000000 self=0000000200000020
-FATAL: abort() (SIGABRT) on thread 2652
-    #0 0x00007ffa48f61f18 libc.prx+0x41f18
-  stack return address candidates:
-    [rsp+0x8] 0x00007ffa48f62125 libc.prx+0x42125
-    [rsp+0x28] 0x00007ffa6ed4402b KERNELBASE.dll+0x5402b
-    [rsp+0x38] 0x00007ffa6f1abb04 ucrtbase.dll+0x7bb04
-    [rsp+0xb8] 0x00007ffa6f1acad1 ucrtbase.dll+0x7cad1
-    [rsp+0xe8] 0x00007ff6e65538d9 guest_cpu_time_clocks_tests.exe+0x38d9
-    [rsp+0x108] 0x00007ffa71812550 ntdll.dll+0x52550
-    [rsp+0x288] 0x00007ff6e655176b guest_cpu_time_clocks_tests.exe+0x176b
-    [rsp+0x298] 0x00007ff6e6551da8 guest_cpu_time_clocks_tests.exe+0x1da8
-    [rsp+0x2c8] 0x00007ff6e65513ba guest_cpu_time_clocks_tests.exe+0x13ba
-    [rsp+0x368] 0x00007ff6e6551080 guest_cpu_time_clocks_tests.exe+0x1080
-    [rsp+0x3a8] 0x00007ffa70b44f80 KERNEL32.DLL+0x14f80
-    [rsp+0x3d8] 0x00007ffa7183edcb ntdll.dll+0x7edcb
-  all threads:
-  thread 1332 '': rip 0x00007ffa71863ec4 ntdll.dll+0xa3ec4 rsp 0x000000000124f6b8 rbp 0x0000000000000000
-    stack return address candidates:
-      0x00007ffa717cb77f ntdll.dll+0xb77f
-      0x00007ffa70b44f80 KERNEL32.DLL+0x14f80
-      0x00007ffa7183edcb ntdll.dll+0x7edcb
-  thread 5852 '': rip 0x00007ffa71863ec4 ntdll.dll+0xa3ec4 rsp 0x000000000144f708 rbp 0x0000000000000000
+4728/8407 Test #4741: agc_shader_mode_register ..................................................................................................***Not Run   0.00 sec
+          Start 4743: agc_shader_replay_tool
+4729/8407 Test #4734: agc_shader_memory .........................................................................................................   Passed    1.78 sec
+          Start 4744: agc_shared_write
+4730/8407 Test #4735: agc_shader_memory_coherent_atomic_loads ...................................................................................   Passed    1.82 sec
+          Start 4745: agc_shared_write_partial_collect
+4731/8407 Test #4744: agc_shared_write ..........................................................................................................   Passed    0.27 sec
+          Start 4746: agc_shared_write_partial_collect_two_pass
+4732/8407 Test #4745: agc_shared_write_partial_collect ..........................................................................................   Passed    0.25 sec
+          Start 4747: agc_snapshot_copy_failure
+4733/8407 Test #4747: agc_snapshot_copy_failure .................................................................................................   Passed    0.02 sec
+          Start 4748: agc_spirv_branch_targets
+4734/8407 Test #4746: agc_shared_write_partial_collect_two_pass .................................................................................   Passed    0.24 sec
+          Start 4752: agc_spirv_failure_text
+4735/8407 Test #4748: agc_spirv_branch_targets ..................................................................................................   Passed    0.22 sec
+          Start 4753: agc_spirv_lds_atomic_lock
+4736/8407 Test #4752: agc_spirv_failure_text ....................................................................................................   Passed    0.24 sec
+          Start 4754: agc_spirv_module
+4737/8407 Test #4753: agc_spirv_lds_atomic_lock .................................................................................................   Passed    0.24 sec
+          Start 4755: agc_spirv_narrow_constant_store
+4738/8407 Test #4743: agc_shader_replay_tool ....................................................................................................   Passed    1.33 sec
+          Start 4756: agc_spirv_narrow_constant_store_full
+4739/8407 Test #4755: agc_spirv_narrow_constant_store ...........................................................................................   Passed    0.20 sec
+          Start 4757: agc_spirv_narrow_constant_store_none
+4740/8407 Test #4754: agc_spirv_module ..........................................................................................................   Passed    0.27 sec
+          Start 4758: agc_spirv_subvector_loop_begin
 --
-   5/7505 Test #6719: guest_cpu_time_clocks .....................................................................................................Exit code 0xc0000409***Exception:   0.89 sec
-[time] scheduler tick raised to 0.5 ms (was 0.50 ms, now 0.50 ms, timed waits fine, timers fire 500 us late)
-[src/HostCpu.cpp:220 operator()] host CPU Intel(R) Xeon(R) Platinum 8370C CPU @ 2.80GHz: has SSE, SSE2, SSE3, SSSE3, SSE4.1, SSE4.2, POPCNT, LZCNT, BMI1, BMI2, MOVBE, CMPXCHG16B, LAHF/SAHF, AVX, AVX2, FMA, F16C, AES, PCLMULQDQ, RDRAND, RDSEED, ADX, SHA, CLFLUSHOPT, CLWB, RDPID, XSAVEOPT, XSAVEC, PREFETCHW, OS AVX state (XCR0); lacks SSE4A, CLZERO
-[src/Thread.cpp:1024 RunThread] RunThread entry=0x7ff6e65518e0 arg=0000000000000000 self=0000000200000020
-FATAL: abort() (SIGABRT) on thread 123364
-    #0 0x00007ffa4aee1f18 libc.prx+0x41f18
-  stack return address candidates:
-    [rsp+0x8] 0x00007ffa4aee2125 libc.prx+0x42125
-    [rsp+0x28] 0x00007ffa6ed4402b KERNELBASE.dll+0x5402b
-    [rsp+0x38] 0x00007ffa6f1abb04 ucrtbase.dll+0x7bb04
-    [rsp+0xb8] 0x00007ffa6f1acad1 ucrtbase.dll+0x7cad1
-    [rsp+0xe8] 0x00007ff6e65538d9 guest_cpu_time_clocks_tests.exe+0x38d9
-    [rsp+0x108] 0x00007ffa71812550 ntdll.dll+0x52550
-6706/7505 Test #6663: guest_sandbox_certificate_race ............................................................................................   Passed   18.10 sec
-          Start 6728: guest_nanosleep
-6707/7505 Test #6726: guest_kernel_clock ........................................................................................................   Passed    0.24 sec
-          Start 6729: guest_nanosleep_timer_self_test
-6708/7505 Test #6727: guest_socket_descriptor_flags .............................................................................................   Passed    0.25 sec
-          Start 6730: guest_sleep_wake
-6709/7505 Test #6728: guest_nanosleep ...........................................................................................................   Passed    0.29 sec
-          Start 6731: guest_sleep_wake_coarse
-6710/7505 Test #6731: guest_sleep_wake_coarse ...................................................................................................   Passed    0.22 sec
-          Start 6732: windows_nested_wakeable_sleep
-6711/7505 Test #6732: windows_nested_wakeable_sleep .............................................................................................   Passed    0.03 sec
-          Start 6733: guest_clock_pause
-6712/7505 Test #6730: guest_sleep_wake ..........................................................................................................   Passed    0.53 sec
-          Start 6734: guest_clock_pause_scaled
-6713/7505 Test #6733: guest_clock_pause .........................................................................................................   Passed    0.36 sec
-          Start 6735: guest_nanosleep_long_request
-6714/7505 Test #6734: guest_clock_pause_scaled ..................................................................................................   Passed    0.36 sec
-          Start 6739: guest_pthread_sem
-6715/7505 Test #6725: guest_thread_cpu_clock ....................................................................................................   Passed    1.48 sec
-          Start 6740: guest_pthread_cancel
-6716/7505 Test #6739: guest_pthread_sem .........................................................................................................   Passed    0.39 sec
-          Start 6741: guest_pthread_cancel_inactive_wait_cleanup_untimed_sce
-6717/7505 Test #6741: guest_pthread_cancel_inactive_wait_cleanup_untimed_sce ....................................................................   Passed    0.15 sec
-          Start 6742: guest_pthread_cancel_inactive_wait_cleanup_untimed_sce_coarse
-6718/7505 Test #6742: guest_pthread_cancel_inactive_wait_cleanup_untimed_sce_coarse .............................................................   Pass
+   1/8407 Test #4741: agc_shader_mode_register ..................................................................................................***Not Run   0.00 sec
+          Start 1071: public_headers
+   2/8407 Test #1071: public_headers ............................................................................................................   Passed   10.49 sec
+          Start 3848: agc_driver_pm4_replay
+          Start 4742: agc_shader_replay_requests
+          Start 7814: guest_file_vector_large_writes
+          Start 7815: guest_file_vector_large_limits
+   3/8407 Test #4742: agc_shader_replay_requests ................................................................................................   Passed    0.26 sec
+          Start   30: pr_overlap_tools
+   4/8407 Test #3848: agc_driver_pm4_replay .....................................................................................................   Passed    0.55 sec
+          Start  959: frame_replay_compare
+   5/8407 Test   #30: pr_overlap_tools ..........................................................................................................   Passed   16.51 sec
+          Start   43: progress_prs
+5014/8407 Test #5015: audio_out2_port_buffers ...................................................................................................   Passed    4.08 sec
+          Start 5033: audio_out_set_volume
+5015/8407 Test #5033: audio_out_set_volume ......................................................................................................   Passed    0.15 sec
+          Start 5034: guest_audio_out_outputs_bounds
+5016/8407 Test #5032: audio_out2_context_handles ................................................................................................   Passed    0.45 sec
+          Start 5035: guest_audio_out_volume_bounds
+5017/8407 Test #5026: guest_audio_out ...........................................................................................................   Passed    1.53 sec
+          Start 5036: guest_audio_out_port_bounds
+5018/8407 Test #5035: guest_audio_out_volume_bounds .............................................................................................   Passed    0.18 sec
+          Start 5037: guest_audio_out_system_state_output_time_bounds
+5019/8407 Test #5036: guest_audio_out_port_bounds ...............................................................................................   Passed    0.23 sec
+          Start 5038: guest_audio_propagation
+5020/8407 Test #5034: guest_audio_out_outputs_bounds ............................................................................................   Passed    0.47 sec
+          Start 5039: guest_audiosystem_value_slots
+5021/8407 Test #5037: guest_audio_out_system_state_output_time_bounds ...........................................................................   Passed    0.30 sec
+          Start 5040: guest_audiodec
+5022/8407 Test #5039: guest_audiosystem_value_slots .............................................................................................   Passed    0.16 sec
+          Start 5041: guest_audiodec_standard_exports
+5023/8407 Test #5038: g
 ```
