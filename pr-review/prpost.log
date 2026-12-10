@@ -3273,3 +3273,6 @@
 12-10 11:41:34 #21199: no report for head d2ac6298ea that tested (clean, stale)
 12-10 11:41:38 #17746: no report for head fd4deb76f4 that tested (conflict)
 12-10 11:41:45 post: looked at 62, posted 10, off the queue without a post 7, need a look 44; 45 still queued
+12-10 12:02:36 #29834: closed, nothing posted
+12-10 12:02:42 #29468: waiting for its lavapipe GPU report
+12-10 12:03:32 post: looked at 45, posted 0, off the queue without a post 1, need a look 43; 44 still queued
