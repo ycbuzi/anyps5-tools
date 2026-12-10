@@ -3216,3 +3216,9 @@
 12-10 06:50:58 post: looked at 63, posted 6, off the queue without a post 8, need a look 48; 49 still queued
 12-10 07:14:31 #29468: waiting for its lavapipe GPU report
 12-10 07:15:15 post: looked at 49, posted 0, off the queue without a post 0, need a look 48; 49 still queued
+12-10 07:39:11 #29968: no report for head 98e56a7c1b that tested (clean)
+12-10 07:39:17 #29468: waiting for its lavapipe GPU report
+12-10 07:39:20 #29000: no report for head d169895d77 that tested (clean, older head)
+12-10 07:39:34 #26613: no report for head 587560d456 that tested (clean, older head)
+12-10 07:39:46 #21199: no report for head 0c7fc4f186 that tested (clean, older head)
+12-10 07:39:56 post: looked at 53, posted 0, off the queue without a post 4, need a look 48; 49 still queued
