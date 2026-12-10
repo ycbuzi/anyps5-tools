@@ -3254,3 +3254,22 @@
 12-10 10:58:18 #29468: waiting for its lavapipe GPU report
 12-10 10:58:40 #24756: closed, nothing posted
 12-10 10:58:59 post: looked at 47, posted 0, off the queue without a post 1, need a look 45; 46 still queued
+12-10 11:36:30 #29999: posted https://github.com/boykopovar/AnyPS5/pull/29999#issuecomment-7584656640 (2 machine reports)
+12-10 11:36:57 #29998: posted https://github.com/boykopovar/AnyPS5/pull/29998#issuecomment-7584668009 (2 machine reports)
+12-10 11:37:24 #29997: posted https://github.com/boykopovar/AnyPS5/pull/29997#issuecomment-7584679797 (2 machine reports)
+12-10 11:37:51 #29996: posted https://github.com/boykopovar/AnyPS5/pull/29996#issuecomment-7584691592 (2 machine reports)
+12-10 11:38:18 #29995: posted https://github.com/boykopovar/AnyPS5/pull/29995#issuecomment-7584702777 (2 machine reports)
+12-10 11:38:45 #29994: posted https://github.com/boykopovar/AnyPS5/pull/29994#issuecomment-7584713140 (2 machine reports)
+12-10 11:39:13 #29993: posted https://github.com/boykopovar/AnyPS5/pull/29993#issuecomment-7584723725 (2 machine reports)
+12-10 11:39:40 #29991: posted https://github.com/boykopovar/AnyPS5/pull/29991#issuecomment-7584734565 (2 machine reports)
+12-10 11:40:07 #29968: posted https://github.com/boykopovar/AnyPS5/pull/29968#issuecomment-7584745131 (2 machine reports)
+12-10 11:40:34 #29915: posted https://github.com/boykopovar/AnyPS5/pull/29915#issuecomment-7584755913 (2 machine reports)
+12-10 11:41:00 #29770: closed, nothing posted
+12-10 11:41:04 #29468: waiting for its lavapipe GPU report
+12-10 11:41:07 #29000: we already posted a test report on it
+12-10 11:41:09 #28578: we already posted a test report on it
+12-10 11:41:23 #26613: we already posted a test report on it
+12-10 11:41:31 #22326: we already posted a test report on it
+12-10 11:41:34 #21199: no report for head d2ac6298ea that tested (clean, stale)
+12-10 11:41:38 #17746: no report for head fd4deb76f4 that tested (conflict)
+12-10 11:41:45 post: looked at 62, posted 10, off the queue without a post 7, need a look 44; 45 still queued
