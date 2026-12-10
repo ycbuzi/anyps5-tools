@@ -3187,3 +3187,5 @@
 12-10 04:27:02 #26069: no report for head d6c0719b12 that tested (stale)
 12-10 04:27:17 #16831: we already posted a test report on it
 12-10 04:27:23 post: looked at 64, posted 7, off the queue without a post 9, need a look 48; 48 still queued
+12-10 04:41:33 #29828: no report for head 8371778280 that tested (older head)
+12-10 04:42:26 post: looked at 48, posted 0, off the queue without a post 1, need a look 47; 47 still queued
