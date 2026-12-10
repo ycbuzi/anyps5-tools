@@ -3222,3 +3222,23 @@
 12-10 07:39:34 #26613: no report for head 587560d456 that tested (clean, older head)
 12-10 07:39:46 #21199: no report for head 0c7fc4f186 that tested (clean, older head)
 12-10 07:39:56 post: looked at 53, posted 0, off the queue without a post 4, need a look 48; 49 still queued
+12-10 08:25:50 #29985: posted https://github.com/boykopovar/AnyPS5/pull/29985#issuecomment-7579932946 (2 machine reports)
+12-10 08:26:16 #29984: no report for head cbfb7b6ae0 that tested (stale)
+12-10 08:26:19 #29983: posted https://github.com/boykopovar/AnyPS5/pull/29983#issuecomment-7579943477 (2 machine reports)
+12-10 08:26:44 #29982: no report for head 4d44183ba0 that tested (stale)
+12-10 08:26:47 #29980: posted https://github.com/boykopovar/AnyPS5/pull/29980#issuecomment-7579953932 (2 machine reports)
+12-10 08:27:19 #29468: waiting for its lavapipe GPU report
+12-10 08:27:22 #29118: no report for head c019d3a02a that tested (clean, stale)
+12-10 08:27:23 #29105: we already posted a test report on it
+12-10 08:27:26 #29103: posted https://github.com/boykopovar/AnyPS5/pull/29103#issuecomment-7579968721 (2 machine reports)
+12-10 08:27:52 #29101: no report for head 03ff7ce15c that tested (clean, stale)
+12-10 08:27:53 #29095: we already posted a test report on it
+12-10 08:27:53 #29089: no report for head 4f2a4acd21 that tested (clean, stale)
+12-10 08:27:54 #29087: no report for head 8110de0b50 that tested (clean, stale)
+12-10 08:27:55 #29084: no report for head 3ee55229db that tested (clean, stale)
+12-10 08:27:55 #29076: no report for head 4b95b7600d that tested (clean, stale)
+12-10 08:27:57 #29042: we already posted a test report on it
+12-10 08:28:00 #29025: posted https://github.com/boykopovar/AnyPS5/pull/29025#issuecomment-7579981406 (2 machine reports)
+12-10 08:28:40 #27382: no report for head 8544511418 that tested (older head)
+12-10 08:28:42 #27287: no report for head 9d442281aa that tested (older head)
+12-10 08:29:19 post: looked at 65, posted 5, off the queue without a post 13, need a look 46; 47 still queued
