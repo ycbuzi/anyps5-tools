@@ -3168,3 +3168,4 @@
 12-10 01:46:55 #20130: no report for head c4e860f05a that tested (not tested: gate exit 2, older head)
 12-10 01:46:56 #19710: no report for head 96f2d045f9 that tested (clean, older head)
 12-10 01:47:04 post: looked at 52, posted 0, off the queue without a post 4, need a look 48; 48 still queued
+12-10 02:17:05 post: looked at 48, posted 0, off the queue without a post 0, need a look 48; 48 still queued
