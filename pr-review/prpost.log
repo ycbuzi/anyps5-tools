@@ -3190,3 +3190,9 @@
 12-10 04:41:33 #29828: no report for head 8371778280 that tested (older head)
 12-10 04:42:26 post: looked at 48, posted 0, off the queue without a post 1, need a look 47; 47 still queued
 12-10 05:06:15 post: looked at 47, posted 0, off the queue without a post 0, need a look 47; 47 still queued
+12-10 05:35:24 #29985: no report for head 28063163ab that tested (clean)
+12-10 05:35:30 #29101: no report for head 03ff7ce15c that tested (clean, stale)
+12-10 05:35:30 #29095: no report for head 8b82ba84d0 that tested (clean, older head)
+12-10 05:35:31 #29042: no report for head 4e8a2b2183 that tested (clean, older head)
+12-10 05:35:31 #29025: no report for head 5db3211f59 that tested (clean, older head)
+12-10 05:36:05 post: looked at 52, posted 0, off the queue without a post 5, need a look 47; 47 still queued
