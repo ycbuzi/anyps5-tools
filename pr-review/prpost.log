@@ -3249,3 +3249,5 @@
 12-10 09:58:18 #29468: waiting for its lavapipe GPU report
 12-10 09:58:30 #28090: no report for head 4fe2614fb9 that tested (clean, older head)
 12-10 09:59:12 post: looked at 48, posted 0, off the queue without a post 1, need a look 46; 47 still queued
+12-10 10:28:15 #29468: waiting for its lavapipe GPU report
+12-10 10:29:11 post: looked at 47, posted 0, off the queue without a post 0, need a look 46; 47 still queued
