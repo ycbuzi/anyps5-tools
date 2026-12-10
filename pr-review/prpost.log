@@ -3278,3 +3278,5 @@
 12-10 12:03:32 post: looked at 45, posted 0, off the queue without a post 1, need a look 43; 44 still queued
 12-10 12:28:20 #29468: waiting for its lavapipe GPU report
 12-10 12:28:56 post: looked at 44, posted 0, off the queue without a post 0, need a look 43; 44 still queued
+12-10 12:58:23 #29468: posted https://github.com/boykopovar/AnyPS5/pull/29468#issuecomment-7586793678 (2 machine reports)
+12-10 12:59:38 post: looked at 44, posted 1, off the queue without a post 0, need a look 43; 43 still queued
