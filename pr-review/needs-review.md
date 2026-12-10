@@ -1,5 +1,6 @@
 # PR reports that need a look before posting
 
+- #30031 head 94b3e21551: gha-windows-2022-full.md: new agc_pipeline_cache_mapped_stress
 - #29838 head fb278b6f5f: gha-windows-11-arm-relinker.md: new fma_double_lowering fma_lowering red_zone_framer_execution
 - #29834 head 17a7356422: gha-windows-11-arm-relinker.md: new fma_double_lowering fma_lowering red_zone_framer_execution
 - #29828 head 3e5204ba35: gha-windows-11-arm-relinker.md: new select_tests_FixtureBuildTests
