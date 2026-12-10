@@ -3327,3 +3327,10 @@
 12-10 17:52:24 post: looked at 60, posted 6, off the queue without a post 10, need a look 44; 44 still queued
 12-10 18:24:37 post: looked at 44, posted 0, off the queue without a post 0, need a look 44; 44 still queued
 12-10 18:42:02 post: looked at 44, posted 0, off the queue without a post 0, need a look 44; 44 still queued
+12-10 19:11:19 #30073: no report for head 4b32ce2ecb that tested (clean)
+12-10 19:11:20 #30061: no report for head 694435576d that tested (clean)
+12-10 19:11:25 #29087: no report for head 4b8710d869 that tested (clean, stale)
+12-10 19:11:26 #29002: no report for head 6b3cc95113 that tested (not tested: gate exit 2, older head)
+12-10 19:11:26 #28928: no report for head 5183138b56 that tested (clean, older head)
+12-10 19:12:02 #17611: no report for head 8031f09c3b that tested (older head, regression)
+12-10 19:12:13 post: looked at 50, posted 0, off the queue without a post 6, need a look 44; 44 still queued
