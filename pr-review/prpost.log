@@ -3163,3 +3163,8 @@
 12-10 00:32:37 post: looked at 63, posted 3, off the queue without a post 12, need a look 48; 48 still queued
 12-10 00:57:06 post: looked at 48, posted 0, off the queue without a post 0, need a look 48; 48 still queued
 12-10 01:16:57 post: looked at 48, posted 0, off the queue without a post 0, need a look 48; 48 still queued
+12-10 01:46:13 #29965: no report for head 8c2244ac6d that tested (clean)
+12-10 01:46:14 #29854: we already posted a test report on it
+12-10 01:46:55 #20130: no report for head c4e860f05a that tested (not tested: gate exit 2, older head)
+12-10 01:46:56 #19710: no report for head 96f2d045f9 that tested (clean, older head)
+12-10 01:47:04 post: looked at 52, posted 0, off the queue without a post 4, need a look 48; 48 still queued
