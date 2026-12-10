@@ -3242,3 +3242,5 @@
 12-10 08:28:40 #27382: no report for head 8544511418 that tested (older head)
 12-10 08:28:42 #27287: no report for head 9d442281aa that tested (older head)
 12-10 08:29:19 post: looked at 65, posted 5, off the queue without a post 13, need a look 46; 47 still queued
+12-10 08:58:39 #29468: waiting for its lavapipe GPU report
+12-10 08:59:23 post: looked at 47, posted 0, off the queue without a post 0, need a look 46; 47 still queued
