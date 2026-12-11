@@ -3420,3 +3420,7 @@
 12-11 06:26:38 post: looked at 39, posted 0, off the queue without a post 0, need a look 39; 39 still queued
 12-11 06:56:38 post: looked at 39, posted 0, off the queue without a post 0, need a look 39; 39 still queued
 12-11 07:26:45 post: looked at 39, posted 0, off the queue without a post 0, need a look 39; 39 still queued
+12-11 07:56:05 #29340: no report for head 9a7ef13f7e that tested (clean, older head)
+12-11 07:56:30 #16879: no report for head 29ce60c258 that tested (clean, older head)
+12-11 07:56:36 #9289: no report for head 649a94543e that tested (older head)
+12-11 07:56:37 post: looked at 39, posted 0, off the queue without a post 3, need a look 36; 36 still queued
