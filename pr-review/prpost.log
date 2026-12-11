@@ -3413,3 +3413,7 @@
 12-11 04:26:11 post: looked at 42, posted 0, off the queue without a post 0, need a look 42; 42 still queued
 12-11 04:56:14 post: looked at 42, posted 0, off the queue without a post 0, need a look 42; 42 still queued
 12-11 05:26:24 post: looked at 42, posted 0, off the queue without a post 0, need a look 42; 42 still queued
+12-11 05:55:48 #29002: no report for head 4fc8e3c30a that tested (not tested: gate exit 2, older head)
+12-11 05:55:52 #28255: no report for head d6d259f84c that tested (older head)
+12-11 05:56:09 #21247: no report for head 5e55f20458 that tested (older head)
+12-11 05:56:20 post: looked at 42, posted 0, off the queue without a post 3, need a look 39; 39 still queued
