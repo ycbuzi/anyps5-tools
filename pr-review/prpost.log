@@ -3425,3 +3425,5 @@
 12-11 07:56:36 #9289: no report for head 649a94543e that tested (older head)
 12-11 07:56:37 post: looked at 39, posted 0, off the queue without a post 3, need a look 36; 36 still queued
 12-11 08:26:22 post: looked at 36, posted 0, off the queue without a post 0, need a look 36; 36 still queued
+12-11 08:56:10 #26797: no report for head 0c36d0219c that tested (clean, older head)
+12-11 08:56:33 post: looked at 36, posted 0, off the queue without a post 1, need a look 35; 35 still queued
