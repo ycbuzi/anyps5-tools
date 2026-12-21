@@ -3941,3 +3941,9 @@
 12-21 20:21:25 post: looked at 23, posted 0, off the queue without a post 0, need a look 23; 23 still queued
 12-21 20:51:27 post: looked at 23, posted 0, off the queue without a post 0, need a look 23; 23 still queued
 12-21 21:21:25 post: looked at 23, posted 0, off the queue without a post 0, need a look 23; 23 still queued
+12-21 21:51:16 #25703: closed, nothing posted
+12-21 21:51:19 #22602: no report for head ca4d98b401 that tested (not tested: gate exit 2, older head)
+12-21 21:51:20 #22178: no report for head 991c122f64 that tested (older head)
+12-21 21:51:25 #10409: closed, nothing posted
+12-21 21:51:26 #7689: closed, nothing posted
+12-21 21:51:26 post: looked at 23, posted 0, off the queue without a post 5, need a look 18; 18 still queued
