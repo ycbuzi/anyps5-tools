@@ -4079,3 +4079,5 @@
 12-24 10:11:55 post: looked at 13, posted 0, off the queue without a post 0, need a look 13; 13 still queued
 12-24 10:41:42 post: looked at 13, posted 0, off the queue without a post 0, need a look 13; 13 still queued
 12-24 11:11:59 post: looked at 13, posted 0, off the queue without a post 0, need a look 13; 13 still queued
+12-24 11:41:48 #7173: no report for head 4f8d07157e that tested (older head)
+12-24 11:41:48 post: looked at 13, posted 0, off the queue without a post 1, need a look 12; 12 still queued
