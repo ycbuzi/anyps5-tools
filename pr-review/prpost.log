@@ -4109,3 +4109,5 @@
 12-24 23:26:52 post: looked at 11, posted 0, off the queue without a post 0, need a look 11; 11 still queued
 12-24 23:56:55 post: looked at 11, posted 0, off the queue without a post 0, need a look 11; 11 still queued
 12-25 00:26:52 post: looked at 11, posted 0, off the queue without a post 0, need a look 11; 11 still queued
+12-25 00:56:44 #24217: no report for head 601b954426 that tested (older head)
+12-25 00:56:49 post: looked at 11, posted 0, off the queue without a post 1, need a look 10; 10 still queued
